@@ -1299,13 +1299,14 @@
           type: "9.007"   # KNX DPT für Luftfeuchtigkeit (%)
           payload: "{{ states('sensor.bthome_sensor_5447_humidity') | float }}"
 
+  # BLE-Sensor liefert deutlich öfter; KNX nur im 5-Minuten-Takt beschicken.
   - id: "knx_temperatur_7_3_20"
     alias: "Temperatur Badezimmer auf KNX schreiben"
-    description: "Sendet die Temperatur von sensor.bthome_sensor_5447_temperature auf KNX GA 7/3/20 (Glastaster-Fühler defekt) bei jeder Änderung"
+    description: "Sendet die Temperatur von sensor.bthome_sensor_5447_temperature alle 5 Minuten auf KNX GA 7/3/20 (Glastaster-Fühler defekt)"
     mode: single
     trigger:
-      - platform: state
-        entity_id: sensor.bthome_sensor_5447_temperature
+      - platform: time_pattern
+        minutes: "/5"
     condition:
       - condition: template
         value_template: "{{ states('sensor.bthome_sensor_5447_temperature') | is_number }}"
