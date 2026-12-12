@@ -2487,24 +2487,22 @@
         entity_id: binary_sensor.windalarm_schwelle_1
         state: "off"
     action:
-      - service: script.notify_alle
-        data:
-          title: Beschattung – Messfahrt
-          message: "KNX-Messfahrt aller Raffstores/Rollos startet jetzt (~1 Min)."
-      # Ablauf (Flag, Telegramme, Abschluss-Stempel) liegt zentral im Script,
-      # damit Dashboard-Knopf und 2-Wochen-Automation identisch fahren.
+      # Meldung, Flag, Snapshot, Telegramme und Rückfahrt liegen zentral im
+      # Script, damit Dashboard-Knopf und 2-Wochen-Automation identisch
+      # fahren (und auch der Knopf eine Push-Nachricht schickt).
       - service: script.messfahrt_alle
 
   # ----------------------------------------------------------
   # MESSFAHRT-FLAG WATCHDOG
   # beschattung_messfahrt_running wird oben nur am Ende der Messfahrt
-  # zurückgesetzt — hinter einem delay von 3 Minuten. Ein HA-Neustart ODER ein
+  # zurückgesetzt — hinter mehreren delays (10 s, 12 Telegramme, 3 Min
+  # Kalibrierung, Rückfahrt, 1 Min). Ein HA-Neustart ODER ein
   # automation.reload in diesem Fenster bricht das Skript ab, das Flag bleibt
   # dann dauerhaft on. Folge: die Bedingung in beschattung_manual_erkennung
   # ist für immer false und die Manuell-Erkennung ist HAUSWEIT tot — lautlos,
   # ohne Fehler, ohne Selbstheilung. Genau das ist am 2026-08-23 aufgefallen
   # (Wohnzimmer-Raffstore per KNX-Taster geöffnet, nicht erkannt).
-  # Deshalb: nach 10 Minuten aufräumen (die Messfahrt braucht nur 3) und
+  # Deshalb: nach 10 Minuten aufräumen (die Messfahrt braucht ~5) und
   # zusätzlich bei jedem HA-Start. Ein Neustart mitten in der Messfahrt hat
   # die Messfahrt-Automation ohnehin getötet, das Flag ist dann nur Müll.
   # ----------------------------------------------------------
@@ -2513,7 +2511,7 @@
     description: >
       Sicherheitsnetz gegen ein hängendes
       input_boolean.beschattung_messfahrt_running. Bleibt das Flag länger als
-      10 Minuten on (Messfahrt dauert 3) oder wird HA neu gestartet, wird es
+      10 Minuten on (Messfahrt dauert ~5) oder wird HA neu gestartet, wird es
       abgeräumt — sonst bleibt die Manuell-Erkennung hausweit blockiert.
     mode: single
     trigger:

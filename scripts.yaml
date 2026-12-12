@@ -506,16 +506,30 @@ notify_garage_offen:
         title: "🚗 Garagentor offen"
         message: "{{ message }}"
 
-# Messfahrt-Knopf (Dashboard). Gleicher Rahmen wie die 2-wöchentliche
-# Automation beschattung_messfahrt_2_wochen: Flag an, damit Konvergenz und
-# Manuell-Erkennung stillhalten — sonst fuhr die Konvergenz in die
-# Kalibrierung und jede Kalibrierfahrt sperrte den Raum 1 h als "Hand".
+# Messfahrt für Dashboard-Knopf UND 2-Wochen-Automation
+# (beschattung_messfahrt_2_wochen rufen beide dieses Script auf):
+#   1. Push-Benachrichtigung
+#   2. Flag an, damit Konvergenz und Manuell-Erkennung stillhalten
+#   3. Ist-Positionen + Lamellen im Script-Kontext sichern
+#   4. 12 Fahrzeitmessungen anstoßen
+#   5. Vorherige Positionen zurückfahren, Auto-Stempel setzen, Flag aus
 # Bricht ein Neustart das Script im delay ab, räumt
-# beschattung_messfahrt_flag_watchdog das Flag ab.
+# beschattung_messfahrt_flag_watchdog das Flag ab. Die gesicherten
+# Positionen sind dann weg; die Konvergenz fährt den Sollzustand an.
 messfahrt_alle:
   alias: Alle Raffstores Messfahrt
   mode: single
   sequence:
+    # Die Meldung stand früher nur in der 2-Wochen-Automation — beim Start
+    # über den Dashboard-Knopf kam deshalb keine Push-Nachricht.
+    - service: script.notify_alle
+      continue_on_error: true
+      data:
+        title: Beschattung – Messfahrt
+        message: >-
+          KNX-Messfahrt aller Raffstores/Rollos startet jetzt. Die
+          Beschattungen fahren danach auf ihre vorherige Position zurück.
+
     - service: input_boolean.turn_on
       target:
         entity_id: input_boolean.beschattung_messfahrt_running
@@ -524,6 +538,52 @@ messfahrt_alle:
     # selben Moment überstimmt die Messfahrt — betraf zuerst die Garderobe,
     # weil sie als Erste direkt nach dem Flag dran ist.
     - delay: "00:00:10"
+    # Ist-Zustand VOR der Kalibrierung sichern. Bewusst KEINE Szene:
+    # scene.turn_on setzt Position und Lamellen direkt hintereinander, und
+    # bei KNX-Raffstores unterbricht der Tilt-Befehl die laufende
+    # Positionsfahrt (dieselbe Falle wie in der Konvergenz, dort wird
+    # dazwischen auf das Erreichen der Position gewartet). Deshalb merken
+    # wir uns Position + Tilt hier und fahren sie später getrennt zurück.
+    # -1 = KNX kennt (noch) keine Position → Raum wird nicht zurückgefahren.
+    - variables:
+        messfahrt_vorher:
+          - cover: cover.wardrobe_blinds
+            position: "{{ state_attr('cover.wardrobe_blinds', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.wardrobe_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.shelf_blinds
+            position: "{{ state_attr('cover.shelf_blinds', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.shelf_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.wc_eg_blinds
+            position: "{{ state_attr('cover.wc_eg_blinds', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.wc_eg_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.kitchen_blinds
+            position: "{{ state_attr('cover.kitchen_blinds', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.kitchen_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.dining_blinds
+            position: "{{ state_attr('cover.dining_blinds', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.dining_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.livingroom_blinds
+            position: "{{ state_attr('cover.livingroom_blinds', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.livingroom_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.terrace_blinds_2
+            position: "{{ state_attr('cover.terrace_blinds_2', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.terrace_blinds_2', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.wc_og_blinds
+            position: "{{ state_attr('cover.wc_og_blinds', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.wc_og_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.bathroom_blinds
+            position: "{{ state_attr('cover.bathroom_blinds', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.bathroom_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.guest_shutter
+            position: "{{ state_attr('cover.guest_shutter', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.guest_shutter', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.office_shutter
+            position: "{{ state_attr('cover.office_shutter', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.office_shutter', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.bedroom_shutter
+            position: "{{ state_attr('cover.bedroom_shutter', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.bedroom_shutter', 'current_tilt_position') | int(-1) }}"
+
     - service: knx.send
       data: { address: "4/1/18", payload: 1 }
     - delay: "00:00:03"
@@ -571,9 +631,73 @@ messfahrt_alle:
     - service: knx.send
       data: { address: "4/2/98", payload: 1 }
 
-    # Fertig fahren lassen, Abschluss-Bewegung als Auto-Befehl stempeln,
-    # Flag aus → die Konvergenz holt alle Räume in den Sollzustand zurück.
+    # Fertig fahren lassen, dann die vorher gesicherten Positionen
+    # zurückfahren — noch während das Flag an ist. Sonst ließe die
+    # Konvergenz Räume mit Hand-/App-Sperre auf dem Kalibrier-Endstand
+    # stehen (die Sperre überspringt sie) und die Messfahrt wäre sichtbar.
     - delay: "00:03:00"
+
+    # Erst ALLE Positionen anstoßen (parallel, nicht 12× hintereinander),
+    # dann auf das Erreichen warten. Erst danach die Lamellen — ein
+    # Tilt-Befehl während der Fahrt würde diese abbrechen.
+    - repeat:
+        for_each: "{{ messfahrt_vorher }}"
+        sequence:
+          - if:
+              - condition: template
+                value_template: "{{ repeat.item.position | int(-1) >= 0 }}"
+            then:
+              - service: cover.set_cover_position
+                target:
+                  entity_id: "{{ repeat.item.cover }}"
+                data:
+                  position: "{{ repeat.item.position | int }}"
+    - wait_template: >-
+        {% set ns = namespace(fertig=true) %}
+        {% for r in messfahrt_vorher if r.position | int(-1) >= 0 %}
+          {% if (state_attr(r.cover, 'current_position') | int(-1) - r.position | int) | abs > 2 %}
+            {% set ns.fertig = false %}
+          {% endif %}
+        {% endfor %}
+        {{ ns.fertig }}
+      timeout: "00:03:00"
+      continue_on_timeout: true
+    - repeat:
+        for_each: "{{ messfahrt_vorher }}"
+        sequence:
+          - if:
+              - condition: template
+                value_template: "{{ repeat.item.tilt | int(-1) >= 0 }}"
+            then:
+              - service: cover.set_cover_tilt_position
+                target:
+                  entity_id: "{{ repeat.item.cover }}"
+                data:
+                  tilt_position: "{{ repeat.item.tilt | int }}"
+
+    # Bad-Privacy hat Vorrang: Licht an → nicht auf die alte Offen-Position
+    # zurück (der gesicherte Zustand kann während der Messfahrt veralten).
+    - if:
+        - condition: state
+          entity_id: input_boolean.badezimmer_privacy_active
+          state: "on"
+      then:
+        - service: cover.set_cover_position
+          target:
+            entity_id: cover.bathroom_blinds
+          data:
+            position: 0
+        - delay: "00:00:03"
+        - service: cover.set_cover_tilt_position
+          target:
+            entity_id: cover.bathroom_blinds
+          data:
+            tilt_position: 0
+
+    # Rückfahrt in Ruhe zu Ende fahren lassen. Danach die Abschluss-
+    # Bewegung als Auto-Befehl stempeln, Flag aus → die Konvergenz
+    # übernimmt wieder (Sollzustand Tag/Nacht/Hitze).
+    - delay: "00:00:30"
     - service: input_datetime.set_datetime
       target:
         entity_id:
