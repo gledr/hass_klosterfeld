@@ -1656,6 +1656,9 @@
               waketime: true
               waketime_aktiv: input_boolean.gast_modus_wohnkueche
               waketime_fix: 10
+              # Von Hand zum Lüften geöffnet → die manuelle Sperre gilt auch
+              # nachts (1 h, dann regulär zu).
+              manual_nacht: true
               lock: input_boolean.beschattung_lock_kueche
               manual: input_boolean.beschattung_manual_kueche
             - name: Esszimmer
@@ -1667,6 +1670,9 @@
               waketime: true
               waketime_aktiv: input_boolean.gast_modus_wohnkueche
               waketime_fix: 10
+              # Von Hand zum Lüften geöffnet → die manuelle Sperre gilt auch
+              # nachts (1 h, dann regulär zu).
+              manual_nacht: true
               lock: input_boolean.beschattung_lock_esszimmer
               manual: input_boolean.beschattung_manual_esszimmer
             - name: Wohnzimmer
