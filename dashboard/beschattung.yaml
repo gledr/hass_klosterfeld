@@ -287,9 +287,10 @@ views:
                 content: >
                   🔒 **Sperre** — du hast pausiert, hält bis Mitternacht.
                   ✋ **Hand** — automatisch erkannt, weil die Beschattung ohne
-                  Auftrag gefahren ist; läuft nach 1 h ab (Terrasse 2 h, Büro
-                  erst beim Tag/Nacht-Wechsel) oder beim nächsten
-                  Tag/Nacht-Wechsel. Beide grau = Automation arbeitet.
+                  Auftrag gefahren ist; läuft nach der eingestellten Dauer ab
+                  (Regler „Hand-Sperre" oben, Terrasse fest 2 h). In Räumen
+                  mit Nacht-Sperre gilt sie auch nachts. Beide grau =
+                  Automation arbeitet.
 
                   Farbe der Raum-Kachel: **rot** gesperrt · **lila** äußerer
                   Grund (Tür/Fenster offen, Privacy, Gast) · **amber** Hand ·
@@ -390,7 +391,7 @@ views:
       ###########################################################################
       # SCHNELL-AKTIONEN                                                        #
       # Fahren direkt → die Automation liest das als Hand-Bedienung und lässt   #
-      # die Räume 1 h in Ruhe (Terrasse 2 h, Büro bis zum Tag/Nacht-Wechsel).   #
+      # die Räume für die GUI-Dauer in Ruhe (Terrasse 2 h).                     #
       # Nicht gewollt → "Alles freigeben".                                      #
       ###########################################################################
       - type: grid
@@ -585,6 +586,10 @@ views:
                 label: Nacht
               - entity: input_number.beschattung_nacht_verzoegerung
                 name: Schließen nach Dämmerung
+              - type: section
+                label: Hand-Sperre
+              - entity: input_number.beschattung_manual_timeout
+                name: Dauer (alle außer Terrasse)
 
           - type: custom:expander-card
             title: Wie funktioniert das?
@@ -614,6 +619,16 @@ views:
                   **Nacht-Verzögerung**: Wartezeit nach Dämmerungs-Ende, bis alles
                   zufährt. 0 = sofort mit der Flanke. Aufgefahren wird unabhängig
                   davon immer sofort bei Tagesbeginn.
+
+                  **Hand-Sperre**: Dauer, die ein KNX-Taster-/App-Eingriff
+                  die Automation blockiert — für alle Räume gleich, ab dem
+                  letzten Eingriff. In Räumen mit Nacht-Sperre (z. B. Küche,
+                  Bad, Schlafzimmer) gilt sie ausdrücklich auch nachts, auch
+                  wenn das Fenster offen ist. Standard 60 min, bis 12 h
+                  einstellbar. Die **Terrasse** bleibt bei fest 2 h (langer
+                  Aufenthalt draußen). Nach Ablauf fährt die Automation wieder
+                  regulär; der Override wird beim Dämmerungs-Wechsel nicht
+                  mehr weggewischt.
 
       ###########################################################################
       # STANDARD-MODUS + GAST-MODUS                                             #

@@ -195,7 +195,7 @@ views:
       ###########################################################################
       # SCHNELL-AKTIONEN                                                        #
       # Fahren direkt → die Beschattung liest das als Hand-Bedienung und lässt  #
-      # die Räume danach 1 h in Ruhe (Terrasse 2 h, Büro bis Tag/Nacht).        #
+      # die Räume danach für die GUI-Dauer in Ruhe (Terrasse 2 h).              #
       ###########################################################################
       - type: grid
         column_span: 2

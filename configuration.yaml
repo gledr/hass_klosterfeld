@@ -1153,7 +1153,8 @@ input_boolean:
     initial: false
   # Manuell erkannte Bedienung: setzt die Konvergenz-Automation automatisch,
   # wenn eine Beschattung bewegt wird, ohne dass sie den Auftrag hatte.
-  # Gilt 1 Stunde (Terrasse 2 h), dann greift die Automation wieder ein.
+  # Gilt für die Dauer aus input_number.beschattung_manual_timeout
+  # (Terrasse 2 h), dann greift die Automation wieder ein.
   # Manuell abschaltbar (Dashboard).
   beschattung_manual_garderobe:
     name: Manuell erkannt – Garderobe
@@ -1466,6 +1467,21 @@ input_number:
     initial: 30
     unit_of_measurement: "min"
     icon: mdi:weather-night
+  # Dauer der manuellen Sperre (KNX-Taster, App, Hand-Chip) ab dem letzten
+  # Eingriff. Gilt für ALLE Räume außer der Terrasse — die behält bewusst
+  # ihre längere Sperre (manual_timeout: 7200 = 2 h) für den Aufenthalt
+  # draußen. Nach Ablauf räumt beschattung_manual_ablauf_reset den Schalter
+  # ab und die Konvergenz fährt wieder regulär.
+  # 60 min = bisheriges Verhalten. Bis 720 min (12 h), damit ein Override
+  # bei offenem Fenster auch über Nacht gehalten werden kann.
+  beschattung_manual_timeout:
+    name: Beschattung – Dauer der Hand-Sperre
+    min: 15
+    max: 720
+    step: 15
+    initial: 60
+    unit_of_measurement: "min"
+    icon: mdi:gesture-tap
   # Heizsaison: Ø-Außentemperatur (sensor.outdoor_temperature_avg blendet
   # Ist-Wert und Tagesprognose) unter dieser Schwelle = Heizsaison, also
   # Winterbetrieb. Siehe binary_sensor.heizsaison (template.yaml) für die

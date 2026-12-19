@@ -1463,8 +1463,10 @@
   #
   # Manuelle Eingriffe werden erkannt (Automation beschattung_manual_erkennung):
   #   Bewegt sich eine Beschattung, ohne dass die Konvergenz sie gerade
-  #   beauftragt hat, gilt das als manuell. Der Raum wird bis zum nächsten
-  #   Tag/Nacht-Wechsel nicht mehr angefasst (Nacht schließt trotzdem).
+  #   beauftragt hat, gilt das als manuell. Der Raum wird für die Dauer aus
+  #   input_number.beschattung_manual_timeout (GUI, Standard 60 min) nicht
+  #   angefasst; in Räumen mit manual_nacht gilt das auch nachts. Nur die
+  #   Terrasse hat fest 2 h.
   # =========================================================
 
   - id: beschattung_konvergenz
@@ -1543,6 +1545,11 @@
       # nächsten /15-Lauf zu warten)
       - platform: state
         entity_id: input_number.beschattung_nacht_verzoegerung
+      # Dauer der Hand-Sperre verstellt → sofort neu bewerten (statt bis zum
+      # nächsten /15-Lauf zu warten). Eine Verkürzung räumt zusätzlich die
+      # beschattung_manual_ablauf_reset-Automation innerhalb einer Minute ab.
+      - platform: state
+        entity_id: input_number.beschattung_manual_timeout
       # Nacht-Verzögerung abgelaufen → jetzt zufahren. Ohne diesen Trigger
       # würde der Schließ-Zeitpunkt auf das /15-Raster gerundet, denn die
       # Dämmerungs-Flanke liegt zu diesem Zeitpunkt schon Minuten zurück.
@@ -1557,7 +1564,14 @@
             {{ now() >= (raw | as_datetime | as_local + timedelta(minutes=delay)) }}
           {% endif %}
     action:
-      # Manuelle Sperren beim Tag/Nacht-Wechsel löschen
+      # Manuelle Sperren beim Tag/Nacht-Wechsel löschen. Räume mit
+      # manual_nacht (Garderobe, Abstellraum, Küche, Esszimmer, WC OG, Bad,
+      # Schlafzimmer) bewusst NICHT: dort soll die eingestellte Sperr-Dauer
+      # (input_number.beschattung_manual_timeout) auch über die Dämmerung
+      # hinweg gelten. Früher wurde ein KNX-Override, der vor dem
+      # Dämmerungs-Ende kam, genau hier weggewischt und der Behang ist
+      # trotzdem nachts zugefahren. Für diese Räume räumt
+      # beschattung_manual_ablauf_reset nach Ablauf der Dauer auf.
       - if:
           - condition: template
             value_template: "{{ trigger.platform == 'state' and trigger.entity_id in ['binary_sensor.twilight', 'switch.twilight'] }}"
@@ -1565,18 +1579,11 @@
           - service: input_boolean.turn_off
             target:
               entity_id:
-                - input_boolean.beschattung_manual_garderobe
-                - input_boolean.beschattung_manual_abstellraum
                 - input_boolean.beschattung_manual_wc_eg
-                - input_boolean.beschattung_manual_kueche
-                - input_boolean.beschattung_manual_esszimmer
                 - input_boolean.beschattung_manual_wohnzimmer
                 - input_boolean.beschattung_manual_terrasse
-                - input_boolean.beschattung_manual_wc_og
-                - input_boolean.beschattung_manual_badezimmer
                 - input_boolean.beschattung_manual_gaestezimmer
                 - input_boolean.beschattung_manual_buero
-                - input_boolean.beschattung_manual_schlafzimmer
       # Nach Neustart: Reste einer vorherigen Messfahrt aufräumen
       - if:
           - condition: template
@@ -1626,7 +1633,7 @@
               dir: nord
               hitze_tilt: 0
               # Von Hand zum Lüften geöffnet → die manuelle Sperre gilt auch
-              # nachts (1 h, dann regulär zu).
+              # nachts (GUI-Dauer, dann regulär zu).
               manual_nacht: true
               lock: input_boolean.beschattung_lock_garderobe
               manual: input_boolean.beschattung_manual_garderobe
@@ -1636,7 +1643,7 @@
               dir: nord
               hitze_tilt: 0
               # Von Hand zum Lüften geöffnet → die manuelle Sperre gilt auch
-              # nachts (1 h, dann regulär zu).
+              # nachts (GUI-Dauer, dann regulär zu).
               manual_nacht: true
               lock: input_boolean.beschattung_lock_abstellraum
               manual: input_boolean.beschattung_manual_abstellraum
@@ -1657,7 +1664,7 @@
               waketime_aktiv: input_boolean.gast_modus_wohnkueche
               waketime_fix: 10
               # Von Hand zum Lüften geöffnet → die manuelle Sperre gilt auch
-              # nachts (1 h, dann regulär zu).
+              # nachts (GUI-Dauer, dann regulär zu).
               manual_nacht: true
               lock: input_boolean.beschattung_lock_kueche
               manual: input_boolean.beschattung_manual_kueche
@@ -1671,7 +1678,7 @@
               waketime_aktiv: input_boolean.gast_modus_wohnkueche
               waketime_fix: 10
               # Von Hand zum Lüften geöffnet → die manuelle Sperre gilt auch
-              # nachts (1 h, dann regulär zu).
+              # nachts (GUI-Dauer, dann regulär zu).
               manual_nacht: true
               lock: input_boolean.beschattung_lock_esszimmer
               manual: input_boolean.beschattung_manual_esszimmer
@@ -1714,7 +1721,7 @@
               dir: sued
               hitze_tilt: 25
               aussperr: true
-              # Manuelle Sperre: 2 h statt 1 h. Solange der Raffstore komplett
+              # Manuelle Sperre: fest 2 h statt GUI-Dauer. Solange der Raffstore komplett
               # offen ist (100 %), fährt die Automation nichts (man ist evtl.
               # draußen).
               manual_timeout: 7200
@@ -1735,7 +1742,7 @@
               dir: west
               hitze_tilt: 0
               # Von Hand zum Lüften geöffnet → die manuelle Sperre gilt auch
-              # nachts (1 h, dann regulär zu).
+              # nachts (GUI-Dauer, dann regulär zu).
               manual_nacht: true
               lock: input_boolean.beschattung_lock_wc_og
               manual: input_boolean.beschattung_manual_wc_og
@@ -1746,7 +1753,7 @@
               hitze_tilt: 0
               privacy: true
               # Nach dem Duschen von Hand zum Lüften aufgemacht → die manuelle
-              # Sperre gilt hier auch nachts (1 h, dann regulär zu).
+              # Sperre gilt hier auch nachts (GUI-Dauer, dann regulär zu).
               manual_nacht: true
               # Handtuchheizkörper an = es wurde geduscht → lüften. Nachts
               # Lamellen auf Sichtschutz (wie tagsüber) statt zu, solange kein
@@ -1780,10 +1787,10 @@
               # Gast-Modus: gleiche Logik wie Gästezimmer, da Schlafcouch
               waketime: true
               waketime_aktiv: input_boolean.beschattung_gast_aktiv_buero
-              # Von Hand gefahren (meist wegen Blendung) → bleibt bis zum
-              # nächsten Tag/Nacht-Wechsel stehen statt nur 1 h. Sonst fuhr
-              # die Konvergenz das Rollo mitten in die Blendung wieder auf.
-              manual_bis_wechsel: true
+              # Hand-Sperre wie überall: Dauer aus
+              # input_number.beschattung_manual_timeout (GUI einstellbar).
+              # Wer gegen Blendung länger zu bleiben will, stellt den Regler
+              # entsprechend hoch — kein Sonderfall mehr pro Raum.
               lock: input_boolean.beschattung_lock_buero
               manual: input_boolean.beschattung_manual_buero
             # Schlafzimmer: erst nach Wake-Zeit öffnen (Werktag 7 / WE 10)
@@ -1798,7 +1805,7 @@
               # bleiben. Ganz auf erst mit der Dämmerung (Tag-Modus).
               morgen_spalt: 25
               # Von Hand geöffnet (morgens vor der Wake-Zeit, abends zum
-              # Lüften) → die Sperre gilt auch nachts (1 h). Sonst fuhr die
+              # Lüften) → die Sperre gilt auch nachts (GUI-Dauer). Sonst fuhr die
               # Konvergenz das Rollo im Nacht-Modus sofort wieder zu.
               manual_nacht: true
               fenster: binary_sensor.fenster_schlafzimmer_window
@@ -1904,16 +1911,16 @@
                                 or (is_state('binary_sensor.workday_sensor', 'on')
                                     and is_state('device_tracker.iphone_von_sebastian', 'home')) %}
                   {{ twilight_on and b is not none and is_state(b, 'on') and gate }}
-                # Manuelle Sperre: Standard 1 h (Terrasse 2 h). Terrasse zusätzlich:
-                # solange komplett offen, keine Aktion (skip_fully_open).
-                # Nachts greift die Sperre nie — die Konvergenz schließt trotzdem.
-                # Ausnahme: Räume mit manual_nacht (Badezimmer, lüften).
-                # Räume mit manual_bis_wechsel (Büro): kein Timeout, die Sperre
-                # fällt erst beim Tag/Nacht-Wechsel.
+                # Manuelle Sperre: einheitliche Dauer für alle Räume aus
+                # input_number.beschattung_manual_timeout (Minuten, Standard 60).
+                # Nur die Terrasse hat weiterhin ihren festen Wert 7200 s (2 h).
+                # Terrasse zusätzlich: solange komplett offen, keine Aktion
+                # (skip_fully_open). Nachts greift die Sperre nur in Räumen mit
+                # manual_nacht (Lüften) — die Konvergenz schließt sonst trotzdem.
                 manual_block: >-
-                  {% set timeout = repeat.item.get('manual_timeout', 3600) %}
-                  {% set frisch = repeat.item.get('manual_bis_wechsel', false)
-                                  or (now() - states[repeat.item.manual].last_changed).total_seconds() < timeout %}
+                  {% set timeout = repeat.item.get('manual_timeout',
+                                    (states('input_number.beschattung_manual_timeout') | float(60) * 60)) %}
+                  {% set frisch = (now() - states[repeat.item.manual].last_changed).total_seconds() < timeout %}
                   {% set room_key = repeat.item.name | lower | replace('ä', 'ae') | replace('ö', 'oe') | replace('ü', 'ue') | replace(' ', '_') %}
                   {% set default = states('input_select.beschattung_default_' ~ room_key) %}
                   {% set skip = repeat.item.get('skip_fully_open', false) and cur_pos | int(-1) >= 99
@@ -2147,8 +2154,9 @@
   # Bewegt sich eine Beschattung, ohne dass die Konvergenz (oder eine der
   # Privacy-/Messfahrt-Automationen) GENAU DIESEN Raum vor <3 Min beauftragt
   # hat (input_datetime.beschattung_auto_<raum>), gilt das
-  # als manueller Eingriff. Der betroffene Raum wird für 1 Stunde von der
-  # Automation verschont (Terrasse: 2 h; bei komplett offenem Raffstore
+  # als manueller Eingriff. Der betroffene Raum wird für die GUI-Dauer von
+  # der Automation verschont (input_number.beschattung_manual_timeout,
+  # Terrasse: 2 h; bei komplett offenem Raffstore
   # fährt sie gar nichts — siehe manual_block).
   # ----------------------------------------------------------
   - id: beschattung_manual_erkennung
@@ -2157,7 +2165,8 @@
       Erkennt manuelle Eingriffe an jeder Beschattung (KNX-Taster, App,
       Hand). Bewegt sich eine Beschattung ohne vorherigen Auto-Befehl,
       wird input_boolean.beschattung_manual_<raum> gesetzt — die Konvergenz
-      fasst den Raum dann 1 Stunde lang nicht mehr an (Terrasse: 2 Stunden;
+      fasst den Raum dann für die Dauer aus
+      input_number.beschattung_manual_timeout nicht mehr an (Terrasse: 2 h;
       bei komplett offenem Raffstore keine Aktion, siehe manual_block).
     mode: queued
     trigger:
@@ -2219,7 +2228,7 @@
       # Nach HA-Neustart oder KNX-Reconnect kommt die Position erstmals (wieder)
       # rein: Attribut None → Wert bzw. Cover unavailable → verfügbar. Das ist
       # keine Handbedienung — sonst wäre nach jedem Neustart tagsüber jeder
-      # Raum 1 h gesperrt.
+      # Raum für die eingestellte Sperr-Dauer gesperrt.
       - condition: template
         value_template: >
           {{ trigger.from_state is not none
@@ -2275,18 +2284,19 @@
 
   # ----------------------------------------------------------
   # MANUELLE SPERREN BEIM TAG/NACHT-WECHSEL LÖSCHEN
-  # Sicherheitsnetz: die Konvergenz räumt die Sperren nach 1 h selbst ab
-  # (Terrasse 2 h, siehe manual_block). Hier wird beim Dämmerungs-Wechsel
-  # aufgeräumt — falls die Konvergenz den Wechsel verpasst (mode: single,
-  # längerer Lauf), sind die Sperren spätestens dann weg.
+  # Sicherheitsnetz: die Konvergenz räumt die Sperren nach der GUI-Dauer
+  # selbst ab (Terrasse 2 h, siehe manual_block). Hier wird beim
+  # Dämmerungs-Wechsel aufgeräumt — aber nur in Räumen OHNE manual_nacht.
+  # Wer nachts lüftet, soll die Sperre nicht an der Dämmerung verlieren.
   # ----------------------------------------------------------
   - id: beschattung_manual_reset_tag_nacht
     alias: "Beschattung – Manuelle Sperren beim Tag/Nacht-Wechsel zurücksetzen"
     description: >
-      Löscht alle manuell erkannten Sperren bei jedem Wechsel von Tag auf
-      Nacht (switch.twilight). Sicherheitsnetz: falls die Konvergenz den
-      Wechsel verpasst, sind die Sperren (Standard 1 h, Terrasse 2 h)
-      spätestens dann weg.
+      Löscht manuell erkannte Sperren in Räumen ohne manual_nacht bei jedem
+      Wechsel von Tag auf Nacht (switch.twilight). Sicherheitsnetz: falls
+      die Konvergenz den Wechsel verpasst, sind die Sperren spätestens dann
+      weg. manual_nacht-Räume laufen bis zum Timeout
+      (input_number.beschattung_manual_timeout).
     mode: single
     trigger:
       - platform: state
@@ -2316,36 +2326,35 @@
           {% else %}
             false
           {% endif %}
+    # manual_nacht-Räume (Garderobe, Abstellraum, Küche, Esszimmer, WC OG,
+    # Bad, Schlafzimmer) bleiben stehen: ihre Sperre läuft nach der
+    # eingestellten Dauer aus (siehe beschattung_manual_ablauf_reset).
     action:
       - service: input_boolean.turn_off
         target:
           entity_id:
-            - input_boolean.beschattung_manual_garderobe
-            - input_boolean.beschattung_manual_abstellraum
             - input_boolean.beschattung_manual_wc_eg
-            - input_boolean.beschattung_manual_kueche
-            - input_boolean.beschattung_manual_esszimmer
             - input_boolean.beschattung_manual_wohnzimmer
             - input_boolean.beschattung_manual_terrasse
-            - input_boolean.beschattung_manual_wc_og
-            - input_boolean.beschattung_manual_badezimmer
             - input_boolean.beschattung_manual_gaestezimmer
             - input_boolean.beschattung_manual_buero
-            - input_boolean.beschattung_manual_schlafzimmer
 
   # ----------------------------------------------------------
   # MANUELLE SPERREN NACH TIMEOUT LÖSCHEN
   # Die Konvergenz blockt einen Raum nur, solange die manuelle Sperre
-  # "frisch" ist (Standard 1 h, Terrasse 2 h). Der Schalter selbst blieb
-  # aber an, bis der Raum wieder gefahren wurde oder der Tag/Nacht-Wechsel
-  # kam — z. B. Schlafzimmer auf Position 100 (Ziel) blieb so dauerhaft
-  # "aktiv". Diese Automation räumt abgelaufene Sperren physisch ab.
+  # "frisch" ist (Dauer aus input_number.beschattung_manual_timeout, nur
+  # Terrasse fest 2 h). Der Schalter selbst blieb aber an, bis der Raum
+  # wieder gefahren wurde oder der Tag/Nacht-Wechsel kam — z. B.
+  # Schlafzimmer auf Position 100 (Ziel) blieb so dauerhaft "aktiv".
+  # Diese Automation räumt abgelaufene Sperren physisch ab.
   # ----------------------------------------------------------
   - id: beschattung_manual_ablauf_reset
     alias: "Beschattung – Abgelaufene manuelle Sperren löschen"
     description: >
       Schaltet input_boolean.beschattung_manual_<raum> ab, sobald der
-      Timeout abgelaufen ist (Standard 1 h, Terrasse 2 h).
+      Timeout abgelaufen ist (input_number.beschattung_manual_timeout,
+      Terrasse fest 2 h). Läuft jede Minute, damit eine Verkürzung des
+      Reglers sofort wirkt.
     mode: single
     trigger:
       - platform: time_pattern
@@ -2354,10 +2363,11 @@
       - variables:
           expired: >-
             {% set ns = namespace(l=[]) %}
-            {# buero fehlt absichtlich: Sperre gilt dort bis zum Tag/Nacht-Wechsel (manual_bis_wechsel) #}
-            {% for room in ['garderobe','abstellraum','wc_eg','kueche','esszimmer','wohnzimmer','terrasse','wc_og','badezimmer','gaestezimmer','schlafzimmer'] %}
+            {% set standard = states('input_number.beschattung_manual_timeout') | float(60) * 60 %}
+            {# Einheitliche Dauer für alle Räume, nur Terrasse bleibt bei 2 h. #}
+            {% for room in ['garderobe','abstellraum','wc_eg','kueche','esszimmer','wohnzimmer','terrasse','wc_og','badezimmer','gaestezimmer','buero','schlafzimmer'] %}
               {% set ent = 'input_boolean.beschattung_manual_' ~ room %}
-              {% set timeout = 7200 if room == 'terrasse' else 3600 %}
+              {% set timeout = 7200 if room == 'terrasse' else standard %}
               {% if is_state(ent, 'on') and (now() - states[ent].last_changed).total_seconds() >= timeout %}
                 {% set ns.l = ns.l + [ent] %}
               {% endif %}
