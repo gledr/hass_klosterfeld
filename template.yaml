@@ -216,56 +216,76 @@ sensor:
     unique_id: taupunkt_aussen
     unit_of_measurement: "°C"
     state: >
-      {% set T = states('sensor.outdoor_temperature') | float %}
-      {% set RH = states('sensor.outdoor_humidity') | float %}
-      {% set a = 17.27 %}
-      {% set b = 237.7 %}
-      {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
-      {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% set T = states('sensor.outdoor_temperature') | float(none) %}
+      {% set RH = states('sensor.outdoor_humidity') | float(none) %}
+      {% if T is none or RH is none or RH <= 0 %}
+        {{ none }}
+      {% else %}
+        {% set a = 17.27 %}
+        {% set b = 237.7 %}
+        {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
+        {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% endif %}
 
   - name: "Taupunkt Technikraum"
     unique_id: taupunkt_technikraum
     unit_of_measurement: "°C"
     state: >
-      {% set T = states('sensor.engineering_temperature') | float %}
-      {% set RH = states('sensor.engineering_humidity') | float %}
-      {% set a = 17.27 %}
-      {% set b = 237.7 %}
-      {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
-      {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% set T = states('sensor.engineering_temperature') | float(none) %}
+      {% set RH = states('sensor.engineering_humidity') | float(none) %}
+      {% if T is none or RH is none or RH <= 0 %}
+        {{ none }}
+      {% else %}
+        {% set a = 17.27 %}
+        {% set b = 237.7 %}
+        {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
+        {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% endif %}
 
   - name: "Taupunkt Hobby"
     unique_id: taupunkt_hobby
     unit_of_measurement: "°C"
     state: >
-      {% set T = states('sensor.hobby_temperature') | float %}
-      {% set RH = states('sensor.hobby_humidity') | float %}
-      {% set a = 17.27 %}
-      {% set b = 237.7 %}
-      {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
-      {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% set T = states('sensor.hobby_temperature') | float(none) %}
+      {% set RH = states('sensor.hobby_humidity') | float(none) %}
+      {% if T is none or RH is none or RH <= 0 %}
+        {{ none }}
+      {% else %}
+        {% set a = 17.27 %}
+        {% set b = 237.7 %}
+        {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
+        {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% endif %}
 
   - name: "Taupunkt Lager"
     unique_id: taupunkt_lager
     unit_of_measurement: "°C"
     state: >
-      {% set T = states('sensor.storage_temperature') | float %}
-      {% set RH = states('sensor.storage_humidity') | float %}
-      {% set a = 17.27 %}
-      {% set b = 237.7 %}
-      {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
-      {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% set T = states('sensor.storage_temperature') | float(none) %}
+      {% set RH = states('sensor.storage_humidity') | float(none) %}
+      {% if T is none or RH is none or RH <= 0 %}
+        {{ none }}
+      {% else %}
+        {% set a = 17.27 %}
+        {% set b = 237.7 %}
+        {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
+        {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% endif %}
 
   - name: "Taupunkt Schlafzimmer"
     unique_id: taupunkt_schlafzimmer
     unit_of_measurement: "°C"
     state: >
-      {% set T = states('sensor.bedroom') | float %}
-      {% set RH = states('sensor.bedroom_humidity') | float %}
-      {% set a = 17.27 %}
-      {% set b = 237.7 %}
-      {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
-      {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% set T = states('sensor.bedroom') | float(none) %}
+      {% set RH = states('sensor.bedroom_humidity') | float(none) %}
+      {% if T is none or RH is none or RH <= 0 %}
+        {{ none }}
+      {% else %}
+        {% set a = 17.27 %}
+        {% set b = 237.7 %}
+        {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
+        {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% endif %}
 
   - name: "Outdoor Humidity"
     unique_id: outdoor_humidity_met
@@ -278,7 +298,7 @@ sensor:
     unique_id: ventilation_technikraum_level
     state: >
       {% set RH = states('sensor.engineering_humidity') | float(0) %}
-      {% set delta = (states('sensor.taupunkt_technikraum') | float) - (states('sensor.taupunkt_aussen') | float) %}
+      {% set delta = (states('sensor.taupunkt_technikraum') | float(0)) - (states('sensor.taupunkt_aussen') | float(0)) %}
       {% if RH < 55 %}
         Luftfeuchtigkeit Okay
       {% elif delta > 2 %}
@@ -293,7 +313,7 @@ sensor:
     unique_id: ventilation_hobby_level
     state: >
       {% set RH = states('sensor.hobby_humidity') | float(0) %}
-      {% set delta = (states('sensor.taupunkt_hobby') | float) - (states('sensor.taupunkt_aussen') | float) %}
+      {% set delta = (states('sensor.taupunkt_hobby') | float(0)) - (states('sensor.taupunkt_aussen') | float(0)) %}
       {% if RH < 55 %}
         Luftfeuchtigkeit Okay
       {% elif delta > 2 %}
@@ -308,7 +328,7 @@ sensor:
     unique_id: ventilation_lager_level
     state: >
       {% set RH = states('sensor.storage_humidity') | float(0) %}
-      {% set delta = (states('sensor.taupunkt_lager') | float) - (states('sensor.taupunkt_aussen') | float) %}
+      {% set delta = (states('sensor.taupunkt_lager') | float(0)) - (states('sensor.taupunkt_aussen') | float(0)) %}
       {% if RH < 55 %}
         Luftfeuchtigkeit Okay
       {% elif delta > 2 %}
@@ -323,7 +343,7 @@ sensor:
     unique_id: ventilation_schlafzimmer_level
     state: >
       {% set RH = states('sensor.bedroom_humidity') | float(0) %}
-      {% set delta = (states('sensor.taupunkt_schlafzimmer') | float) - (states('sensor.taupunkt_aussen') | float) %}
+      {% set delta = (states('sensor.taupunkt_schlafzimmer') | float(0)) - (states('sensor.taupunkt_aussen') | float(0)) %}
       {% if RH < 55 %}
         Luftfeuchtigkeit Okay
       {% elif delta > 2 %}
@@ -338,18 +358,22 @@ sensor:
     unique_id: taupunkt_garage
     unit_of_measurement: "°C"
     state: >
-      {% set T = states('sensor.garagentor_garage_temperature') | float %}
-      {% set RH = states('sensor.garagentor_garage_humidity') | float %}
-      {% set a = 17.27 %}
-      {% set b = 237.7 %}
-      {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
-      {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% set T = states('sensor.garagentor_garage_temperature') | float(none) %}
+      {% set RH = states('sensor.garagentor_garage_humidity') | float(none) %}
+      {% if T is none or RH is none or RH <= 0 %}
+        {{ none }}
+      {% else %}
+        {% set a = 17.27 %}
+        {% set b = 237.7 %}
+        {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
+        {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% endif %}
 
   - name: "Lüftung Garage"
     unique_id: ventilation_garage_level
     state: >
       {% set RH = states('sensor.garagentor_garage_humidity') | float(0) %}
-      {% set delta = (states('sensor.taupunkt_garage') | float) - (states('sensor.taupunkt_aussen') | float) %}
+      {% set delta = (states('sensor.taupunkt_garage') | float(0)) - (states('sensor.taupunkt_aussen') | float(0)) %}
       {% if RH < 50 %}
         Luftfeuchtigkeit Okay
       {% elif delta > 2 %}
@@ -364,18 +388,22 @@ sensor:
     unique_id: taupunkt_vorraum
     unit_of_measurement: "°C"
     state: >
-      {% set T = states('sensor.basement_hallway_temperture') | float %}
-      {% set RH = states('sensor.basement_hallway_humidity') | float %}
-      {% set a = 17.27 %}
-      {% set b = 237.7 %}
-      {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
-      {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% set T = states('sensor.basement_hallway_temperture') | float(none) %}
+      {% set RH = states('sensor.basement_hallway_humidity') | float(none) %}
+      {% if T is none or RH is none or RH <= 0 %}
+        {{ none }}
+      {% else %}
+        {% set a = 17.27 %}
+        {% set b = 237.7 %}
+        {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
+        {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% endif %}
 
   - name: "Lüftung Vorraum"
     unique_id: ventilation_vorraum_level
     state: >
       {% set RH = states('sensor.basement_hallway_humidity') | float(0) %}
-      {% set delta = (states('sensor.taupunkt_vorraum') | float) - (states('sensor.taupunkt_aussen') | float) %}
+      {% set delta = (states('sensor.taupunkt_vorraum') | float(0)) - (states('sensor.taupunkt_aussen') | float(0)) %}
       {% if RH < 55 %}
         Luftfeuchtigkeit Okay
       {% elif delta > 2 %}
@@ -394,18 +422,22 @@ sensor:
     unique_id: taupunkt_kueche
     unit_of_measurement: "°C"
     state: >
-      {% set T = states('sensor.kitchen_temperature') | float %}
-      {% set RH = states('sensor.kitchen_humidity') | float %}
-      {% set a = 17.27 %}
-      {% set b = 237.7 %}
-      {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
-      {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% set T = states('sensor.kitchen_temperature') | float(none) %}
+      {% set RH = states('sensor.kitchen_humidity') | float(none) %}
+      {% if T is none or RH is none or RH <= 0 %}
+        {{ none }}
+      {% else %}
+        {% set a = 17.27 %}
+        {% set b = 237.7 %}
+        {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
+        {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% endif %}
 
   - name: "Lüftung Küche"
     unique_id: ventilation_kueche_level
     state: >
       {% set RH = states('sensor.kitchen_humidity') | float(0) %}
-      {% set delta = (states('sensor.taupunkt_kuche') | float) - (states('sensor.taupunkt_aussen') | float) %}
+      {% set delta = (states('sensor.taupunkt_kuche') | float(0)) - (states('sensor.taupunkt_aussen') | float(0)) %}
       {% if RH < 55 %}
         Luftfeuchtigkeit Okay
       {% elif delta > 2 %}
@@ -424,18 +456,22 @@ sensor:
     unique_id: taupunkt_badezimmer
     unit_of_measurement: "°C"
     state: >
-      {% set T = states('sensor.bathroom_temperature') | float %}
-      {% set RH = states('sensor.bthome_sensor_5447_humidity') | float %}
-      {% set a = 17.27 %}
-      {% set b = 237.7 %}
-      {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
-      {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% set T = states('sensor.bathroom_temperature') | float(none) %}
+      {% set RH = states('sensor.bthome_sensor_5447_humidity') | float(none) %}
+      {% if T is none or RH is none or RH <= 0 %}
+        {{ none }}
+      {% else %}
+        {% set a = 17.27 %}
+        {% set b = 237.7 %}
+        {% set alpha = ((a*T)/(b+T)) + (RH/100)|log %}
+        {{ ((b*alpha)/(a-alpha)) | round(2) }}
+      {% endif %}
 
   - name: "Lüftung Badezimmer"
     unique_id: ventilation_badezimmer_level
     state: >
       {% set RH = states('sensor.bthome_sensor_5447_humidity') | float(0) %}
-      {% set delta = (states('sensor.taupunkt_badezimmer') | float) - (states('sensor.taupunkt_aussen') | float) %}
+      {% set delta = (states('sensor.taupunkt_badezimmer') | float(0)) - (states('sensor.taupunkt_aussen') | float(0)) %}
       {% if RH < 55 %}
         Luftfeuchtigkeit Okay
       {% elif delta > 2 %}
