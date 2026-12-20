@@ -1703,9 +1703,9 @@
               # Blendschutz auch im Winter: tiefstehende Sonne im Gesicht,
               # unabhängig von Temperatur/Saison und Wochentag. Nur wenn
               # jemand im Raum ist (mit 30 Min Nachlauf) — ohne Person darf
-              # die Sonne rein. Im Gegensatz zum Hitzeschutz folgen die
-              # Lamellen hier NICHT dem Sonnenstand, sondern gehen fast ganz
-              # zu (blend_tilt), damit nichts blendet.
+              # die Sonne rein. Default tagsueber: Behang unten, Lamellen 50 %.
+              # Bei Blendung + Anwesenheit Lamellen fast zu (5 %). Ist die
+              # Sonne weg oder niemand mehr da, geht es zurueck auf 50 %.
               blend_sensor: binary_sensor.blendung_wohnzimmer
               blend_praesenz: true
               blend_tilt: 5
