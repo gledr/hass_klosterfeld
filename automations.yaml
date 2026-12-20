@@ -1505,12 +1505,16 @@
         entity_id:
           - binary_sensor.blendung_buero
           - binary_sensor.blendung_wohnzimmer
-      # Präsenz-Hold abgelaufen → Wohnzimmer/Terrasse wieder normal bewerten.
-      # Der Hold hält einen von Hand geöffneten Raffstore offen, solange
+      # Präsenz im Wohnzimmer → Blendungs-Präsenz-Gate neu bewerten. Der
+      # Präsenz-Hold hält einen von Hand geöffneten Raffstore offen, solange
       # jemand in der Wohnküche ist, plus praesenz_nachlauf (1800 s). Der
-      # Trigger liegt etwas über dem Nachlauf, damit die Bedingung beim
+      # Off-Trigger liegt etwas über dem Nachlauf, damit die Bedingung beim
       # Feuern sicher abgelaufen ist. Für den BEGINN des Holds braucht es
-      # keinen Trigger: der Hold verhindert nur Fahrten, er löst keine aus.
+      # sonst keinen Trigger — das Blendungs-Gate braucht ihn jetzt aber:
+      # jemand betritt den Raum und die Sonne steht schon im Südosten.
+      - platform: state
+        entity_id: binary_sensor.praesenzmelder_wohnzimmer
+        to: "on"
       - platform: state
         entity_id: binary_sensor.praesenzmelder_wohnzimmer
         to: "off"
@@ -1697,9 +1701,14 @@
               sonnenstand_min: 10
               sonnenstand_max: 70
               # Blendschutz auch im Winter: tiefstehende Sonne im Gesicht,
-              # unabhängig von Temperatur/Saison und Wochentag. Lamellen
-              # folgen dem Sonnenstand (wie im Hitzeschutz).
+              # unabhängig von Temperatur/Saison und Wochentag. Nur wenn
+              # jemand im Raum ist (mit 30 Min Nachlauf) — ohne Person darf
+              # die Sonne rein. Im Gegensatz zum Hitzeschutz folgen die
+              # Lamellen hier NICHT dem Sonnenstand, sondern gehen fast ganz
+              # zu (blend_tilt), damit nichts blendet.
               blend_sensor: binary_sensor.blendung_wohnzimmer
+              blend_praesenz: true
+              blend_tilt: 5
               # Präsenz-Hold: Die Automation fährt hier NICHTS mehr von selbst
               # hoch. Wer den Raffstore von Hand aufmacht, während jemand in
               # der Wohnküche ist, behält ihn offen — der Tag-Modus fasst ihn
@@ -1910,7 +1919,15 @@
                   {% set gate = (not repeat.item.get('blend_werktag', false))
                                 or (is_state('binary_sensor.workday_sensor', 'on')
                                     and is_state('device_tracker.iphone_von_sebastian', 'home')) %}
-                  {{ twilight_on and b is not none and is_state(b, 'on') and gate }}
+                  {# Wohnzimmer: Blendung nur, wenn jemand da ist. anwesend
+                     enthält bereits den praesenz_nachlauf (30 Min) und
+                     twilight. Der Vergleich gegen 'true' als String ist
+                     Absicht — ein truthy String hat am 2026-08-23 alle
+                     Raffstores hochgefahren (siehe anwesend). #}
+                  {% set praesenz_gate = (not repeat.item.get('blend_praesenz', false))
+                                         or (anwesend | string | lower == 'true') %}
+                  {{ twilight_on and b is not none and is_state(b, 'on') and gate
+                     and praesenz_gate }}
                 # Manuelle Sperre: einheitliche Dauer für alle Räume aus
                 # input_number.beschattung_manual_timeout (Minuten, Standard 60).
                 # Nur die Terrasse hat weiterhin ihren festen Wert 7200 s (2 h).
@@ -2031,6 +2048,8 @@
                   {% if mode == 'skip' %}-1
                   {% elif rtype == 'raffstore' %}
                     {% if mode == 'nacht' %}{{ 50 if sichtschutz_nacht | string | lower == 'true' else 0 }}
+                    {% elif mode == 'blend' and repeat.item.get('blend_tilt') is not none %}
+                      {{ repeat.item.blend_tilt }}
                     {% elif mode in ['hitze', 'blend'] and repeat.item.get('sonnenstand', false)
                             and state_attr('sun.sun', 'elevation') is not none %}
                       {# Profilwinkel p = atan(tan(Höhe) / cos(Azimut-Differenz zur

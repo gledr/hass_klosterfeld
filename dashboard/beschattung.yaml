@@ -149,8 +149,9 @@ views:
               - cover: cover.livingroom_blinds
               - lock: input_boolean.beschattung_lock_wohnzimmer
               - manual: input_boolean.beschattung_manual_wohnzimmer
-              - sonne: "is_state('binary_sensor.sonne_trifft_sued', 'on')"
+              - sonne: "is_state('binary_sensor.sonne_trifft_sued', 'on') or is_state('binary_sensor.blendung_wohnzimmer', 'on')"
               - grund: "'Gast bis 10:00' if is_state('input_boolean.gast_modus_wohnkueche', 'on') and now().hour < 10 else ''"
+              - info: "'Blendung (Lamellen 5 %)' if is_state('binary_sensor.blendung_wohnzimmer', 'on') and is_state('binary_sensor.praesenzmelder_wohnzimmer', 'on') else ''"
 
           - type: custom:decluttering-card
             template: beschattung_raum
