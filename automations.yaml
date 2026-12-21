@@ -1569,7 +1569,7 @@
           {% endif %}
     action:
       # Manuelle Sperren beim Tag/Nacht-Wechsel löschen. Räume mit
-      # manual_nacht (Garderobe, Abstellraum, Küche, Esszimmer, WC OG, Bad,
+      # manual_nacht (Garderobe, Abstellraum, WC EG, Küche, Esszimmer, WC OG, Bad,
       # Schlafzimmer) bewusst NICHT: dort soll die eingestellte Sperr-Dauer
       # (input_number.beschattung_manual_timeout) auch über die Dämmerung
       # hinweg gelten. Früher wurde ein KNX-Override, der vor dem
@@ -1583,7 +1583,6 @@
           - service: input_boolean.turn_off
             target:
               entity_id:
-                - input_boolean.beschattung_manual_wc_eg
                 - input_boolean.beschattung_manual_wohnzimmer
                 - input_boolean.beschattung_manual_terrasse
                 - input_boolean.beschattung_manual_gaestezimmer
@@ -1656,6 +1655,9 @@
               cover: cover.wc_eg_blinds
               type: raffstore
               no_hitze: true
+              # Von Hand zum Lüften geöffnet → die manuelle Sperre gilt auch
+              # nachts (GUI-Dauer, dann regulär zu).
+              manual_nacht: true
               lock: input_boolean.beschattung_lock_wc_eg
               manual: input_boolean.beschattung_manual_wc_eg
             - name: Küche
@@ -2345,14 +2347,13 @@
           {% else %}
             false
           {% endif %}
-    # manual_nacht-Räume (Garderobe, Abstellraum, Küche, Esszimmer, WC OG,
+    # manual_nacht-Räume (Garderobe, Abstellraum, WC EG, Küche, Esszimmer, WC OG,
     # Bad, Schlafzimmer) bleiben stehen: ihre Sperre läuft nach der
     # eingestellten Dauer aus (siehe beschattung_manual_ablauf_reset).
     action:
       - service: input_boolean.turn_off
         target:
           entity_id:
-            - input_boolean.beschattung_manual_wc_eg
             - input_boolean.beschattung_manual_wohnzimmer
             - input_boolean.beschattung_manual_terrasse
             - input_boolean.beschattung_manual_gaestezimmer
