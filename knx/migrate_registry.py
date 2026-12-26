@@ -7,6 +7,10 @@ verschieben, deshalb bricht das Skript ab, wenn die Sicherung schon existiert.
 
   python3 migrate_registry.py <core.entity_registry> <ga_map.json>          # nur anzeigen
   python3 migrate_registry.py <core.entity_registry> <ga_map.json> --write  # schreiben
+
+Ist Home Assistant schon ohne Umzug mit den neuen GAs gestartet, entstehen
+doppelte Entitaeten (_2). Dann zusaetzlich --neu-seit 2026-12-26T09:00 (UTC)
+angeben: KNX-Entitaeten, die seither angelegt wurden, werden vorher entfernt.
 """
 import collections, json, os, re, shutil, sys
 
@@ -16,6 +20,14 @@ backup = path + ".vor_knx_umbau"
 if os.path.exists(backup):
     sys.exit(f"Abbruch: {backup} existiert, der Umzug ist schon gelaufen.")
 data = json.load(open(path, encoding="utf-8"))
+if "--neu-seit" in sys.argv:
+    since = sys.argv[sys.argv.index("--neu-seit") + 1]
+    ents = data["data"]["entities"]
+    new = [e for e in ents if e["platform"] == "knx" and e.get("created_at", "") >= since]
+    data["data"]["entities"] = [e for e in ents if e not in new]
+    for e in new:
+        print("  entfernt (neu angelegt):", e["entity_id"], e["unique_id"])
+    print("entfernt:", len(new))
 moved, unknown, final = [], [], collections.defaultdict(list)
 for group in ("entities", "deleted_entities"):
     for e in data["data"].get(group, []):
