@@ -124,130 +124,130 @@ knx:
   # ========================
   light:
     - name: "Büro Licht"
-      address: "1/3/30"
-      state_address: "1/3/33"
-      brightness_address: "1/3/32"
-      brightness_state_address: "1/3/34"
+      address: "1/3/90"
+      state_address: "1/3/93"
+      brightness_address: "1/3/92"
+      brightness_state_address: "1/3/94"
     - name: "Guest Light"
-      address: "1/3/20"
-      state_address: "1/3/23"
-      brightness_address: "1/3/22"
-      brightness_state_address: "1/3/24"
-    - name: "Bedroom Bed Light-Left"
-      address: "1/3/40"
-      state_address: "1/3/43"
-      brightness_address: "1/3/42"
-      brightness_state_address: "1/3/44"
-    - name: "Bedroom Bed Light-Right"
-      address: "1/3/50"
-      state_address: "1/3/53"
-      brightness_address: "1/3/52"
-      brightness_state_address: "1/3/54"
-    - name: "Bedroom Main Light"
       address: "1/3/60"
       state_address: "1/3/63"
       brightness_address: "1/3/62"
       brightness_state_address: "1/3/64"
+    - name: "Bedroom Bed Light-Left"
+      address: "1/3/120"
+      state_address: "1/3/123"
+      brightness_address: "1/3/122"
+      brightness_state_address: "1/3/124"
+    - name: "Bedroom Bed Light-Right"
+      address: "1/3/150"
+      state_address: "1/3/153"
+      brightness_address: "1/3/152"
+      brightness_state_address: "1/3/154"
+    - name: "Bedroom Main Light"
+      address: "1/3/180"
+      state_address: "1/3/183"
+      brightness_address: "1/3/182"
+      brightness_state_address: "1/3/184"
     - name: "Gallery OG Light"
       address: "1/3/0"
       state_address: "1/3/3"
       brightness_address: "1/3/2"
       brightness_state_address: "1/3/4"
     - name: "WC OG Light"
-      address: "1/3/10"
-      state_address: "1/3/13"
-      brightness_address: "1/3/12"
-      brightness_state_address: "1/3/14"
+      address: "1/3/30"
+      state_address: "1/3/33"
+      brightness_address: "1/3/32"
+      brightness_state_address: "1/3/34"
     - name: "Bathroom Main Light"
-      address: "1/3/80"
-      state_address: "1/3/83"
-      brightness_address: "1/3/82"
-      brightness_state_address: "1/3/84"
+      address: "1/7/0"
+      state_address: "1/7/3"
+      brightness_address: "1/7/2"
+      brightness_state_address: "1/7/4"
     - name: "Bathroom Mirror Light"
-      address: "1/3/90"
-      state_address: "1/3/91"
+      address: "1/7/30"
+      state_address: "1/7/31"
     - name: "Stairway EG-OG Light"
-      address: "1/2/120"
-      state_address: "1/2/121"
+      address: "1/6/120"
+      state_address: "1/6/121"
     - name: "Shelf EG Light"
-      address: "1/2/30"
-      state_address: "1/2/31"
+      address: "1/2/90"
+      state_address: "1/2/91"
     - name: "Wardrobe Light"
       address: "1/2/0"
       state_address: "1/2/1"
     - name: "Entrance Light"
-      address: "1/2/10"
-      state_address: "1/2/3"
-      brightness_address: "1/2/12"
-      brightness_state_address: "1/2/14"
+      address: "1/2/30"
+      state_address: "1/2/33"
+      brightness_address: "1/2/32"
+      brightness_state_address: "1/2/34"
     - name: "WC EG Light"
-      address: "1/2/20"
-      state_address: "1/2/23"
-      brightness_address: "1/2/22"
-      brightness_state_address: "1/2/24"
-    - name: "Dining Light"
-      address: "1/2/80"
-      state_address: "1/2/83"
-      brightness_address: "1/2/82"
-      brightness_state_address: "1/2/84"
-    - name: "Livingroom Reading Light"
-      address: "1/2/100"
-      state_address: "1/2/103"
-      brightness_address: "1/2/102"
-      brightness_state_address: "1/2/104"
-    - name: "Livingroom Main Light"
-      address: "1/2/90"
-      state_address: "1/2/93"
-      brightness_address: "1/2/92"
-      brightness_state_address: "1/2/94"
-    - name: "Livingroom LED Stripes"
-      address: "1/2/110"
-      state_address: "1/2/113"
-      brightness_address: "1/2/112"
-      brightness_state_address: "1/2/114"
-    - name: "Licht Spuele Kueche"
       address: "1/2/60"
-      state_address: "1/2/61"
+      state_address: "1/2/63"
+      brightness_address: "1/2/62"
+      brightness_state_address: "1/2/64"
+    - name: "Dining Light"
+      address: "1/6/0"
+      state_address: "1/6/3"
+      brightness_address: "1/6/2"
+      brightness_state_address: "1/6/4"
+    - name: "Livingroom Reading Light"
+      address: "1/6/60"
+      state_address: "1/6/63"
+      brightness_address: "1/6/62"
+      brightness_state_address: "1/6/64"
+    - name: "Livingroom Main Light"
+      address: "1/6/30"
+      state_address: "1/6/33"
+      brightness_address: "1/6/32"
+      brightness_state_address: "1/6/34"
+    - name: "Livingroom LED Stripes"
+      address: "1/6/90"
+      state_address: "1/6/93"
+      brightness_address: "1/6/92"
+      brightness_state_address: "1/6/94"
+    - name: "Licht Spuele Kueche"
+      address: "1/2/180"
+      state_address: "1/2/181"
     - name: "Licht Vitrine Kueche"
-      address: "1/2/70"
-      state_address: "1/2/71"
+      address: "1/2/210"
+      state_address: "1/2/211"
     - name: "Licht Kueche Fenster"
-      address: "1/2/50"
-      state_address: "1/2/53"
-      brightness_address: "1/2/52"
-      brightness_state_address: "1/2/54"
+      address: "1/2/150"
+      state_address: "1/2/153"
+      brightness_address: "1/2/152"
+      brightness_state_address: "1/2/154"
     - name: "Licht Kueche Stiege"
-      address: "1/2/40"
-      state_address: "1/2/43"
-      brightness_address: "1/2/42"
-      brightness_state_address: "1/2/44"
+      address: "1/2/120"
+      state_address: "1/2/123"
+      brightness_address: "1/2/122"
+      brightness_state_address: "1/2/124"
     - name: "Engineering Light"
       address: "1/1/0"
       state_address: "1/1/1"
     - name: "Storage Light"
-      address: "1/1/10"
-      state_address: "1/1/11"
-    - name: "Hobby Light"
-      address: "1/1/20"
-      state_address: "1/1/21"
-    - name: "Basement Main Light"
       address: "1/1/30"
       state_address: "1/1/31"
+    - name: "Hobby Light"
+      address: "1/1/60"
+      state_address: "1/1/61"
+    - name: "Basement Main Light"
+      address: "1/1/90"
+      state_address: "1/1/91"
     - name: "Basement Wall Light"
-      address: "1/1/40"
-      state_address: "1/1/41"
+      address: "1/1/120"
+      state_address: "1/1/121"
     - name: "Stairs KG EG Light EG"
-      address: "1/1/50"
-      state_address: "1/1/51"
+      address: "1/1/150"
+      state_address: "1/1/151"
     - name: "Main Door Light"
       address: "1/4/0"
       state_address: "1/4/1"
     - name: "Terrace Light"
-      address: "1/4/20"
-      state_address: "1/4/21"
+      address: "1/4/60"
+      state_address: "1/4/61"
     - name: "Carport Light"
-      address: "1/4/10"
-      state_address: "1/4/11"
+      address: "1/4/30"
+      state_address: "1/4/31"
 
   # ========================
   # SENSORS
@@ -259,23 +259,23 @@ knx:
     # (z. B. 40 % = 4 von 10 Minuten bestromt). Die Thermostellantriebe selbst
     # kennen nur auf/zu.
     - name: "WC OG Stellwert"
-      state_address: "7/3/31"
+      state_address: "7/3/41"
       type: percent
       sync_state: true
     - name: "Gästezimmer Stellwert"
-      state_address: "7/3/46"
+      state_address: "7/3/81"
       type: percent
       sync_state: true
     - name: "Büro Stellwert"
-      state_address: "7/3/61"
+      state_address: "7/3/121"
       type: percent
       sync_state: true
     - name: "Schlafzimmer Stellwert"
-      state_address: "7/3/76"
+      state_address: "7/3/161"
       type: percent
       sync_state: true
     - name: "Badezimmer Stellwert"
-      state_address: "7/3/91"
+      state_address: "7/3/201"
       type: percent
       sync_state: true
     # HEIZUNG – SOLLWERT-RÜCKMELDUNG OG (DPT 9.001)
@@ -283,23 +283,23 @@ knx:
     # Die number-Entities lesen dieselbe GA als state_address; dieser Sensor
     # bleibt für Anzeige und History getrennt.
     - name: "WC OG Sollwert Ist"
-      state_address: "7/3/39"
+      state_address: "7/3/49"
       type: temperature
       sync_state: true
     - name: "Gästezimmer Sollwert Ist"
-      state_address: "7/3/54"
+      state_address: "7/3/89"
       type: temperature
       sync_state: true
     - name: "Büro Sollwert Ist"
-      state_address: "7/3/69"
+      state_address: "7/3/129"
       type: temperature
       sync_state: true
     - name: "Schlafzimmer Sollwert Ist"
-      state_address: "7/3/84"
+      state_address: "7/3/169"
       type: temperature
       sync_state: true
     - name: "Badezimmer Sollwert Ist"
-      state_address: "7/3/99"
+      state_address: "7/3/209"
       type: temperature
       sync_state: true
     # TEMPERATURE
@@ -377,10 +377,6 @@ knx:
       sync_state: true
 
     # HUMIDITY (Luftfeuchte)
-    - name: "Office Humidity"
-      state_address: "7/3/11"
-      type: "humidity"
-      sync_state: true
     - name: "Bedroom Humidity"
       state_address: "7/3/16"
       type: "humidity"
@@ -432,7 +428,7 @@ knx:
       type: "illuminance"
       sync_state: true
     - name: "Wohnküche Helligkeit"
-      state_address: "5/2/37"
+      state_address: "5/2/217"
       type: "illuminance"
       sync_state: true
     - name: "Garderobe Helligkeit"
@@ -647,72 +643,72 @@ knx:
       state_address: "1/3/6"
       type: "active_energy"
     - name: "Leistung WC OG Deckenlicht"
-      state_address: "1/3/15"
-      type: "power"
-    - name: "Arbeit WC OG Deckenlicht"
-      state_address: "1/3/16"
-      type: "active_energy"
-    - name: "Leistung Gästezimmer Deckenlicht"
-      state_address: "1/3/25"
-      type: "power"
-    - name: "Arbeit Gästerzimmer Deckenlicht"
-      state_address: "1/3/26"
-      type: "active_energy"
-    - name: "Leistung Büro Deckenlicht"
       state_address: "1/3/35"
       type: "power"
-    - name: "Arbeit Büro Deckenlicht"
+    - name: "Arbeit WC OG Deckenlicht"
       state_address: "1/3/36"
       type: "active_energy"
-    - name: "Leistung Schlafzimmer Deckenlicht"
+    - name: "Leistung Gästezimmer Deckenlicht"
       state_address: "1/3/65"
       type: "power"
-    - name: "Arbeit Schlafzimmer Deckenlicht"
+    - name: "Arbeit Gästerzimmer Deckenlicht"
       state_address: "1/3/66"
       type: "active_energy"
+    - name: "Leistung Büro Deckenlicht"
+      state_address: "1/3/95"
+      type: "power"
+    - name: "Arbeit Büro Deckenlicht"
+      state_address: "1/3/96"
+      type: "active_energy"
+    - name: "Leistung Schlafzimmer Deckenlicht"
+      state_address: "1/3/185"
+      type: "power"
+    - name: "Arbeit Schlafzimmer Deckenlicht"
+      state_address: "1/3/186"
+      type: "active_energy"
     - name: "Leistung Schlafzimmer LED Passiv"
-      state_address: "1/3/75"
+      state_address: "1/3/215"
       type: "power"
     - name: "Arbeit Schlafzimmer LED Passiv"
-      state_address: "1/3/76"
+      state_address: "1/3/216"
       type: "active_energy"
     - name: "Leistung Bad Deckenlicht"
-      state_address: "1/3/85"
+      state_address: "1/7/5"
       type: "power"
     - name: "Arbeit Bad Deckenlicht"
-      state_address: "1/3/86"
+      state_address: "1/7/6"
       type: "active_energy"
     - name: "Leistung Bad LED Passiv"
-      state_address: "1/3/105"
+      state_address: "1/7/65"
       type: "power"
     - name: "Arbeit Bad LED PAssiv"
-      state_address: "1/3/106"
+      state_address: "1/7/66"
       type: "active_energy"
     
 
   cover:
     - name: "Rollos Buero"
-      move_long_address: "4/2/80"          # GA for Up/Down (1-bit, DPT 1.008)
-      stop_address: "4/2/81"               # GA for Stop (1-bit)
-      position_address: "4/2/82"           # GA to set position (0–100%, DPT 5.001)
-      position_state_address: "4/2/84"     # GA to read position (0–100%, DPT 5.001)
+      move_long_address: "4/2/120"          # GA for Up/Down (1-bit, DPT 1.008)
+      stop_address: "4/2/121"               # GA for Stop (1-bit)
+      position_address: "4/2/122"           # GA to set position (0–100%, DPT 5.001)
+      position_state_address: "4/2/124"     # GA to read position (0–100%, DPT 5.001)
     - name: "Rollos Gast"
+      move_long_address: "4/2/90"          # GA for Up/Down (1-bit, DPT 1.008)
+      stop_address: "4/2/91"               # GA for Stop (1-bit)
+      position_address: "4/2/92"           # GA to set position (0–100%, DPT 5.001)
+      position_state_address: "4/2/94"     # GA to read position (0–100%, DPT 5.001)
+    - name: "Rollos Schlafzimmer"
       move_long_address: "4/2/60"          # GA for Up/Down (1-bit, DPT 1.008)
       stop_address: "4/2/61"               # GA for Stop (1-bit)
       position_address: "4/2/62"           # GA to set position (0–100%, DPT 5.001)
       position_state_address: "4/2/64"     # GA to read position (0–100%, DPT 5.001)
-    - name: "Rollos Schlafzimmer"
-      move_long_address: "4/2/40"          # GA for Up/Down (1-bit, DPT 1.008)
-      stop_address: "4/2/41"               # GA for Stop (1-bit)
-      position_address: "4/2/42"           # GA to set position (0–100%, DPT 5.001)
-      position_state_address: "4/2/44"     # GA to read position (0–100%, DPT 5.001)
     - name: "WC OG Blinds"
-      move_long_address: "4/2/20"
-      stop_address: "4/2/22"
-      position_address: "4/2/23"
-      position_state_address: "4/2/26"
-      angle_address: "4/2/24"
-      angle_state_address: "4/2/27"
+      move_long_address: "4/2/30"
+      stop_address: "4/2/32"
+      position_address: "4/2/33"
+      position_state_address: "4/2/36"
+      angle_address: "4/2/34"
+      angle_state_address: "4/2/37"
     - name: "Bathroom Blinds"
       move_long_address: "4/2/0"
       stop_address: "4/2/2"
@@ -721,12 +717,12 @@ knx:
       angle_address: "4/2/4"
       angle_state_address: "4/2/7"
     - name: "Shelf Blinds"
-      move_long_address: "4/1/20"
-      stop_address: "4/1/22"
-      position_address: "4/1/23"
-      position_state_address: "4/1/26"
-      angle_address: "4/1/24"
-      angle_state_address: "4/1/27"
+      move_long_address: "4/1/30"
+      stop_address: "4/1/32"
+      position_address: "4/1/33"
+      position_state_address: "4/1/36"
+      angle_address: "4/1/34"
+      angle_state_address: "4/1/37"
     - name: "Wardrobe Blinds"
       move_long_address: "4/1/0"
       stop_address: "4/1/2"
@@ -735,71 +731,71 @@ knx:
       angle_address: "4/1/4"
       angle_state_address: "4/1/7"
     - name: "WC EG Blinds"
-      move_long_address: "4/1/40"
-      stop_address: "4/1/42"
-      position_address: "4/1/43"
-      position_state_address: "4/1/46"
-      angle_address: "4/1/44"
-      angle_state_address: "4/1/47"
-    - name: "Kitchen Blinds"
       move_long_address: "4/1/60"
       stop_address: "4/1/62"
       position_address: "4/1/63"
       position_state_address: "4/1/66"
       angle_address: "4/1/64"
       angle_state_address: "4/1/67"
+    - name: "Kitchen Blinds"
+      move_long_address: "4/1/90"
+      stop_address: "4/1/92"
+      position_address: "4/1/93"
+      position_state_address: "4/1/96"
+      angle_address: "4/1/94"
+      angle_state_address: "4/1/97"
     - name: "Dining Blinds"
-      move_long_address: "4/1/80"
-      stop_address: "4/1/82"
-      position_address: "4/1/83"
-      position_state_address: "4/1/86"
-      angle_address: "4/1/84"
-      angle_state_address: "4/1/87"
-    - name: "Livingroom Blinds"
       move_long_address: "4/1/120"
       stop_address: "4/1/122"
       position_address: "4/1/123"
       position_state_address: "4/1/126"
       angle_address: "4/1/124"
       angle_state_address: "4/1/127"
+    - name: "Livingroom Blinds"
+      move_long_address: "4/1/180"
+      stop_address: "4/1/182"
+      position_address: "4/1/183"
+      position_state_address: "4/1/186"
+      angle_address: "4/1/184"
+      angle_state_address: "4/1/187"
     - name: "Terrace Blinds"
-      move_long_address: "4/1/100"
-      stop_address: "4/1/102"
-      position_address: "4/1/103"
-      position_state_address: "4/1/106"
-      angle_address: "4/1/104"
-      angle_state_address: "4/1/107"
+      move_long_address: "4/1/150"
+      stop_address: "4/1/152"
+      position_address: "4/1/153"
+      position_state_address: "4/1/156"
+      angle_address: "4/1/154"
+      angle_state_address: "4/1/157"
 
   switch:
     - name: "Bathroom Handtuchheizkoerper"
       address: "2/3/0"
       state_address: "2/3/1"
     - name: "Wohnzimmer Wandlicht Sperren"
-      address: "1/2/109"
+      address: "1/6/69"
     - name: "Messfahrt Raffstore Garderobe"
       address: "4/1/18"
     - name: "Messfahrt Raffstore Abstellraum"
-      address: "4/1/38"
+      address: "4/1/48"
     - name: "Messfahrt Raffstore WC EG"
-      address: "4/1/58"
-    - name: "Messfahrt Raffstore Küche"
       address: "4/1/78"
+    - name: "Messfahrt Raffstore Küche"
+      address: "4/1/108"
     - name: "Messfahrt Raffstore Esszimmer"
-      address: "4/1/98"
-    - name: "Messfahrt Raffstore Wohnzimmer"
-      address: "4/1/118"
-    - name: "Messfahrt Raffstore Terrasse"
       address: "4/1/138"
+    - name: "Messfahrt Raffstore Wohnzimmer"
+      address: "4/1/168"
+    - name: "Messfahrt Raffstore Terrasse"
+      address: "4/1/198"
     - name: "Messfahrt Raffstore Bad"
       address: "4/2/18"
     - name: "Messfahrt Raffstore WC OG"
-      address: "4/2/38"
+      address: "4/2/48"
     - name: "Messfahrt Rollo Schlafzimmer"
-      address: "4/2/58"
-    - name: "Messfahrt Rollo Gast"
       address: "4/2/78"
+    - name: "Messfahrt Rollo Gast"
+      address: "4/2/108"
     - name: "Messfahrt Rollo Büro"
-      address: "4/2/98"
+      address: "4/2/138"
     - name: "Twilight"
       address: "8/4/0"
 
@@ -832,10 +828,10 @@ knx:
   # ========================
   # Alle OG-Raeume (WC OG, Guest/Buero/Schlafzimmer/Badezimmer) nutzen dasselbe
   # KO-Schema; der WC war der Pilotfall. GAs je Raum aus ets_ga2.csv.
-  # 7/3/37 = Sollwert schreiben, 7/3/39 = aktueller Sollwert zurücklesen.
+  # 7/3/47 = Sollwert schreiben, 7/3/49 = aktueller Sollwert zurücklesen.
   # DPT 9.001 ist ein 2-Byte-Float in °C, deshalb type: temperature — HASS
   # rechnet °C selbst in das KNX-Telegramm um, es wird kein Rohwert
-  # angezeigt. Die Rückmeldung auf 7/3/39 ist wichtig: zeigt der Wert nach
+  # angezeigt. Die Rückmeldung auf 7/3/49 ist wichtig: zeigt der Wert nach
   # dem Schreiben plausibel °C an (21.5), stimmt die Kodierung.
   # min/step: Der WC ist klein und wird schnell überheizt — 5…30 °C in
   # 0,5-Schritten deckt Komfort, ECO und Nachtbetrieb ab.
@@ -843,14 +839,14 @@ knx:
   # Standard-Sollwert: 20 °C. Der eingestellte Wert steckt im Stellantrieb
   # selbst (Parameter in ETS), NICHT in dieser YAML — HASS kennt für number
   # kein "initial:" und schreibt beim Start auch nichts an den Bus, es liest
-  # den Sollwert nur über 7/3/39 zurück. Deshalb zeigt die Kachel im
+  # den Sollwert nur über 7/3/49 zurück. Deshalb zeigt die Kachel im
   # Dashboard 20 °C als Standard an, solange der Antrieb noch nichts
   # gemeldet hat. Damit im Gerät wirklich 20 °C stehen, muss der Wert im
   # ETS-Parameter des Stellantriebs hinterlegt sein.
   number:
     - name: "WC OG Sollwert"
-      address: "7/3/37"
-      state_address: "7/3/39"
+      address: "7/3/47"
+      state_address: "7/3/49"
       type: temperature
       min: 5
       max: 30
@@ -858,8 +854,8 @@ knx:
       mode: slider
       device_class: temperature
     - name: "Gästezimmer Sollwert"
-      address: "7/3/52"
-      state_address: "7/3/54"
+      address: "7/3/87"
+      state_address: "7/3/89"
       type: temperature
       min: 5
       max: 30
@@ -867,8 +863,8 @@ knx:
       mode: slider
       device_class: temperature
     - name: "Büro Sollwert"
-      address: "7/3/67"
-      state_address: "7/3/69"
+      address: "7/3/127"
+      state_address: "7/3/129"
       type: temperature
       min: 5
       max: 30
@@ -876,8 +872,8 @@ knx:
       mode: slider
       device_class: temperature
     - name: "Schlafzimmer Sollwert"
-      address: "7/3/82"
-      state_address: "7/3/84"
+      address: "7/3/167"
+      state_address: "7/3/169"
       type: temperature
       min: 5
       max: 30
@@ -885,8 +881,8 @@ knx:
       mode: slider
       device_class: temperature
     - name: "Badezimmer Sollwert"
-      address: "7/3/97"
-      state_address: "7/3/99"
+      address: "7/3/207"
+      state_address: "7/3/209"
       type: temperature
       min: 5
       max: 30
@@ -894,8 +890,8 @@ knx:
       mode: slider
       device_class: temperature
 
-  # Die 2-Byte-KOs "Manuel setpoint shift" (WC 7/3/35, Guest 7/3/50,
-  # Office 7/3/65, Schlafzimmer 7/3/80, Badezimmer 7/3/95) bleiben bewusst
+  # Die 2-Byte-KOs "Manuel setpoint shift" (WC 7/3/45, Guest 7/3/85,
+  # Office 7/3/125, Schlafzimmer 7/3/165, Badezimmer 7/3/205) bleiben bewusst
   # unbenutzt: Es ist
   # nicht geklärt, ob dieses KO den Sollwert dauerhaft pinnt, bis er von
   # Hand überschrieben wird. Solange das offen ist, wird dort nicht
@@ -906,19 +902,19 @@ knx:
     - name: "Gallerie Deckenlicht Mess-Reset"
       address: "1/3/7"
     - name: "WC OG Deckenlicht Mess-Reset"
-      address: "1/3/17"
-    - name: "Gästezimmer Deckenlicht Mess-Reset"
-      address: "1/3/27"
-    - name: "Büro Deckenlicht Mess-Reset"
       address: "1/3/37"
-    - name: "Schlafzimmer Deckenlicht Mess-Reset"
+    - name: "Gästezimmer Deckenlicht Mess-Reset"
       address: "1/3/67"
+    - name: "Büro Deckenlicht Mess-Reset"
+      address: "1/3/97"
+    - name: "Schlafzimmer Deckenlicht Mess-Reset"
+      address: "1/3/187"
     - name: "Schlafzimmer LED Stripe Mess-Reset"
-      address: "1/3/77"
+      address: "1/3/217"
     - name: "Bad Deckenlicht Mess-Reset"
-      address: "1/3/87"
+      address: "1/7/7"
     - name: "Bad LED Stripe Mess-Reset"
-      address: "1/3/107"
+      address: "1/7/67"
     - name: "Reset Bezug L1"
       address: "2/0/42"
     - name: "Reset Bezug L2"
@@ -939,50 +935,50 @@ knx:
     # das ist ein Tastbefehl ohne Zustand, kein Schaltzustand. Ein switch
     # würde zusätzlich einen Zustand behaupten, den es hier nicht gibt.
     - name: "WC OG Sollwert Plus"
-      address: "7/3/34"
+      address: "7/3/44"
       payload: 1
       payload_length: 0
     - name: "WC OG Sollwert Minus"
-      address: "7/3/34"
+      address: "7/3/44"
       payload: 0
       payload_length: 0
 
     # Sollwert-Korrektur der übrigen OG-Stellantriebe: das 1-Bit-KO
     # "Manual setpoint shift" (1 = eine Stufe höher, 0 = eine Stufe
-    # niedriger, DPT 1.007/DPM 1.004) — genau die Rolle, die 7/3/34 beim WC
+    # niedriger, DPT 1.007/DPM 1.004) — genau die Rolle, die 7/3/44 beim WC
     # hat. Bewusst button und nicht switch: Tastbefehl ohne Zustand.
-    # GAs (ets_ga2.csv): Guest 7/3/49, Office 7/3/64, Schlafzimmer 7/3/79,
-    # Badezimmer 7/3/94.
+    # GAs (ets_ga2.csv): Guest 7/3/84, Office 7/3/124, Schlafzimmer 7/3/164,
+    # Badezimmer 7/3/204.
     - name: "Gästezimmer Sollwert Plus"
-      address: "7/3/49"
+      address: "7/3/84"
       payload: 1
       payload_length: 0
     - name: "Gästezimmer Sollwert Minus"
-      address: "7/3/49"
+      address: "7/3/84"
       payload: 0
       payload_length: 0
     - name: "Büro Sollwert Plus"
-      address: "7/3/64"
+      address: "7/3/124"
       payload: 1
       payload_length: 0
     - name: "Büro Sollwert Minus"
-      address: "7/3/64"
+      address: "7/3/124"
       payload: 0
       payload_length: 0
     - name: "Schlafzimmer Sollwert Plus"
-      address: "7/3/79"
+      address: "7/3/164"
       payload: 1
       payload_length: 0
     - name: "Schlafzimmer Sollwert Minus"
-      address: "7/3/79"
+      address: "7/3/164"
       payload: 0
       payload_length: 0
     - name: "Badezimmer Sollwert Plus"
-      address: "7/3/94"
+      address: "7/3/204"
       payload: 1
       payload_length: 0
     - name: "Badezimmer Sollwert Minus"
-      address: "7/3/94"
+      address: "7/3/204"
       payload: 0
       payload_length: 0
 
@@ -995,25 +991,25 @@ knx:
     # KO "Control value >0% send status" (Objekt 14): 1 = Regler fordert
     # Wärme. Das ist NICHT "Ventil ist offen" — bei PWM wird der thermische
     # Antrieb im Takt bestromt. Echten Ventilstatus liefert Objekt 15
-    # (nur für Schlafzimmer Kreis 2 auf 7/3/88 vorhanden).
+    # (nur für Schlafzimmer Kreis 2 auf 7/6/13 vorhanden).
     - name: "WC OG Wärmeanforderung"
-      state_address: "7/3/30"
+      state_address: "7/3/40"
       sync_state: true
     - name: "Gästezimmer Wärmeanforderung"
-      state_address: "7/3/45"
+      state_address: "7/3/80"
       sync_state: true
     - name: "Büro Wärmeanforderung"
-      state_address: "7/3/60"
+      state_address: "7/3/120"
       sync_state: true
     - name: "Schlafzimmer Wärmeanforderung"
-      state_address: "7/3/75"
+      state_address: "7/3/160"
       sync_state: true
     # Schlafzimmer hat zwei Heizkreise; Kreis 2 meldet nur 1 Bit (kein %)
     - name: "Schlafzimmer Ventil Kreis 2 offen"
-      state_address: "7/3/88"
+      state_address: "7/6/13"
       sync_state: true
     - name: "Badezimmer Wärmeanforderung"
-      state_address: "7/3/90"
+      state_address: "7/3/200"
       sync_state: true
     # Bewegungsmelder / Präsenz / Locks / Twilight
     - name: "Twilight"
@@ -1028,10 +1024,10 @@ knx:
       state_address: "5/2/4"
       device_class: presence
     - name: "Präsenzmelder Wohnzimmer"
-      state_address: "5/2/20"
+      state_address: "5/2/200"
       device_class: presence
     - name: "Präsenzmelder Wohnzimmer HVAC"
-      state_address: "5/2/36"
+      state_address: "5/2/216"
       device_class: presence
     - name: "Helligkeit Nord Lock"
       state_address: "8/4/5"
