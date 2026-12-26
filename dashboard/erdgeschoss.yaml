@@ -26,7 +26,7 @@ sections:
         icon: mdi:sofa
         badges:
           - type: entity
-            entity: binary_sensor.praesenzmelder_wohnzimmer
+            entity: binary_sensor.prasenzmelder_wohnzimmer
             show_state: false
             color: green
 
@@ -34,7 +34,7 @@ sections:
       # deshalb Festwert-Knöpfe statt eines Schiebers, dessen untere
       # Hälfte nur flackern produziert.
       - type: custom:mushroom-light-card
-        entity: light.livingroom_main_light
+        entity: light.livingroom_main_light_2
         name: Deckenlicht
       - type: custom:mushroom-chips-card
         alignment: center
@@ -46,7 +46,7 @@ sections:
               action: call-service
               service: light.turn_on
               target:
-                entity_id: light.livingroom_main_light
+                entity_id: light.livingroom_main_light_2
               data:
                 brightness_pct: 50
           - type: template
@@ -56,7 +56,7 @@ sections:
               action: call-service
               service: light.turn_on
               target:
-                entity_id: light.livingroom_main_light
+                entity_id: light.livingroom_main_light_2
               data:
                 brightness_pct: 75
           - type: template
@@ -66,19 +66,19 @@ sections:
               action: call-service
               service: light.turn_on
               target:
-                entity_id: light.livingroom_main_light
+                entity_id: light.livingroom_main_light_2
               data:
                 brightness_pct: 100
       - type: custom:mushroom-light-card
-        entity: light.livingroom_reading_light
+        entity: light.livingroom_reading_light_2
         name: Leselicht
         show_brightness_control: true
       - type: custom:mushroom-light-card
-        entity: light.livingroom_led_stripes
+        entity: light.livingroom_led_stripes_2
         name: LED-Stripes
         show_brightness_control: true
       - type: custom:mushroom-cover-card
-        entity: cover.livingroom_blinds
+        entity: cover.livingroom_blinds_2
         name: Raffstore
         show_position_control: true
         show_tilt_position_control: true
@@ -254,25 +254,25 @@ sections:
             entity: sensor.kitchen_humidity
 
       - type: custom:mushroom-light-card
-        entity: light.licht_kueche_fenster
+        entity: light.stairway_eg_og_light_2
         name: Stiege
         show_brightness_control: true
       - type: custom:mushroom-light-card
-        entity: light.licht_kueche_fenster_2
+        entity: light.licht_kueche_fenster_3
         name: Fenster
         show_brightness_control: true
       - type: custom:mushroom-light-card
-        entity: light.licht_spuele_kueche
+        entity: light.licht_spuele_kueche_2
         name: Spüle
         grid_options:
           columns: 6
       - type: custom:mushroom-light-card
-        entity: light.licht_vitrine_kueche
+        entity: light.licht_vitrine_kueche_2
         name: Vitrine
         grid_options:
           columns: 6
       - type: custom:mushroom-cover-card
-        entity: cover.kitchen_blinds
+        entity: cover.kitchen_blinds_2
         name: Raffstore (Lamellen)
         show_tilt_position_control: true
       - type: custom:decluttering-card
@@ -292,11 +292,11 @@ sections:
         icon: mdi:table-chair
 
       - type: custom:mushroom-light-card
-        entity: light.esszimmer_licht
+        entity: light.dining_light
         name: Esstisch
         show_brightness_control: true
       - type: custom:mushroom-cover-card
-        entity: cover.dining_blinds
+        entity: cover.livingroom_blinds
         name: Raffstore (Lamellen)
         show_tilt_position_control: true
 
@@ -323,7 +323,7 @@ sections:
         grid_options:
           columns: 6
       - type: custom:mushroom-light-card
-        entity: light.entrance_light
+        entity: light.shelf_eg_light
         name: Eingang
         grid_options:
           columns: 6
@@ -346,10 +346,10 @@ sections:
             entity: sensor.wc_gf_temperature
 
       - type: custom:mushroom-light-card
-        entity: light.wc_eg_light
+        entity: light.licht_spuele_kueche
         name: Licht
       - type: custom:mushroom-cover-card
-        entity: cover.wc_eg_blinds
+        entity: cover.kitchen_blinds
         name: Raffstore (Lamellen)
         show_tilt_position_control: true
 
@@ -367,9 +367,9 @@ sections:
             entity: sensor.utility_temperature
 
       - type: custom:mushroom-light-card
-        entity: light.shelf_eg_light
+        entity: light.livingroom_main_light
         name: Licht
       - type: custom:mushroom-cover-card
-        entity: cover.shelf_blinds
+        entity: cover.shelf_blinds_2
         name: Raffstore (Lamellen)
         show_tilt_position_control: true

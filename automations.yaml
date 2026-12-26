@@ -108,19 +108,19 @@
     trigger:
     - platform: state
       entity_id:
-      - light.terrace_light
-      - light.bathroom_main_light
-      - light.bathroom_mirror_light
-      - light.wc_eg_light
-      - light.wc_og_light
+      - light.terrace_light_2
+      - light.bathroom_main_light_2
+      - light.bathroom_mirror_light_2
+      - light.licht_spuele_kueche
+      - light.office_light
       to: 'on'
     - platform: state
       entity_id:
-      - light.terrace_light
-      - light.bathroom_main_light
-      - light.bathroom_mirror_light
-      - light.wc_eg_light
-      - light.wc_og_light
+      - light.terrace_light_2
+      - light.bathroom_main_light_2
+      - light.bathroom_mirror_light_2
+      - light.licht_spuele_kueche
+      - light.office_light
       to: 'off'
     action:
     - variables:
@@ -178,11 +178,11 @@
         seconds: 60
     - repeat:
         for_each:
-        - light.terrace_light
-        - light.bathroom_main_light
-        - light.bathroom_mirror_light
-        - light.wc_eg_light
-        - light.wc_og_light
+        - light.terrace_light_2
+        - light.bathroom_main_light_2
+        - light.bathroom_mirror_light_2
+        - light.licht_spuele_kueche
+        - light.office_light
         sequence:
         - if:
           - condition: template
@@ -338,7 +338,7 @@
       # not_to: Melder unavailable (KNX-Reconnect) landete sonst im
       # default-Zweig → alle Wohnküchen-Lichter aus + Overrides weg.
       - platform: state
-        entity_id: binary_sensor.praesenzmelder_wohnzimmer
+        entity_id: binary_sensor.prasenzmelder_wohnzimmer
         not_to:
           - unavailable
           - unknown
@@ -369,7 +369,7 @@
               - condition: trigger
                 id: praesenz
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'off'
           # Modus geändert + Präsenz + dunkel + keine Overrides → durchlassen (neue Szene)
           - condition: and
@@ -377,7 +377,7 @@
               - condition: trigger
                 id: modus
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
               - condition: state
                 entity_id: input_boolean.wohnkueche_override_kochen
@@ -416,7 +416,7 @@
               - condition: trigger
                 id: hell_geworden
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
               - condition: state
                 entity_id: input_boolean.wohnkueche_override_kochen
@@ -433,7 +433,7 @@
               - condition: trigger
                 id: dunkel_geworden
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
               - condition: state
                 entity_id: input_boolean.wohnkueche_override_kochen
@@ -454,13 +454,13 @@
               - service: light.turn_off
                 target:
                   entity_id:
-                    - light.licht_kueche_fenster
-                    - light.licht_kueche_fenster_2
-                    - light.licht_spuele_kueche
-                    - light.licht_vitrine_kueche
-                    - light.esszimmer_licht
+                    - light.stairway_eg_og_light_2
+                    - light.licht_kueche_fenster_3
+                    - light.licht_spuele_kueche_2
+                    - light.licht_vitrine_kueche_2
+                    - light.dining_light
                     - light.livingroom_main_light_2
-                    - light.livingroom_reading_light
+                    - light.livingroom_reading_light_2
           # Dunkel geworden → aktuellen Modus ausführen
           - conditions:
               - condition: trigger
@@ -470,7 +470,7 @@
           # Präsenz-basierte Modi
           - conditions:
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
               - condition: state
                 entity_id: input_select.wohnkueche_lichtmodus
@@ -479,7 +479,7 @@
               - service: script.wohnkueche_fruehstueck
           - conditions:
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
               - condition: state
                 entity_id: input_select.wohnkueche_lichtmodus
@@ -488,7 +488,7 @@
               - service: script.wohnkueche_werktag_abend_aktiv
           - conditions:
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
               - condition: state
                 entity_id: input_select.wohnkueche_lichtmodus
@@ -497,7 +497,7 @@
               - service: script.wohnkueche_werktag_relax
           - conditions:
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
               - condition: state
                 entity_id: input_select.wohnkueche_lichtmodus
@@ -506,7 +506,7 @@
               - service: script.wohnkueche_spaetabend
           - conditions:
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
               - condition: state
                 entity_id: input_select.wohnkueche_lichtmodus
@@ -515,7 +515,7 @@
               - service: script.wohnkueche_nacht
           - conditions:
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
               - condition: state
                 entity_id: input_select.wohnkueche_lichtmodus
@@ -524,7 +524,7 @@
               - service: script.wohnkueche_wochenende_tag
           - conditions:
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
               - condition: state
                 entity_id: input_select.wohnkueche_lichtmodus
@@ -533,7 +533,7 @@
               - service: script.wochenende_nachmittag
           - conditions:
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
               - condition: state
                 entity_id: input_select.wohnkueche_lichtmodus
@@ -542,7 +542,7 @@
               - service: script.wohnkueche_wochenende_abend
           - conditions:
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
               - condition: state
                 entity_id: input_select.wohnkueche_lichtmodus
@@ -559,13 +559,13 @@
           - service: light.turn_off
             target:
               entity_id:
-                - light.licht_kueche_fenster
-                - light.licht_kueche_fenster_2
-                - light.licht_spuele_kueche
-                - light.licht_vitrine_kueche
-                - light.esszimmer_licht
+                - light.stairway_eg_og_light_2
+                - light.licht_kueche_fenster_3
+                - light.licht_spuele_kueche_2
+                - light.licht_vitrine_kueche_2
+                - light.dining_light
                 - light.livingroom_main_light_2
-                - light.livingroom_reading_light
+                - light.livingroom_reading_light_2
   # Stufe kommt aus der Trigger-ID, nicht aus dem aktuellen Wert: steigt die
   # Feuchte schnell, feuert "über 60 seit 1 h" bei z. B. 67 % — vorher landete
   # das im 65er-Zweig und meldete fälschlich "seit 3 Stunden über 65 %".
@@ -672,7 +672,7 @@
           state: 'on'
         sequence:
         - target:
-            entity_id: light.wc_og_light
+            entity_id: light.office_light
           data:
             brightness_pct: 42
             transition: 1
@@ -686,7 +686,7 @@
         # nachts nur der schnelle Gang aufs WC, keine lange Sitzung.
         - delay: 00:05:00
         - target:
-            entity_id: light.wc_og_light
+            entity_id: light.office_light
           data:
             transition: 2
           action: light.turn_off
@@ -701,14 +701,14 @@
     trigger:
       - platform: state
         entity_id:
-          - light.bathroom_main_light
-          - light.bathroom_mirror_light
+          - light.bathroom_main_light_2
+          - light.bathroom_mirror_light_2
         to: "on"
         id: licht_an
       - platform: state
         entity_id:
-          - light.bathroom_main_light
-          - light.bathroom_mirror_light
+          - light.bathroom_main_light_2
+          - light.bathroom_mirror_light_2
         to: "off"
         id: licht_aus
     action:
@@ -763,10 +763,10 @@
                 entity_id: input_boolean.badezimmer_privacy_active
                 state: "on"
               - condition: state
-                entity_id: light.bathroom_main_light
+                entity_id: light.bathroom_main_light_2
                 state: "off"
               - condition: state
-                entity_id: light.bathroom_mirror_light
+                entity_id: light.bathroom_mirror_light_2
                 state: "off"
             sequence:
               - service: input_boolean.turn_off
@@ -875,8 +875,8 @@
     trigger:
       - platform: state
         entity_id:
-          - light.bathroom_main_light
-          - light.bathroom_mirror_light
+          - light.bathroom_main_light_2
+          - light.bathroom_mirror_light_2
         to: "off"
         for:
           minutes: 5
@@ -885,10 +885,10 @@
         entity_id: input_boolean.badezimmer_privacy_active
         state: "on"
       - condition: state
-        entity_id: light.bathroom_main_light
+        entity_id: light.bathroom_main_light_2
         state: "off"
       - condition: state
-        entity_id: light.bathroom_mirror_light
+        entity_id: light.bathroom_mirror_light_2
         state: "off"
     action:
       - service: input_boolean.turn_off
@@ -1250,12 +1250,12 @@
     description: Sendet Modusname an GA 9/1/6 wenn Präsenzmelder angeht, "Aus" wenn er ausgeht
     trigger:
       - platform: state
-        entity_id: binary_sensor.praesenzmelder_wohnzimmer
+        entity_id: binary_sensor.prasenzmelder_wohnzimmer
     action:
       - choose:
           - conditions:
               - condition: state
-                entity_id: binary_sensor.praesenzmelder_wohnzimmer
+                entity_id: binary_sensor.prasenzmelder_wohnzimmer
                 state: 'on'
             sequence:
               - service: knx.send
@@ -1513,10 +1513,10 @@
       # sonst keinen Trigger — das Blendungs-Gate braucht ihn jetzt aber:
       # jemand betritt den Raum und die Sonne steht schon im Südosten.
       - platform: state
-        entity_id: binary_sensor.praesenzmelder_wohnzimmer
+        entity_id: binary_sensor.prasenzmelder_wohnzimmer
         to: "on"
       - platform: state
-        entity_id: binary_sensor.praesenzmelder_wohnzimmer
+        entity_id: binary_sensor.prasenzmelder_wohnzimmer
         to: "off"
         for: "00:30:30"
       # Nach Messfahrt zurück in den normalen Betrieb
@@ -1641,7 +1641,7 @@
               lock: input_boolean.beschattung_lock_garderobe
               manual: input_boolean.beschattung_manual_garderobe
             - name: Abstellraum
-              cover: cover.shelf_blinds
+              cover: cover.shelf_blinds_2
               type: raffstore
               dir: nord
               hitze_tilt: 0
@@ -1652,7 +1652,7 @@
               manual: input_boolean.beschattung_manual_abstellraum
             # WC EG: kein Hitzeschutz (Carport)
             - name: WC EG
-              cover: cover.wc_eg_blinds
+              cover: cover.kitchen_blinds
               type: raffstore
               no_hitze: true
               # Von Hand zum Lüften geöffnet → die manuelle Sperre gilt auch
@@ -1661,7 +1661,7 @@
               lock: input_boolean.beschattung_lock_wc_eg
               manual: input_boolean.beschattung_manual_wc_eg
             - name: Küche
-              cover: cover.kitchen_blinds
+              cover: cover.kitchen_blinds_2
               type: raffstore
               dir: west
               hitze_tilt: 10
@@ -1675,7 +1675,7 @@
               lock: input_boolean.beschattung_lock_kueche
               manual: input_boolean.beschattung_manual_kueche
             - name: Esszimmer
-              cover: cover.dining_blinds
+              cover: cover.livingroom_blinds
               type: raffstore
               dir: west
               hitze_tilt: 10
@@ -1689,7 +1689,7 @@
               lock: input_boolean.beschattung_lock_esszimmer
               manual: input_boolean.beschattung_manual_esszimmer
             - name: Wohnzimmer
-              cover: cover.livingroom_blinds
+              cover: cover.livingroom_blinds_2
               type: raffstore
               dir: sued
               hitze_tilt: 25
@@ -1717,7 +1717,7 @@
               # nicht an, solange der Melder on ist plus praesenz_nachlauf
               # (30 Min Nachlauf, überbrückt kurzes Rausgehen).
               # Hitzeschutz und Nacht haben weiterhin Vorrang.
-              praesenz: binary_sensor.praesenzmelder_wohnzimmer
+              praesenz: binary_sensor.prasenzmelder_wohnzimmer
               praesenz_hold: true
               praesenz_nachlauf: 1800
               # Gästemodus: Gast auf der Couch → erst um 10:00 auf (jeden Tag)
@@ -1727,7 +1727,7 @@
               lock: input_boolean.beschattung_lock_wohnzimmer
               manual: input_boolean.beschattung_manual_wohnzimmer
             - name: Terrasse
-              cover: cover.terrace_blinds_2
+              cover: cover.terrace_blinds
               type: raffstore
               dir: sued
               hitze_tilt: 25
@@ -1738,7 +1738,7 @@
               manual_timeout: 7200
               skip_fully_open: true
               # Präsenz-Hold wie Wohnzimmer — derselbe Melder in der Wohnküche.
-              praesenz: binary_sensor.praesenzmelder_wohnzimmer
+              praesenz: binary_sensor.prasenzmelder_wohnzimmer
               praesenz_hold: true
               praesenz_nachlauf: 1800
               # Gästemodus: Gast auf der Couch → erst um 10:00 auf (jeden Tag)
@@ -1748,7 +1748,7 @@
               lock: input_boolean.beschattung_lock_terrasse
               manual: input_boolean.beschattung_manual_terrasse
             - name: WC OG
-              cover: cover.wc_og_blinds
+              cover: cover.wc_og_blinds_2
               type: raffstore
               dir: west
               hitze_tilt: 0
@@ -1774,7 +1774,7 @@
               manual: input_boolean.beschattung_manual_badezimmer
             # Rollo: Position ändert sich (100 offen / 0 zu)
             - name: Gast
-              cover: cover.guest_shutter
+              cover: cover.rollos_gast
               type: rollo
               dir: sued
               hitze_pos: 10
@@ -1786,7 +1786,7 @@
               manual: input_boolean.beschattung_manual_gaestezimmer
             # Büro: Hitzeschutz = Blendschutz nach Anwesenheit
             - name: Büro
-              cover: cover.office_shutter
+              cover: cover.rollos_buero
               type: rollo
               dir: sued
               blend: true
@@ -1806,7 +1806,7 @@
               manual: input_boolean.beschattung_manual_buero
             # Schlafzimmer: erst nach Wake-Zeit öffnen (Werktag 7 / WE 10)
             - name: Schlafzimmer
-              cover: cover.bedroom_shutter
+              cover: cover.guest_shutter
               type: rollo
               dir: nord
               hitze_pos: 0
@@ -2195,46 +2195,46 @@
       - platform: state
         entity_id:
           - cover.wardrobe_blinds
-          - cover.shelf_blinds
-          - cover.wc_eg_blinds
+          - cover.shelf_blinds_2
           - cover.kitchen_blinds
-          - cover.dining_blinds
+          - cover.kitchen_blinds_2
           - cover.livingroom_blinds
-          - cover.terrace_blinds_2
-          - cover.wc_og_blinds
+          - cover.livingroom_blinds_2
+          - cover.terrace_blinds
+          - cover.wc_og_blinds_2
           - cover.bathroom_blinds
         attribute: current_tilt_position
       # Behang / Rollo-Position (alle)
       - platform: state
         entity_id:
           - cover.wardrobe_blinds
-          - cover.shelf_blinds
-          - cover.wc_eg_blinds
+          - cover.shelf_blinds_2
           - cover.kitchen_blinds
-          - cover.dining_blinds
+          - cover.kitchen_blinds_2
           - cover.livingroom_blinds
-          - cover.terrace_blinds_2
-          - cover.wc_og_blinds
+          - cover.livingroom_blinds_2
+          - cover.terrace_blinds
+          - cover.wc_og_blinds_2
           - cover.bathroom_blinds
+          - cover.rollos_gast
+          - cover.rollos_buero
           - cover.guest_shutter
-          - cover.office_shutter
-          - cover.bedroom_shutter
         attribute: current_position
     variables:
       raum: >-
         {{ {
           'cover.wardrobe_blinds':   'garderobe',
-          'cover.shelf_blinds':      'abstellraum',
-          'cover.wc_eg_blinds':      'wc_eg',
-          'cover.kitchen_blinds':    'kueche',
-          'cover.dining_blinds':     'esszimmer',
-          'cover.livingroom_blinds': 'wohnzimmer',
-          'cover.terrace_blinds_2':  'terrasse',
-          'cover.wc_og_blinds':      'wc_og',
+          'cover.shelf_blinds_2':      'abstellraum',
+          'cover.kitchen_blinds':      'wc_eg',
+          'cover.kitchen_blinds_2':    'kueche',
+          'cover.livingroom_blinds':     'esszimmer',
+          'cover.livingroom_blinds_2': 'wohnzimmer',
+          'cover.terrace_blinds':  'terrasse',
+          'cover.wc_og_blinds_2':      'wc_og',
           'cover.bathroom_blinds':   'badezimmer',
-          'cover.guest_shutter':     'gaestezimmer',
-          'cover.office_shutter':    'buero',
-          'cover.bedroom_shutter':   'schlafzimmer'
+          'cover.rollos_gast':     'gaestezimmer',
+          'cover.rollos_buero':    'buero',
+          'cover.guest_shutter':   'schlafzimmer'
         }[trigger.entity_id] }}
       manual_entity: "input_boolean.beschattung_manual_{{ raum }}"
     condition:
@@ -2470,7 +2470,7 @@
     action:
       - service: cover.stop_cover
         target:
-          entity_id: cover.terrace_blinds_2
+          entity_id: cover.terrace_blinds
 
   # ----------------------------------------------------------
   # Messfahrt 2-wöchentlich (unverändert, zentral)

@@ -1295,27 +1295,27 @@ timer:
   # licht_auto_aus_*). Name muss auto_aus_<object_id des Lichts> sein — die
   # Automations leiten Timer und Licht per Namen voneinander ab. Dimmen
   # startet den Timer nicht neu, ein HA-Neustart auch nicht (restore).
-  auto_aus_terrace_light:
+  auto_aus_terrace_light_2:
     name: Auto-Aus Terrassenlicht
     duration: "04:00:00"
     icon: mdi:lightbulb-off
     restore: true
-  auto_aus_bathroom_main_light:
+  auto_aus_bathroom_main_light_2:
     name: Auto-Aus Bad Deckenlicht
     duration: "02:00:00"
     icon: mdi:lightbulb-off
     restore: true
-  auto_aus_bathroom_mirror_light:
+  auto_aus_bathroom_mirror_light_2:
     name: Auto-Aus Bad Spiegellicht
     duration: "02:00:00"
     icon: mdi:lightbulb-off
     restore: true
-  auto_aus_wc_eg_light:
+  auto_aus_licht_spuele_kueche:
     name: Auto-Aus WC EG
     duration: "00:30:00"
     icon: mdi:lightbulb-off
     restore: true
-  auto_aus_wc_og_light:
+  auto_aus_office_light:
     name: Auto-Aus WC OG
     duration: "00:30:00"
     icon: mdi:lightbulb-off

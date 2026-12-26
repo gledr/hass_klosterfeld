@@ -224,9 +224,9 @@ views:
                     position: 100
                   target:
                     entity_id:
-                      - cover.bedroom_shutter
-                      - cover.office_shutter
                       - cover.guest_shutter
+                      - cover.rollos_buero
+                      - cover.rollos_gast
               - type: custom:mushroom-template-card
                 primary: Lamellen auf
                 secondary: alle Raffstore
@@ -241,14 +241,14 @@ views:
                   target:
                     entity_id:
                       - cover.wardrobe_blinds
-                      - cover.shelf_blinds
-                      - cover.wc_eg_blinds
-                      - cover.wc_og_blinds
-                      - cover.bathroom_blinds
-                      - cover.livingroom_blinds
+                      - cover.shelf_blinds_2
                       - cover.kitchen_blinds
-                      - cover.dining_blinds
-                      - cover.terrace_blinds_2
+                      - cover.wc_og_blinds_2
+                      - cover.bathroom_blinds
+                      - cover.livingroom_blinds_2
+                      - cover.kitchen_blinds_2
+                      - cover.livingroom_blinds
+                      - cover.terrace_blinds
               - type: custom:mushroom-template-card
                 primary: Wohnküche aus
                 secondary: alle Lichter
@@ -271,9 +271,9 @@ views:
                     position: 0
                   target:
                     entity_id:
-                      - cover.bedroom_shutter
-                      - cover.office_shutter
                       - cover.guest_shutter
+                      - cover.rollos_buero
+                      - cover.rollos_gast
                   confirmation:
                     text: Alle drei Rollos komplett schließen?
               - type: custom:mushroom-template-card
@@ -290,14 +290,14 @@ views:
                   target:
                     entity_id:
                       - cover.wardrobe_blinds
-                      - cover.shelf_blinds
-                      - cover.wc_eg_blinds
-                      - cover.wc_og_blinds
-                      - cover.bathroom_blinds
-                      - cover.livingroom_blinds
+                      - cover.shelf_blinds_2
                       - cover.kitchen_blinds
-                      - cover.dining_blinds
-                      - cover.terrace_blinds_2
+                      - cover.wc_og_blinds_2
+                      - cover.bathroom_blinds
+                      - cover.livingroom_blinds_2
+                      - cover.kitchen_blinds_2
+                      - cover.livingroom_blinds
+                      - cover.terrace_blinds
               - type: custom:mushroom-template-card
                 entity: input_boolean.gast_modus_wohnkueche
                 primary: Gästemodus

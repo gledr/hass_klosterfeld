@@ -90,15 +90,15 @@ sections:
             name: Tür
 
       - type: custom:mushroom-cover-card
-        entity: cover.terrace_blinds_2
+        entity: cover.terrace_blinds
         name: Raffstore
         show_position_control: true
         show_tilt_position_control: true
         show_buttons_control: true
 
-      # Licht geht nach spätestens 4 h von selbst aus (timer.auto_aus_terrace_light)
+      # Licht geht nach spätestens 4 h von selbst aus (timer.auto_aus_terrace_light_2)
       - type: custom:mushroom-light-card
-        entity: light.terrace_light
+        entity: light.terrace_light_2
         name: Terrassenlicht
 
       - type: custom:mushroom-template-card
@@ -127,7 +127,7 @@ sections:
         entity: light.main_door_light
         name: Haustür
       - type: custom:mushroom-light-card
-        entity: light.carport_light
+        entity: light.carport_light_2
         name: Carport
 
   ###########################################################################

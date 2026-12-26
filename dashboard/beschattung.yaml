@@ -146,31 +146,31 @@ views:
             template: beschattung_raum
             variables:
               - name: Wohnzimmer
-              - cover: cover.livingroom_blinds
+              - cover: cover.livingroom_blinds_2
               - lock: input_boolean.beschattung_lock_wohnzimmer
               - manual: input_boolean.beschattung_manual_wohnzimmer
               - sonne: "is_state('binary_sensor.sonne_trifft_sued', 'on') or is_state('binary_sensor.blendung_wohnzimmer', 'on')"
               - grund: "'Gast bis 10:00' if is_state('input_boolean.gast_modus_wohnkueche', 'on') and now().hour < 10 else ''"
-              - info: "'Blendung (Lamellen 5 %)' if is_state('binary_sensor.blendung_wohnzimmer', 'on') and is_state('binary_sensor.praesenzmelder_wohnzimmer', 'on') else ''"
+              - info: "'Blendung (Lamellen 5 %)' if is_state('binary_sensor.blendung_wohnzimmer', 'on') and is_state('binary_sensor.prasenzmelder_wohnzimmer', 'on') else ''"
 
           - type: custom:decluttering-card
             template: beschattung_raum
             variables:
               - name: Terrasse
-              - cover: cover.terrace_blinds_2
+              - cover: cover.terrace_blinds
               - lock: input_boolean.beschattung_lock_terrasse
               - manual: input_boolean.beschattung_manual_terrasse
               - icon: mdi:umbrella-beach
               - sonne: "is_state('binary_sensor.sonne_trifft_sued', 'on')"
               - grund: "'Tür offen' if is_state('binary_sensor.bthome_sensor_fb9c_fenster', 'on') else ('Aussperr-Schutz' if is_state('timer.terrassentuer_aussperrschutz', 'active') else ('Gast bis 10:00' if is_state('input_boolean.gast_modus_wohnkueche', 'on') and now().hour < 10 else ''))"
               - hand: Hand (2 h)
-              - info: "'ganz offen, bleibt so' if state_attr('cover.terrace_blinds_2', 'current_position') | int(0) >= 100 else ''"
+              - info: "'ganz offen, bleibt so' if state_attr('cover.terrace_blinds', 'current_position') | int(0) >= 100 else ''"
 
           - type: custom:decluttering-card
             template: beschattung_raum
             variables:
               - name: Büro
-              - cover: cover.office_shutter
+              - cover: cover.rollos_buero
               - lock: input_boolean.beschattung_lock_buero
               - manual: input_boolean.beschattung_manual_buero
               - typ: rollo
@@ -184,7 +184,7 @@ views:
             template: beschattung_raum
             variables:
               - name: Gästezimmer
-              - cover: cover.guest_shutter
+              - cover: cover.rollos_gast
               - lock: input_boolean.beschattung_lock_gaestezimmer
               - manual: input_boolean.beschattung_manual_gaestezimmer
               - typ: rollo
@@ -200,7 +200,7 @@ views:
             template: beschattung_raum
             variables:
               - name: Küche
-              - cover: cover.kitchen_blinds
+              - cover: cover.kitchen_blinds_2
               - lock: input_boolean.beschattung_lock_kueche
               - manual: input_boolean.beschattung_manual_kueche
               - sonne: "is_state('binary_sensor.sonne_trifft_west', 'on')"
@@ -210,7 +210,7 @@ views:
             template: beschattung_raum
             variables:
               - name: Esszimmer
-              - cover: cover.dining_blinds
+              - cover: cover.livingroom_blinds
               - lock: input_boolean.beschattung_lock_esszimmer
               - manual: input_boolean.beschattung_manual_esszimmer
               - sonne: "is_state('binary_sensor.sonne_trifft_west', 'on')"
@@ -220,7 +220,7 @@ views:
             template: beschattung_raum
             variables:
               - name: WC OG
-              - cover: cover.wc_og_blinds
+              - cover: cover.wc_og_blinds_2
               - lock: input_boolean.beschattung_lock_wc_og
               - manual: input_boolean.beschattung_manual_wc_og
               - sonne: "is_state('binary_sensor.sonne_trifft_west', 'on')"
@@ -229,7 +229,7 @@ views:
             template: beschattung_raum
             variables:
               - name: WC EG
-              - cover: cover.wc_eg_blinds
+              - cover: cover.kitchen_blinds
               - lock: input_boolean.beschattung_lock_wc_eg
               - manual: input_boolean.beschattung_manual_wc_eg
               - info: "'kein Hitzeschutz (Carport)'"
@@ -242,7 +242,7 @@ views:
             template: beschattung_raum
             variables:
               - name: Schlafzimmer
-              - cover: cover.bedroom_shutter
+              - cover: cover.guest_shutter
               - lock: input_boolean.beschattung_lock_schlafzimmer
               - manual: input_boolean.beschattung_manual_schlafzimmer
               - typ: rollo
@@ -275,7 +275,7 @@ views:
             template: beschattung_raum
             variables:
               - name: Abstellraum
-              - cover: cover.shelf_blinds
+              - cover: cover.shelf_blinds_2
               - lock: input_boolean.beschattung_lock_abstellraum
               - manual: input_boolean.beschattung_manual_abstellraum
               - sonne: "is_state('binary_sensor.sonne_trifft_nord', 'on')"
@@ -419,10 +419,10 @@ views:
                     tilt_position: 0
                   target:
                     entity_id:
+                      - cover.livingroom_blinds_2
+                      - cover.terrace_blinds
+                      - cover.kitchen_blinds_2
                       - cover.livingroom_blinds
-                      - cover.terrace_blinds_2
-                      - cover.kitchen_blinds
-                      - cover.dining_blinds
 
               - type: custom:mushroom-template-card
                 primary: Blendschutz
@@ -437,9 +437,9 @@ views:
                     tilt_position: 50
                   target:
                     entity_id:
+                      - cover.livingroom_blinds_2
+                      - cover.kitchen_blinds_2
                       - cover.livingroom_blinds
-                      - cover.kitchen_blinds
-                      - cover.dining_blinds
 
               - type: custom:mushroom-template-card
                 primary: Lamellen auf
@@ -454,15 +454,15 @@ views:
                     tilt_position: 100
                   target:
                     entity_id:
+                      - cover.livingroom_blinds_2
+                      - cover.terrace_blinds
+                      - cover.kitchen_blinds_2
                       - cover.livingroom_blinds
-                      - cover.terrace_blinds_2
                       - cover.kitchen_blinds
-                      - cover.dining_blinds
-                      - cover.wc_eg_blinds
-                      - cover.wc_og_blinds
+                      - cover.wc_og_blinds_2
                       - cover.bathroom_blinds
                       - cover.wardrobe_blinds
-                      - cover.shelf_blinds
+                      - cover.shelf_blinds_2
 
               - type: custom:mushroom-template-card
                 primary: Alle sperren

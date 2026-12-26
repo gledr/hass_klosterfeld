@@ -113,24 +113,24 @@ wohnkueche_fruehstueck:
   sequence:
     - service: light.turn_on
       target:
-        entity_id: light.esszimmer_licht
+        entity_id: light.dining_light
       data:
         brightness_pct: 50
 
     - service: light.turn_on
       target:
-        entity_id: light.licht_kueche_fenster
+        entity_id: light.stairway_eg_og_light_2
       data:
         brightness_pct: 30
 
     - service: light.turn_off
       target:
         entity_id:
-          - light.licht_kueche_fenster_2
-          - light.licht_spuele_kueche
-          - light.licht_vitrine_kueche
+          - light.licht_kueche_fenster_3
+          - light.licht_spuele_kueche_2
+          - light.licht_vitrine_kueche_2
           - light.livingroom_main_light_2
-          - light.livingroom_reading_light
+          - light.livingroom_reading_light_2
 
 
 #########################################################
@@ -144,25 +144,25 @@ wohnkueche_werktag_abend_aktiv:
     # Küche Arbeitslicht
     - service: light.turn_on
       target:
-        entity_id: light.licht_kueche_fenster_2
+        entity_id: light.licht_kueche_fenster_3
       data:
         brightness_pct: 85
 
     - service: light.turn_on
       target:
-        entity_id: light.licht_spuele_kueche
+        entity_id: light.licht_spuele_kueche_2
 
     # Esszimmer
     - service: light.turn_on
       target:
-        entity_id: light.esszimmer_licht
+        entity_id: light.dining_light
       data:
         brightness_pct: 70
 
     # Orientierung
     - service: light.turn_on
       target:
-        entity_id: light.licht_kueche_fenster
+        entity_id: light.stairway_eg_og_light_2
       data:
         brightness_pct: 40
 
@@ -171,8 +171,8 @@ wohnkueche_werktag_abend_aktiv:
       target:
         entity_id:
           - light.livingroom_main_light_2
-          - light.livingroom_reading_light
-          - light.licht_vitrine_kueche
+          - light.livingroom_reading_light_2
+          - light.licht_vitrine_kueche_2
 
 
 #########################################################
@@ -186,30 +186,30 @@ wohnkueche_werktag_relax:
     - service: light.turn_off
       target:
         entity_id:
-          - light.licht_kueche_fenster_2
-          - light.licht_spuele_kueche
+          - light.licht_kueche_fenster_3
+          - light.licht_spuele_kueche_2
 
     # Akzent & Wohnlicht
     - service: light.turn_on
       target:
-        entity_id: light.licht_vitrine_kueche
+        entity_id: light.licht_vitrine_kueche_2
 
     - service: light.turn_on
       target:
-        entity_id: light.esszimmer_licht
+        entity_id: light.dining_light
       data:
         brightness_pct: 55
 
     - service: light.turn_on
       target:
-        entity_id: light.livingroom_reading_light
+        entity_id: light.livingroom_reading_light_2
       data:
         brightness_pct: 55
 
     # Orientierung
     - service: light.turn_on
       target:
-        entity_id: light.licht_kueche_fenster
+        entity_id: light.stairway_eg_og_light_2
       data:
         brightness_pct: 30
 
@@ -227,26 +227,26 @@ wohnkueche_spaetabend:
   sequence:
     - service: light.turn_on
       target:
-        entity_id: light.licht_kueche_fenster
+        entity_id: light.stairway_eg_og_light_2
       data:
         brightness_pct: 30
 
     - service: light.turn_on
       target:
-        entity_id: light.licht_vitrine_kueche
+        entity_id: light.licht_vitrine_kueche_2
 
     - service: light.turn_on
       target:
-        entity_id: light.livingroom_reading_light
+        entity_id: light.livingroom_reading_light_2
       data:
         brightness_pct: 72
 
     - service: light.turn_off
       target:
         entity_id:
-          - light.esszimmer_licht
-          - light.licht_kueche_fenster_2
-          - light.licht_spuele_kueche
+          - light.dining_light
+          - light.licht_kueche_fenster_3
+          - light.licht_spuele_kueche_2
           - light.livingroom_main_light_2
 
 
@@ -259,19 +259,19 @@ wohnkueche_nacht:
   sequence:
     - service: light.turn_on
       target:
-        entity_id: light.licht_kueche_fenster
+        entity_id: light.stairway_eg_og_light_2
       data:
         brightness_pct: 30
 
     - service: light.turn_off
       target:
         entity_id:
-          - light.esszimmer_licht
-          - light.licht_kueche_fenster_2
-          - light.licht_spuele_kueche
-          - light.licht_vitrine_kueche
+          - light.dining_light
+          - light.licht_kueche_fenster_3
+          - light.licht_spuele_kueche_2
+          - light.licht_vitrine_kueche_2
           - light.livingroom_main_light_2
-          - light.livingroom_reading_light
+          - light.livingroom_reading_light_2
 
 
 #########################################################
@@ -283,13 +283,13 @@ wochenende_nachmittag:
   sequence:
     - service: light.turn_on
       target:
-        entity_id: light.esszimmer_licht
+        entity_id: light.dining_light
       data:
         brightness_pct: 45
 
     - service: light.turn_on
       target:
-        entity_id: light.licht_kueche_fenster
+        entity_id: light.stairway_eg_og_light_2
       data:
         brightness_pct: 30
 
@@ -303,10 +303,10 @@ wochenende_nachmittag:
     - service: light.turn_off
       target:
         entity_id:
-          - light.licht_kueche_fenster_2
-          - light.licht_spuele_kueche
-          - light.licht_vitrine_kueche
-          - light.livingroom_reading_light
+          - light.licht_kueche_fenster_3
+          - light.licht_spuele_kueche_2
+          - light.licht_vitrine_kueche_2
+          - light.livingroom_reading_light_2
 
 
 #########################################################
@@ -318,17 +318,17 @@ wohnkueche_wochenende_tag:
   sequence:
     - service: light.turn_on
       target:
-        entity_id: light.licht_kueche_fenster_2
+        entity_id: light.licht_kueche_fenster_3
       data:
         brightness_pct: 70
 
     - service: light.turn_on
       target:
-        entity_id: light.licht_spuele_kueche
+        entity_id: light.licht_spuele_kueche_2
 
     - service: light.turn_on
       target:
-        entity_id: light.esszimmer_licht
+        entity_id: light.dining_light
       data:
         brightness_pct: 60
 
@@ -342,8 +342,8 @@ wohnkueche_wochenende_tag:
     - service: light.turn_off
       target:
         entity_id:
-          - light.livingroom_reading_light
-          - light.licht_vitrine_kueche
+          - light.livingroom_reading_light_2
+          - light.licht_vitrine_kueche_2
 
 
 #########################################################
@@ -355,25 +355,25 @@ wohnkueche_wochenende_abend:
   sequence:
     - service: light.turn_on
       target:
-        entity_id: light.licht_vitrine_kueche
+        entity_id: light.licht_vitrine_kueche_2
 
     - service: light.turn_on
       target:
-        entity_id: light.esszimmer_licht
+        entity_id: light.dining_light
       data:
         brightness_pct: 60
 
     - service: light.turn_on
       target:
-        entity_id: light.livingroom_reading_light
+        entity_id: light.livingroom_reading_light_2
       data:
         brightness_pct: 55
 
     - service: light.turn_off
       target:
         entity_id:
-          - light.licht_kueche_fenster_2
-          - light.licht_spuele_kueche
+          - light.licht_kueche_fenster_3
+          - light.licht_spuele_kueche_2
           - light.livingroom_main_light_2
 
 #########################################################
@@ -386,13 +386,13 @@ wohnkueche_alles_aus:
     - service: light.turn_off
       target:
         entity_id:
-          - light.esszimmer_licht
-          - light.licht_kueche_fenster
-          - light.licht_kueche_fenster_2
-          - light.licht_spuele_kueche
-          - light.licht_vitrine_kueche
+          - light.dining_light
+          - light.stairway_eg_og_light_2
+          - light.licht_kueche_fenster_3
+          - light.licht_spuele_kueche_2
+          - light.licht_vitrine_kueche_2
           - light.livingroom_main_light_2
-          - light.livingroom_reading_light
+          - light.livingroom_reading_light_2
 
 
 #########################################################
@@ -550,39 +550,39 @@ messfahrt_alle:
           - cover: cover.wardrobe_blinds
             position: "{{ state_attr('cover.wardrobe_blinds', 'current_position') | int(-1) }}"
             tilt: "{{ state_attr('cover.wardrobe_blinds', 'current_tilt_position') | int(-1) }}"
-          - cover: cover.shelf_blinds
-            position: "{{ state_attr('cover.shelf_blinds', 'current_position') | int(-1) }}"
-            tilt: "{{ state_attr('cover.shelf_blinds', 'current_tilt_position') | int(-1) }}"
-          - cover: cover.wc_eg_blinds
-            position: "{{ state_attr('cover.wc_eg_blinds', 'current_position') | int(-1) }}"
-            tilt: "{{ state_attr('cover.wc_eg_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.shelf_blinds_2
+            position: "{{ state_attr('cover.shelf_blinds_2', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.shelf_blinds_2', 'current_tilt_position') | int(-1) }}"
           - cover: cover.kitchen_blinds
             position: "{{ state_attr('cover.kitchen_blinds', 'current_position') | int(-1) }}"
             tilt: "{{ state_attr('cover.kitchen_blinds', 'current_tilt_position') | int(-1) }}"
-          - cover: cover.dining_blinds
-            position: "{{ state_attr('cover.dining_blinds', 'current_position') | int(-1) }}"
-            tilt: "{{ state_attr('cover.dining_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.kitchen_blinds_2
+            position: "{{ state_attr('cover.kitchen_blinds_2', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.kitchen_blinds_2', 'current_tilt_position') | int(-1) }}"
           - cover: cover.livingroom_blinds
             position: "{{ state_attr('cover.livingroom_blinds', 'current_position') | int(-1) }}"
             tilt: "{{ state_attr('cover.livingroom_blinds', 'current_tilt_position') | int(-1) }}"
-          - cover: cover.terrace_blinds_2
-            position: "{{ state_attr('cover.terrace_blinds_2', 'current_position') | int(-1) }}"
-            tilt: "{{ state_attr('cover.terrace_blinds_2', 'current_tilt_position') | int(-1) }}"
-          - cover: cover.wc_og_blinds
-            position: "{{ state_attr('cover.wc_og_blinds', 'current_position') | int(-1) }}"
-            tilt: "{{ state_attr('cover.wc_og_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.livingroom_blinds_2
+            position: "{{ state_attr('cover.livingroom_blinds_2', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.livingroom_blinds_2', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.terrace_blinds
+            position: "{{ state_attr('cover.terrace_blinds', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.terrace_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.wc_og_blinds_2
+            position: "{{ state_attr('cover.wc_og_blinds_2', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.wc_og_blinds_2', 'current_tilt_position') | int(-1) }}"
           - cover: cover.bathroom_blinds
             position: "{{ state_attr('cover.bathroom_blinds', 'current_position') | int(-1) }}"
             tilt: "{{ state_attr('cover.bathroom_blinds', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.rollos_gast
+            position: "{{ state_attr('cover.rollos_gast', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.rollos_gast', 'current_tilt_position') | int(-1) }}"
+          - cover: cover.rollos_buero
+            position: "{{ state_attr('cover.rollos_buero', 'current_position') | int(-1) }}"
+            tilt: "{{ state_attr('cover.rollos_buero', 'current_tilt_position') | int(-1) }}"
           - cover: cover.guest_shutter
             position: "{{ state_attr('cover.guest_shutter', 'current_position') | int(-1) }}"
             tilt: "{{ state_attr('cover.guest_shutter', 'current_tilt_position') | int(-1) }}"
-          - cover: cover.office_shutter
-            position: "{{ state_attr('cover.office_shutter', 'current_position') | int(-1) }}"
-            tilt: "{{ state_attr('cover.office_shutter', 'current_tilt_position') | int(-1) }}"
-          - cover: cover.bedroom_shutter
-            position: "{{ state_attr('cover.bedroom_shutter', 'current_position') | int(-1) }}"
-            tilt: "{{ state_attr('cover.bedroom_shutter', 'current_tilt_position') | int(-1) }}"
 
     - service: knx.send
       data: { address: "4/1/18", payload: 1 }
@@ -826,7 +826,7 @@ wc_og_sollwert_standard:
   sequence:
     - service: number.set_value
       target:
-        entity_id: number.wc_og_sollwert
+        entity_id: number.wc_og_sollwert_2
       data:
         value: 20
 
@@ -857,7 +857,7 @@ gaestezimmer_sollwert_standard:
   sequence:
     - service: number.set_value
       target:
-        entity_id: number.gastezimmer_sollwert
+        entity_id: number.gastezimmer_sollwert_2
       data:
         value: 20
 
@@ -877,7 +877,7 @@ buro_sollwert_standard:
   sequence:
     - service: number.set_value
       target:
-        entity_id: number.buro_sollwert
+        entity_id: number.buro_sollwert_2
       data:
         value: 20
 
@@ -897,7 +897,7 @@ schlafzimmer_sollwert_standard:
   sequence:
     - service: number.set_value
       target:
-        entity_id: number.schlafzimmer_sollwert
+        entity_id: number.schlafzimmer_sollwert_2
       data:
         value: 20
 
@@ -917,6 +917,6 @@ badezimmer_sollwert_standard:
   sequence:
     - service: number.set_value
       target:
-        entity_id: number.badezimmer_sollwert
+        entity_id: number.badezimmer_sollwert_2
       data:
         value: 20
