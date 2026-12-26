@@ -223,19 +223,7 @@ sections:
         name: Galerie
         show_brightness_control: true
 
-      # "Stairway EG-OG Light" (KNX 1/6/120): Discovery per Muster, weil die
-      # tatsächliche entity_id nicht feststeht (YAML-Rename ändert nur den
-      # friendly_name).
-      - type: custom:auto-entities
-        card:
-          type: entities
-          state_color: true
-        filter:
-          include:
-            - domain: light
-              entity_id: light.*stairway*
-            - domain: light
-              entity_id: light.*stiege*
-            - domain: light
-              entity_id: light.*stairs_eg*
-        show_empty: false
+      # KNX 1/6/120
+      - type: custom:mushroom-light-card
+        entity: light.stairway_eg_og_light_3
+        name: Stiege EG-OG

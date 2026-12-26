@@ -334,3 +334,180 @@ klima_raum:
     double_tap_action:
       action: more-info
       entity: "[[feuchte]]"
+
+# -----------------------------------------------------------------------------
+# BEWEGUNGSMELDER — Status in Klartext + alle Einstellungen
+#   [ Name · was der Melder gerade tut und warum ]  [🔒]
+#   Nachlaufzeit / Schaltschwelle als Regler, darunter Schnellwahl und
+#   "Jetzt übernehmen" (aktuelle Helligkeit wird zur Schaltschwelle).
+# Die Regler erscheinen erst, wenn der Melder seine Nachlaufzeit gemeldet hat;
+# vorher würde number nur den min-Wert zeigen.
+#
+# Variablen: raum (melder_<raum>_…), name, icon
+#            aktiv  Entität, die der Melder schaltet (on = erkannt)
+#            hell   Helligkeitssensor ("sensor.keiner" = hat keinen)
+#            sperre Schalter rechts
+# -----------------------------------------------------------------------------
+melder:
+  default:
+    - icon: mdi:motion-sensor
+    - hell: sensor.keiner
+  card:
+    type: vertical-stack
+    cards:
+      - type: horizontal-stack
+        cards:
+          - type: custom:mushroom-template-card
+            entity: "[[aktiv]]"
+            primary: "[[name]]"
+            secondary: >-
+              {% set h = states('[[hell]]') %}
+              {% set s = states('number.melder_[[raum]]_schaltschwelle') | float(0) %}
+              {% if not is_number(states('sensor.melder_[[raum]]_nachlaufzeit_ist')) %}Keine Antwort vom Melder
+              {%- else %}{% if is_state('[[sperre]]', 'on') %}gesperrt · {% endif %}{{ 'Bewegung' if is_state('[[aktiv]]', 'on') else 'Ruhe' }}
+              {%- if is_number(h) %} · {{ h | float | round(0) | int }} lx, {{ 'dunkel genug' if h | float <= s else 'zu hell fürs Licht' }}{% endif %}
+              {%- endif %}
+            icon: "[[icon]]"
+            icon_color: "{% if is_state('[[sperre]]', 'on') %}red{% elif is_state('[[aktiv]]', 'on') %}amber{% else %}disabled{% endif %}"
+            multiline_secondary: true
+            tap_action:
+              action: more-info
+          - type: custom:mushroom-chips-card
+            alignment: end
+            chips:
+              - type: template
+                entity: "[[sperre]]"
+                icon: "{% if is_state(entity, 'on') %}mdi:lock{% else %}mdi:lock-open-variant{% endif %}"
+                icon_color: "{% if is_state(entity, 'on') %}red{% else %}disabled{% endif %}"
+                tap_action:
+                  action: toggle
+      - type: conditional
+        conditions:
+          - condition: numeric_state
+            entity: sensor.melder_[[raum]]_nachlaufzeit_ist
+            above: 0
+        card:
+          type: vertical-stack
+          cards:
+            - type: entities
+              show_header_toggle: false
+              entities:
+                - entity: number.melder_[[raum]]_nachlaufzeit
+                  name: Nachlaufzeit
+                  icon: mdi:timer-outline
+                - entity: number.melder_[[raum]]_schaltschwelle
+                  name: Einschalten unter
+                  icon: mdi:brightness-6
+            - type: custom:mushroom-chips-card
+              chips:
+                - type: template
+                  entity: number.melder_[[raum]]_nachlaufzeit
+                  content: 1 min
+                  icon: mdi:timer-outline
+                  icon_color: "{% if states(entity) | int(0) == 60 %}blue{% else %}disabled{% endif %}"
+                  tap_action:
+                    action: call-service
+                    service: number.set_value
+                    target:
+                      entity_id: number.melder_[[raum]]_nachlaufzeit
+                    data:
+                      value: 60
+                - type: template
+                  entity: number.melder_[[raum]]_nachlaufzeit
+                  content: 3 min
+                  icon: mdi:timer-outline
+                  icon_color: "{% if states(entity) | int(0) == 180 %}blue{% else %}disabled{% endif %}"
+                  tap_action:
+                    action: call-service
+                    service: number.set_value
+                    target:
+                      entity_id: number.melder_[[raum]]_nachlaufzeit
+                    data:
+                      value: 180
+                - type: template
+                  entity: number.melder_[[raum]]_nachlaufzeit
+                  content: 5 min
+                  icon: mdi:timer-outline
+                  icon_color: "{% if states(entity) | int(0) == 300 %}blue{% else %}disabled{% endif %}"
+                  tap_action:
+                    action: call-service
+                    service: number.set_value
+                    target:
+                      entity_id: number.melder_[[raum]]_nachlaufzeit
+                    data:
+                      value: 300
+                - type: template
+                  entity: number.melder_[[raum]]_nachlaufzeit
+                  content: 10 min
+                  icon: mdi:timer-outline
+                  icon_color: "{% if states(entity) | int(0) == 600 %}blue{% else %}disabled{% endif %}"
+                  tap_action:
+                    action: call-service
+                    service: number.set_value
+                    target:
+                      entity_id: number.melder_[[raum]]_nachlaufzeit
+                    data:
+                      value: 600
+                - type: conditional
+                  conditions:
+                    - entity: "[[hell]]"
+                      state_not: unavailable
+                  chip:
+                    type: template
+                    content: Jetzt übernehmen
+                    icon: mdi:brightness-auto
+                    icon_color: amber
+                    tap_action:
+                      action: call-service
+                      service: script.melder_schwelle_uebernehmen
+                      data:
+                        helligkeit: "[[hell]]"
+                        schwelle: number.melder_[[raum]]_schaltschwelle
+
+# -----------------------------------------------------------------------------
+# BEWEGUNGSMELDER MDT — alles Übrige, eingeklappt (gleiche Objekte bei
+# SCN-BWM55T.G2 und SCN-BWM55.02). Wirkt, sobald das Objekt in der ETS aktiv
+# und verknüpft ist; bis dahin zeigen die Regler nur ihren min-Wert.
+# Variablen: raum
+# -----------------------------------------------------------------------------
+melder_mehr:
+  card:
+    type: custom:expander-card
+    title: Weitere Einstellungen
+    cards:
+      - type: entities
+        show_header_toggle: false
+        state_color: true
+        entities:
+          - type: section
+            label: Lichtkanal 1
+          - entity: switch.melder_[[raum]]_bewegung_sperren
+            name: Bewegungserkennung sperren
+            icon: mdi:lock
+          - entity: switch.melder_[[raum]]_dunkel_schalten
+            name: Dunkel schalten
+            icon: mdi:lightbulb-off
+          - entity: number.melder_[[raum]]_dimmwert
+            name: Dimmwert beim Einschalten
+            icon: mdi:brightness-percent
+          - type: section
+            label: Lichtkanal 2
+          - entity: number.melder_[[raum]]_kanal_2_nachlaufzeit
+            name: Nachlaufzeit
+            icon: mdi:timer-outline
+          - entity: switch.melder_[[raum]]_kanal_2_sperren
+            name: Sperren
+            icon: mdi:lock
+          - type: section
+            label: Anwesenheit (HVAC)
+          - entity: number.melder_[[raum]]_anwesenheit_nachlaufzeit
+            name: Nachlaufzeit
+            icon: mdi:timer-outline
+          - entity: switch.melder_[[raum]]_anwesenheit_sperren
+            name: Sperren
+            icon: mdi:lock
+          - type: section
+            label: Alarm
+          - entity: switch.melder_[[raum]]_alarm_sperren
+            name: Sperren
+            icon: mdi:lock

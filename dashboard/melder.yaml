@@ -1,0 +1,188 @@
+###############################################################################
+# MELDER — Tab im Dashboard "Räume" (raeume.yaml)                              #
+#                                                                              #
+# Alle Bewegungs-/Präsenzmelder mit dem, was sich über den Bus einstellen      #
+# lässt. Die Werte liegen im Melder selbst, nicht in HASS. Karten-Vorlage      #
+# "melder" in templates.yaml, Entitäten unter knx: in configuration.yaml.      #
+#                                                                              #
+# Vorraum, WC EG und Carport schalten das Licht direkt, haben also keine       #
+# eigene Bewegungs-Entität — dort steht das Licht für "Bewegung".              #
+#                                                                              #
+# Eine Einstellung wirkt erst, wenn ihr Objekt in der ETS mit der GA           #
+# verknüpft ist. Antwortet ein Melder nicht, steht das in seiner Kachel.       #
+###############################################################################
+title: Melder
+path: melder
+icon: mdi:motion-sensor
+type: sections
+max_columns: 3
+
+sections:
+
+  - type: grid
+    column_span: 1
+    cards:
+      - type: heading
+        heading: Erdgeschoss
+        icon: mdi:home-floor-0
+
+      - type: custom:decluttering-card
+        template: melder
+        variables:
+          - raum: garderobe
+          - name: Garderobe
+          - icon: mdi:hanger
+          - aktiv: binary_sensor.bewegungsmelder_garderobe
+          - hell: sensor.garderobe_helligkeit_2
+          - sperre: switch.melder_garderobe_sperren
+      - type: custom:decluttering-card
+        template: melder_mehr
+        variables:
+          - raum: garderobe
+
+      - type: custom:decluttering-card
+        template: melder
+        variables:
+          - raum: wc_eg
+          - name: WC
+          - icon: mdi:toilet
+          - aktiv: light.licht_spuele_kueche
+          - hell: sensor.wc_eg_helligkeit
+          - sperre: switch.melder_wc_eg_sperren
+      - type: custom:decluttering-card
+        template: melder_mehr
+        variables:
+          - raum: wc_eg
+
+      # ESYLUX: hat für Nachlaufzeit und Schwelle keine Objekte am Bus, die
+      # beiden gehen nur als Parameter in der ETS.
+      - type: entities
+        title: Wohnzimmer
+        show_header_toggle: false
+        state_color: true
+        entities:
+          - entity: binary_sensor.prasenzmelder_wohnzimmer
+            name: Lichtkanal
+          - entity: binary_sensor.prasenzmelder_wohnzimmer_hvac_2
+            name: Anwesenheit
+          - entity: sensor.wohnkuche_helligkeit_2
+            name: Helligkeit
+          - entity: switch.melder_wohnzimmer_licht_sperren
+            name: Lichtkanal sperren
+            icon: mdi:lock
+          - entity: switch.melder_wohnzimmer_praesenz_sperren
+            name: Anwesenheit sperren
+            icon: mdi:lock
+          - entity: switch.melder_wohnzimmer_bewegung_sperren
+            name: Bewegungserkennung sperren
+            icon: mdi:lock
+          - entity: switch.melder_wohnzimmer_orientierungslicht
+            name: Orientierungslicht
+            icon: mdi:lightbulb-night
+          - entity: switch.melder_wohnzimmer_nachtlicht
+            name: Nachtlicht
+            icon: mdi:weather-night
+          - entity: switch.melder_wohnzimmer_anwesenheitssimulation
+            name: Anwesenheitssimulation
+            icon: mdi:account-clock
+
+  - type: grid
+    column_span: 1
+    cards:
+      - type: heading
+        heading: Obergeschoss
+        icon: mdi:home-floor-1
+
+      - type: custom:decluttering-card
+        template: melder
+        variables:
+          - raum: galerie
+          - name: Galerie
+          - icon: mdi:stairs-up
+          - aktiv: binary_sensor.bewegungsmelder_galerie_og
+          - hell: sensor.gallerie_helligkeit
+          - sperre: switch.melder_galerie_sperren
+      - type: custom:decluttering-card
+        template: melder_mehr
+        variables:
+          - raum: galerie
+
+  - type: grid
+    column_span: 1
+    cards:
+      - type: heading
+        heading: Keller & Außen
+        icon: mdi:home-floor-b
+
+      - type: custom:decluttering-card
+        template: melder
+        variables:
+          - raum: vorraum
+          - name: Keller Vorraum
+          - icon: mdi:door
+          - aktiv: light.basement_main_light_2
+          - hell: sensor.keller_vorraum_heligkeit
+          - sperre: switch.melder_vorraum_sperren
+      - type: custom:decluttering-card
+        template: melder_mehr
+        variables:
+          - raum: vorraum
+
+      - type: custom:decluttering-card
+        template: melder
+        variables:
+          - raum: carport
+          - name: Carport
+          - icon: mdi:garage-open
+          - aktiv: light.carport_light_2
+          - hell: sensor.carport_helligkeit
+          - sperre: switch.melder_carport_sperren
+      # STEINEL hat andere Objekte als die MDT-Melder
+      - type: custom:expander-card
+        title: Weitere Einstellungen
+        cards:
+          - type: entities
+            show_header_toggle: false
+            state_color: true
+            entities:
+              - type: section
+                label: Lichtkanal 1
+              - entity: switch.melder_carport_nacht
+                name: Nachtbetrieb
+                icon: mdi:weather-night
+              - type: section
+                label: Lichtkanal 2
+              - entity: number.melder_carport_kanal_2_nachlaufzeit
+                name: Nachlaufzeit
+                icon: mdi:timer-outline
+              - entity: number.melder_carport_kanal_2_schaltschwelle
+                name: Einschalten unter
+                icon: mdi:brightness-6
+              - entity: switch.melder_carport_kanal_2_sperren
+                name: Sperren
+                icon: mdi:lock
+              - type: section
+                label: Anwesenheit
+              - entity: number.melder_carport_anwesenheit_nachlaufzeit
+                name: Nachlaufzeit
+                icon: mdi:timer-outline
+              - entity: switch.melder_carport_anwesenheit_sperren
+                name: Sperren
+                icon: mdi:lock
+              - type: section
+                label: Dämmerungsschalter
+              - entity: number.melder_carport_daemmerung_schwelle
+                name: Schwelle
+                icon: mdi:brightness-6
+              - entity: switch.melder_carport_daemmerung_sperren
+                name: Sperren
+                icon: mdi:lock
+
+      - type: custom:mushroom-template-card
+        primary: Werte neu lesen
+        secondary: Fragt alle Melder am Bus ab
+        icon: mdi:refresh
+        icon_color: blue
+        tap_action:
+          action: call-service
+          service: script.melder_status_abfragen

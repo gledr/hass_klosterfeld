@@ -1,11 +1,11 @@
 ###############################################################################
-# RÄUME — ein Dashboard, ein Tab pro Stockwerk                                 #
+# RÄUME — ein Dashboard, ein Tab pro Stockwerk + Melder                        #
 #                                                                              #
 # Ersetzt die vier Einzel-Dashboards Erdgeschoss / Obergeschoss / Keller /     #
 # Aussen (vorher je ein eigener Sidebar-Eintrag). Die Tabs liegen weiter in    #
 # eigenen Dateien, damit Diffs pro Stockwerk lesbar bleiben.                   #
 #                                                                              #
-# URLs: /lovelace-raeume/eg · /og · /keller · /aussen                          #
+# URLs: /lovelace-raeume/eg · /og · /keller · /aussen · /melder                #
 ###############################################################################
 title: Räume
 decluttering_templates: !include templates.yaml
@@ -14,3 +14,4 @@ views:
   - !include obergeschoss.yaml
   - !include keller.yaml
   - !include aussen.yaml
+  - !include melder.yaml

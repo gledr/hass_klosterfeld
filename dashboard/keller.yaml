@@ -4,10 +4,8 @@
 # Licht + Klima/Lüften pro Raum in einer Kachel + Trends. Rauchmelder stehen   #
 # auf Sicherheit, die ausführliche Lüften-Ansicht unter Klima → Lüften.        #
 #                                                                              #
-# Die Licht-Karte discovert per Muster statt per hartem entity_id: die          #
-# tatsächlichen IDs stehen nicht fest (YAML-Rename ändert nur den              #
-# friendly_name, nicht die entity_id — sichtbar an sensor.basement_hallway_     #
-# temperture, das den alten Tippfehler konserviert hat).                       #
+# Lichter bewusst einzeln mit Namen: die entity_ids sagen nicht zuverlässig,   #
+# welches Licht gemeint ist.                                                   #
 ###############################################################################
 title: Keller
 path: keller
@@ -35,25 +33,21 @@ sections:
         heading: Licht
         icon: mdi:lightbulb-group
 
-      - type: custom:auto-entities
-        card:
-          type: entities
-          state_color: true
-        filter:
-          include:
-            - domain: light
-              entity_id: light.*basement*
-            - domain: light
-              entity_id: light.*engineering*
-            - domain: light
-              entity_id: light.*storage*
-            - domain: light
-              entity_id: light.*hobby*
-            - domain: light
-              entity_id: light.*stairs_kg*
-        sort:
-          method: friendly_name
-        show_empty: false
+      - type: entities
+        state_color: true
+        entities:
+          - entity: light.basement_main_light_2
+            name: Vorraum
+          - entity: light.basement_wall_light_2
+            name: Vorraum Wandlicht
+          - entity: light.hobby_light_2
+            name: Hobbyraum
+          - entity: light.basement_main_light
+            name: Lager
+          - entity: light.engineering_light
+            name: Technikraum
+          - entity: light.stairs_kg_eg_light_eg_2
+            name: Stiege KG-EG
 
   ###########################################################################
   # KLIMA + LÜFTEN — eine Kachel pro Raum                                   #

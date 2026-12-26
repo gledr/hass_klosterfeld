@@ -920,3 +920,72 @@ badezimmer_sollwert_standard:
         entity_id: number.badezimmer_sollwert_2
       data:
         value: 20
+
+
+#########################################################
+# BEWEGUNGSMELDER (Dashboard Räume → Melder)
+# "Status abfragen" liest die eingestellten Werte und die Helligkeit neu
+# vom Bus. "Schwelle übernehmen" setzt die Schaltschwelle auf die gerade
+# gemessene Helligkeit: im Raum stehen, wenn das Licht ab jetzt angehen
+# soll, und drücken — statt Lux-Werte zu raten.
+#########################################################
+melder_status_abfragen:
+  alias: Melder – Einstellungen neu vom Bus lesen
+  icon: mdi:refresh
+  mode: single
+  sequence:
+    - service: knx.read
+      data:
+        address:
+          - "5/1/3"
+          - "5/1/8"
+          - "5/1/17"
+          - "5/1/18"
+          - "5/1/29"
+          - "5/1/50"
+          - "5/2/3"
+          - "5/2/8"
+          - "5/2/17"
+          - "5/2/18"
+          - "5/2/29"
+          - "5/2/50"
+          - "5/2/103"
+          - "5/2/108"
+          - "5/2/117"
+          - "5/2/118"
+          - "5/2/129"
+          - "5/2/150"
+          - "5/3/3"
+          - "5/3/8"
+          - "5/3/17"
+          - "5/3/18"
+          - "5/3/29"
+          - "5/3/50"
+          - "5/4/0"
+          - "5/4/4"
+          - "5/4/8"
+          - "5/4/10"
+          - "5/4/11"
+          - "5/4/39"
+          - "5/4/40"
+
+melder_schwelle_uebernehmen:
+  alias: Melder – aktuelle Helligkeit als Schaltschwelle übernehmen
+  icon: mdi:brightness-auto
+  mode: queued
+  fields:
+    helligkeit:
+      description: Helligkeitssensor des Melders
+      example: sensor.gallerie_helligkeit
+    schwelle:
+      description: number-Entität der Schaltschwelle
+      example: number.melder_galerie_schaltschwelle
+  sequence:
+    - condition: template
+      value_template: "{{ is_number(states(helligkeit)) }}"
+    - service: number.set_value
+      target:
+        entity_id: "{{ schwelle }}"
+      data:
+        # auf 5 lx aufgerundet, damit die aktuelle Helligkeit noch als dunkel zählt
+        value: "{{ [[((states(helligkeit) | float) / 5) | round(0, 'ceil') * 5, 5] | max, state_attr(schwelle, 'max') | float(1000)] | min }}"

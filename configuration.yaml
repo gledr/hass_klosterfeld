@@ -439,6 +439,35 @@ knx:
       state_address: "5/3/17"
       type: "illuminance"
       sync_state: true
+    - name: "Carport Helligkeit"
+      state_address: "5/4/0"
+      type: "illuminance"
+      sync_state: true
+    - name: "WC EG Helligkeit"
+      state_address: "5/2/117"
+      type: "illuminance"
+      sync_state: true
+    # Rückgelesene Nachlaufzeit: "unknown" = Melder antwortet (noch) nicht
+    - name: "Melder Vorraum Nachlaufzeit Ist"
+      state_address: "5/1/3"
+      type: "time_period_sec"
+      sync_state: true
+    - name: "Melder Garderobe Nachlaufzeit Ist"
+      state_address: "5/2/3"
+      type: "time_period_sec"
+      sync_state: true
+    - name: "Melder WC EG Nachlaufzeit Ist"
+      state_address: "5/2/103"
+      type: "time_period_sec"
+      sync_state: true
+    - name: "Melder Galerie Nachlaufzeit Ist"
+      state_address: "5/3/3"
+      type: "time_period_sec"
+      sync_state: true
+    - name: "Melder Carport Nachlaufzeit Ist"
+      state_address: "5/4/11"
+      type: "time_period_sec"
+      sync_state: true
 
     # WIND
     - name: "Wind Speed"
@@ -767,6 +796,77 @@ knx:
       angle_state_address: "4/1/157"
 
   switch:
+    # Bewegungsmelder – Sperren (nur schreibbar, HASS merkt sich den Zustand)
+    - name: "Melder Vorraum Bewegung Sperren"
+      address: "5/1/26"
+    - name: "Melder Vorraum Dunkel Schalten"
+      address: "5/1/28"
+    - name: "Melder Vorraum Kanal 2 Sperren"
+      address: "5/1/6"
+    - name: "Melder Vorraum Anwesenheit Sperren"
+      address: "5/1/45"
+    - name: "Melder Vorraum Alarm Sperren"
+      address: "5/1/53"
+    - name: "Melder Garderobe Bewegung Sperren"
+      address: "5/2/26"
+    - name: "Melder Garderobe Dunkel Schalten"
+      address: "5/2/28"
+    - name: "Melder Garderobe Kanal 2 Sperren"
+      address: "5/2/6"
+    - name: "Melder Garderobe Anwesenheit Sperren"
+      address: "5/2/45"
+    - name: "Melder Garderobe Alarm Sperren"
+      address: "5/2/53"
+    - name: "Melder WC EG Bewegung Sperren"
+      address: "5/2/126"
+    - name: "Melder WC EG Dunkel Schalten"
+      address: "5/2/128"
+    - name: "Melder WC EG Kanal 2 Sperren"
+      address: "5/2/106"
+    - name: "Melder WC EG Anwesenheit Sperren"
+      address: "5/2/145"
+    - name: "Melder WC EG Alarm Sperren"
+      address: "5/2/153"
+    - name: "Melder Galerie Bewegung Sperren"
+      address: "5/3/26"
+    - name: "Melder Galerie Dunkel Schalten"
+      address: "5/3/28"
+    - name: "Melder Galerie Kanal 2 Sperren"
+      address: "5/3/6"
+    - name: "Melder Galerie Anwesenheit Sperren"
+      address: "5/3/45"
+    - name: "Melder Galerie Alarm Sperren"
+      address: "5/3/53"
+    - name: "Melder Carport Sperren"
+      address: "5/4/12"
+    - name: "Melder Carport Kanal 2 Sperren"
+      address: "5/4/43"
+    - name: "Melder Carport Anwesenheit Sperren"
+      address: "5/4/5"
+    - name: "Melder Carport Daemmerung Sperren"
+      address: "5/4/14"
+    - name: "Melder Wohnzimmer Orientierungslicht"
+      address: "5/2/229"
+    - name: "Melder Wohnzimmer Nachtlicht"
+      address: "5/2/240"
+    - name: "Melder Wohnzimmer Anwesenheitssimulation"
+      address: "5/2/239"
+    - name: "Melder Vorraum Sperren"
+      address: "5/1/1"
+    - name: "Melder Garderobe Sperren"
+      address: "5/2/1"
+    - name: "Melder WC EG Sperren"
+      address: "5/2/101"
+    - name: "Melder Galerie Sperren"
+      address: "5/3/1"
+    - name: "Melder Wohnzimmer Licht Sperren"
+      address: "5/2/201"
+    - name: "Melder Wohnzimmer Praesenz Sperren"
+      address: "5/2/232"
+    - name: "Melder Wohnzimmer Bewegung Sperren"
+      address: "5/2/234"
+    - name: "Melder Carport Nacht"
+      address: "5/4/30"
     - name: "Bathroom Handtuchheizkoerper"
       address: "2/3/0"
       state_address: "2/3/1"
@@ -844,6 +944,219 @@ knx:
   # gemeldet hat. Damit im Gerät wirklich 20 °C stehen, muss der Wert im
   # ETS-Parameter des Stellantriebs hinterlegt sein.
   number:
+    # Bewegungsmelder – Einstellungen (Dashboard Räume → Melder).
+    # Nachlaufzeit DPT 7.005 (s), Schaltschwelle DPT 9.004 (lx). Beide KOs
+    # sind les- und schreibbar, deshalb ist state_address dieselbe GA.
+    # Solange ein Melder nicht antwortet, zeigt number nur seinen min-Wert —
+    # ob echte Werte da sind, erkennt man am Sensor "… Nachlaufzeit Ist".
+    - name: "Melder Vorraum Dimmwert"
+      address: "5/1/29"
+      state_address: "5/1/29"
+      type: percent
+      min: 0
+      max: 100
+      step: 5
+      mode: slider
+    - name: "Melder Vorraum Kanal 2 Nachlaufzeit"
+      address: "5/1/8"
+      state_address: "5/1/8"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder Vorraum Anwesenheit Nachlaufzeit"
+      address: "5/1/50"
+      state_address: "5/1/50"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder Garderobe Dimmwert"
+      address: "5/2/29"
+      state_address: "5/2/29"
+      type: percent
+      min: 0
+      max: 100
+      step: 5
+      mode: slider
+    - name: "Melder Garderobe Kanal 2 Nachlaufzeit"
+      address: "5/2/8"
+      state_address: "5/2/8"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder Garderobe Anwesenheit Nachlaufzeit"
+      address: "5/2/50"
+      state_address: "5/2/50"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder WC EG Dimmwert"
+      address: "5/2/129"
+      state_address: "5/2/129"
+      type: percent
+      min: 0
+      max: 100
+      step: 5
+      mode: slider
+    - name: "Melder WC EG Kanal 2 Nachlaufzeit"
+      address: "5/2/108"
+      state_address: "5/2/108"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder WC EG Anwesenheit Nachlaufzeit"
+      address: "5/2/150"
+      state_address: "5/2/150"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder Galerie Dimmwert"
+      address: "5/3/29"
+      state_address: "5/3/29"
+      type: percent
+      min: 0
+      max: 100
+      step: 5
+      mode: slider
+    - name: "Melder Galerie Kanal 2 Nachlaufzeit"
+      address: "5/3/8"
+      state_address: "5/3/8"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder Galerie Anwesenheit Nachlaufzeit"
+      address: "5/3/50"
+      state_address: "5/3/50"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder Carport Kanal 2 Nachlaufzeit"
+      address: "5/4/40"
+      state_address: "5/4/40"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder Carport Kanal 2 Schaltschwelle"
+      address: "5/4/39"
+      state_address: "5/4/39"
+      type: illuminance
+      min: 5
+      max: 1000
+      step: 5
+      mode: slider
+    - name: "Melder Carport Anwesenheit Nachlaufzeit"
+      address: "5/4/4"
+      state_address: "5/4/4"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder Carport Daemmerung Schwelle"
+      address: "5/4/8"
+      state_address: "5/4/8"
+      type: illuminance
+      min: 5
+      max: 1000
+      step: 5
+      mode: slider
+    - name: "Melder Vorraum Nachlaufzeit"
+      address: "5/1/3"
+      state_address: "5/1/3"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder Vorraum Schaltschwelle"
+      address: "5/1/18"
+      state_address: "5/1/18"
+      type: illuminance
+      min: 5
+      max: 2000
+      step: 5
+      mode: slider
+    - name: "Melder Garderobe Nachlaufzeit"
+      address: "5/2/3"
+      state_address: "5/2/3"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder Garderobe Schaltschwelle"
+      address: "5/2/18"
+      state_address: "5/2/18"
+      type: illuminance
+      min: 5
+      max: 2000
+      step: 5
+      mode: slider
+    - name: "Melder WC EG Nachlaufzeit"
+      address: "5/2/103"
+      state_address: "5/2/103"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder WC EG Schaltschwelle"
+      address: "5/2/118"
+      state_address: "5/2/118"
+      type: illuminance
+      min: 5
+      max: 2000
+      step: 5
+      mode: slider
+    - name: "Melder Galerie Nachlaufzeit"
+      address: "5/3/3"
+      state_address: "5/3/3"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder Galerie Schaltschwelle"
+      address: "5/3/18"
+      state_address: "5/3/18"
+      type: illuminance
+      min: 5
+      max: 2000
+      step: 5
+      mode: slider
+    - name: "Melder Carport Nachlaufzeit"
+      address: "5/4/11"
+      state_address: "5/4/11"
+      type: time_period_sec
+      min: 10
+      max: 3600
+      step: 10
+      mode: slider
+    - name: "Melder Carport Schaltschwelle"
+      address: "5/4/10"
+      state_address: "5/4/10"
+      type: illuminance
+      min: 5
+      max: 1000
+      step: 5
+      mode: slider
     - name: "WC OG Sollwert"
       address: "7/3/47"
       state_address: "7/3/49"
