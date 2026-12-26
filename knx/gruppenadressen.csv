@@ -1,0 +1,3437 @@
+﻿GA neu;Name;DPT;GA alt;Name alt;Gerät;Objekt
+0/0/1;Licht zentral An/Aus;;0/0/1;Licht zentral An/Aus;;
+0/0/2;Licht zentral Dimmen Relativ;;0/0/2;Licht zentral Dimmen Relativ;;
+0/0/3;Licht zentral Dimmen Absolut;;0/0/3;Licht zentral Dimmen Absolut;;
+0/0/4;Licht zentral Szene;;0/0/4;Licht zentral Szene;;
+0/1/0;Licht EG An/Aus;;0/1/0;Licht EG An/Aus;;
+0/1/1;Licht EG Dimmen Relativ;;0/1/1;Licht EG Dimmen Relativ;;
+0/1/2;Licht EG Dimmen Absolut;;0/1/2;Licht EG Dimmen Absolut;;
+0/1/3;Licht EG Szene;;0/1/3;Licht EG Szene;;
+0/2/0;Licht KG An/Aus;;0/2/0;Licht KG An/Aus;;
+0/2/1;Licht KG Dimmen Relativ;;0/2/1;Licht KG Dimmen Relativ;;
+0/2/2;Licht KG Dimmen Absolut;;0/2/2;Licht KG Dimmen Absolut;;
+0/2/3;Licht KG Szene;;0/2/3;Licht KG Szene;;
+0/2/4;Licht KG RM;;0/2/4;Licht KG RM;;
+0/5/0;SZ Licht Aus;;0/5/0;SZ Licht Aus;;
+0/5/1;Bad Licht Aus;;0/5/1;Bad Licht Aus;;
+1/1/0;Technikraum Licht An/Aus;1.001;1/1/0;Technikraum Licht An/Aus;;
+1/1/1;Technikraum Licht RM An/Aus;1.011;1/1/1;Technikraum Licht RM An/Aus;;
+1/1/2;Technikraum Licht Reserve;;;;;
+1/1/3;Technikraum Licht Reserve;;;;;
+1/1/4;Technikraum Licht Reserve;;;;;
+1/1/5;Technikraum Licht Reserve;;;;;
+1/1/6;Technikraum Licht Reserve;;;;;
+1/1/7;Technikraum Licht Reserve;;;;;
+1/1/8;Technikraum Licht RM An/Aus invertiert;1.011;;;;
+1/1/9;Technikraum Licht Sperren;1.003;1/1/9;Technikraum Licht Sperren;;
+1/1/10;Technikraum Licht Zwangsführung;2.001;;;;
+1/1/11;Technikraum Licht Reserve;;;;;
+1/1/12;Technikraum Licht Treppenlicht;1.001;;;;
+1/1/13;Technikraum Licht Treppenlicht mit Zeit;5.005;;;;
+1/1/14;Technikraum Licht Vorwarnung;1.011;;;;
+1/1/15;Technikraum Licht Szene;18.001;;;;
+1/1/16;Technikraum Licht Reserve;;;;;
+1/1/17;Technikraum Licht Reserve;;;;;
+1/1/18;Technikraum Licht Schwellwertschalter;5.001;;;;
+1/1/19;Technikraum Licht RM Betriebsstunden;13.100;;;;
+1/1/20;Technikraum Licht Reset Betriebsstunden;1.001;;;;
+1/1/21;Technikraum Licht Service erforderlich;1.005;;;;
+1/1/22;Technikraum Licht Reserve;;;;;
+1/1/23;Technikraum Licht Reserve;;;;;
+1/1/24;Technikraum Licht Reserve;;;;;
+1/1/25;Technikraum Licht Reserve;;;;;
+1/1/26;Technikraum Licht Reserve;;;;;
+1/1/27;Technikraum Licht Reserve;;;;;
+1/1/28;Technikraum Licht Reserve;;;;;
+1/1/29;Technikraum Licht Reserve;;;;;
+1/1/30;Kellerraum 1 Licht An/Aus;1.001;1/1/10;Kellerraum 1 Licht An/Aus;;
+1/1/31;Kellerraum 1 Licht RM An/Aus;1.011;1/1/11;Kellerraum 1 Licht RM An/Aus;;
+1/1/32;Kellerraum 1 Licht Reserve;;;;;
+1/1/33;Kellerraum 1 Licht Reserve;;;;;
+1/1/34;Kellerraum 1 Licht Reserve;;;;;
+1/1/35;Kellerraum 1 Licht Reserve;;;;;
+1/1/36;Kellerraum 1 Licht Reserve;;;;;
+1/1/37;Kellerraum 1 Licht Reserve;;;;;
+1/1/38;Kellerraum 1 Licht RM An/Aus invertiert;1.011;;;;
+1/1/39;Kellerraum 1 Licht Sperren;1.003;1/1/19;Kellerraum 1 Licht Sperren;;
+1/1/40;Kellerraum 1 Licht Zwangsführung;2.001;;;;
+1/1/41;Kellerraum 1 Licht Reserve;;;;;
+1/1/42;Kellerraum 1 Licht Treppenlicht;1.001;;;;
+1/1/43;Kellerraum 1 Licht Treppenlicht mit Zeit;5.005;;;;
+1/1/44;Kellerraum 1 Licht Vorwarnung;1.011;;;;
+1/1/45;Kellerraum 1 Licht Szene;18.001;;;;
+1/1/46;Kellerraum 1 Licht Reserve;;;;;
+1/1/47;Kellerraum 1 Licht Reserve;;;;;
+1/1/48;Kellerraum 1 Licht Schwellwertschalter;5.001;;;;
+1/1/49;Kellerraum 1 Licht RM Betriebsstunden;13.100;;;;
+1/1/50;Kellerraum 1 Licht Reset Betriebsstunden;1.001;;;;
+1/1/51;Kellerraum 1 Licht Service erforderlich;1.005;;;;
+1/1/52;Kellerraum 1 Licht Reserve;;;;;
+1/1/53;Kellerraum 1 Licht Reserve;;;;;
+1/1/54;Kellerraum 1 Licht Reserve;;;;;
+1/1/55;Kellerraum 1 Licht Reserve;;;;;
+1/1/56;Kellerraum 1 Licht Reserve;;;;;
+1/1/57;Kellerraum 1 Licht Reserve;;;;;
+1/1/58;Kellerraum 1 Licht Reserve;;;;;
+1/1/59;Kellerraum 1 Licht Reserve;;;;;
+1/1/60;Kellerraum 2 Licht An/Aus;1.001;1/1/20;Kellerraum 2 Licht An/Aus;;
+1/1/61;Kellerraum 2 Licht RM An/Aus;1.011;1/1/21;Kellerraum 2 Licht RM An/Aus;;
+1/1/62;Kellerraum 2 Licht Reserve;;;;;
+1/1/63;Kellerraum 2 Licht Reserve;;;;;
+1/1/64;Kellerraum 2 Licht Reserve;;;;;
+1/1/65;Kellerraum 2 Licht Reserve;;;;;
+1/1/66;Kellerraum 2 Licht Reserve;;;;;
+1/1/67;Kellerraum 2 Licht Reserve;;;;;
+1/1/68;Kellerraum 2 Licht RM An/Aus invertiert;1.011;;;;
+1/1/69;Kellerraum 2 Licht Sperren;1.003;1/1/29;Kellerraum 2 Licht Sperren;;
+1/1/70;Kellerraum 2 Licht Zwangsführung;2.001;;;;
+1/1/71;Kellerraum 2 Licht Reserve;;;;;
+1/1/72;Kellerraum 2 Licht Treppenlicht;1.001;;;;
+1/1/73;Kellerraum 2 Licht Treppenlicht mit Zeit;5.005;;;;
+1/1/74;Kellerraum 2 Licht Vorwarnung;1.011;;;;
+1/1/75;Kellerraum 2 Licht Szene;18.001;;;;
+1/1/76;Kellerraum 2 Licht Reserve;;;;;
+1/1/77;Kellerraum 2 Licht Reserve;;;;;
+1/1/78;Kellerraum 2 Licht Schwellwertschalter;5.001;;;;
+1/1/79;Kellerraum 2 Licht RM Betriebsstunden;13.100;;;;
+1/1/80;Kellerraum 2 Licht Reset Betriebsstunden;1.001;;;;
+1/1/81;Kellerraum 2 Licht Service erforderlich;1.005;;;;
+1/1/82;Kellerraum 2 Licht Reserve;;;;;
+1/1/83;Kellerraum 2 Licht Reserve;;;;;
+1/1/84;Kellerraum 2 Licht Reserve;;;;;
+1/1/85;Kellerraum 2 Licht Reserve;;;;;
+1/1/86;Kellerraum 2 Licht Reserve;;;;;
+1/1/87;Kellerraum 2 Licht Reserve;;;;;
+1/1/88;Kellerraum 2 Licht Reserve;;;;;
+1/1/89;Kellerraum 2 Licht Reserve;;;;;
+1/1/90;Vorraum Licht An/Aus;1.001;1/1/30;Vorraum Licht An/Aus;;
+1/1/91;Vorraum Licht RM An/Aus;1.011;1/1/31;Vorraum Licht RM An/Aus;;
+1/1/92;Vorraum Licht Reserve;;;;;
+1/1/93;Vorraum Licht Reserve;;;;;
+1/1/94;Vorraum Licht Reserve;;;;;
+1/1/95;Vorraum Licht Reserve;;;;;
+1/1/96;Vorraum Licht Reserve;;;;;
+1/1/97;Vorraum Licht Reserve;;;;;
+1/1/98;Vorraum Licht RM An/Aus invertiert;1.011;;;;
+1/1/99;Vorraum Licht Sperren;1.003;1/1/39;Vorraum Licht Sperren;;
+1/1/100;Vorraum Licht Zwangsführung;2.001;;;;
+1/1/101;Vorraum Licht Reserve;;;;;
+1/1/102;Vorraum Licht Treppenlicht;1.001;;;;
+1/1/103;Vorraum Licht Treppenlicht mit Zeit;5.005;;;;
+1/1/104;Vorraum Licht Vorwarnung;1.011;;;;
+1/1/105;Vorraum Licht Szene;18.001;;;;
+1/1/106;Vorraum Licht Reserve;;;;;
+1/1/107;Vorraum Licht Reserve;;;;;
+1/1/108;Vorraum Licht Schwellwertschalter;5.001;;;;
+1/1/109;Vorraum Licht RM Betriebsstunden;13.100;;;;
+1/1/110;Vorraum Licht Reset Betriebsstunden;1.001;;;;
+1/1/111;Vorraum Licht Service erforderlich;1.005;;;;
+1/1/112;Vorraum Licht Reserve;;;;;
+1/1/113;Vorraum Licht Reserve;;;;;
+1/1/114;Vorraum Licht Reserve;;;;;
+1/1/115;Vorraum Licht Reserve;;;;;
+1/1/116;Vorraum Licht Reserve;;;;;
+1/1/117;Vorraum Licht Reserve;;;;;
+1/1/118;Vorraum Licht Reserve;;;;;
+1/1/119;Vorraum Licht Reserve;;;;;
+1/1/120;Vorraum Wandlicht An/Aus;1.001;1/1/40;Vorraum Wandlicht An/Aus;;
+1/1/121;Vorraum Wandlicht RM An/Aus;1.011;1/1/41;Vorraum Wandlicht RM An/Aus;;
+1/1/122;Vorraum Wandlicht Reserve;;;;;
+1/1/123;Vorraum Wandlicht Reserve;;;;;
+1/1/124;Vorraum Wandlicht Reserve;;;;;
+1/1/125;Vorraum Wandlicht Reserve;;;;;
+1/1/126;Vorraum Wandlicht Reserve;;;;;
+1/1/127;Vorraum Wandlicht Reserve;;;;;
+1/1/128;Vorraum Wandlicht RM An/Aus invertiert;1.011;;;;
+1/1/129;Vorraum Wandlicht Sperren;1.003;1/1/49;Vorraum Wandlicht Sperren;;
+1/1/130;Vorraum Wandlicht Zwangsführung;2.001;;;;
+1/1/131;Vorraum Wandlicht Reserve;;;;;
+1/1/132;Vorraum Wandlicht Treppenlicht;1.001;;;;
+1/1/133;Vorraum Wandlicht Treppenlicht mit Zeit;5.005;;;;
+1/1/134;Vorraum Wandlicht Vorwarnung;1.011;;;;
+1/1/135;Vorraum Wandlicht Szene;18.001;;;;
+1/1/136;Vorraum Wandlicht Reserve;;;;;
+1/1/137;Vorraum Wandlicht Reserve;;;;;
+1/1/138;Vorraum Wandlicht Schwellwertschalter;5.001;;;;
+1/1/139;Vorraum Wandlicht RM Betriebsstunden;13.100;;;;
+1/1/140;Vorraum Wandlicht Reset Betriebsstunden;1.001;;;;
+1/1/141;Vorraum Wandlicht Service erforderlich;1.005;;;;
+1/1/142;Vorraum Wandlicht Reserve;;;;;
+1/1/143;Vorraum Wandlicht Reserve;;;;;
+1/1/144;Vorraum Wandlicht Reserve;;;;;
+1/1/145;Vorraum Wandlicht Reserve;;;;;
+1/1/146;Vorraum Wandlicht Reserve;;;;;
+1/1/147;Vorraum Wandlicht Reserve;;;;;
+1/1/148;Vorraum Wandlicht Reserve;;;;;
+1/1/149;Vorraum Wandlicht Reserve;;;;;
+1/1/150;Treppenhaus Licht An/Aus;1.001;1/1/50;Treppenhaus Licht An/Aus;;
+1/1/151;Treppenhaus Licht RM An/Aus;1.011;1/1/51;Treppenhaus Licht RM An/Aus;;
+1/1/152;Treppenhaus Licht Reserve;;;;;
+1/1/153;Treppenhaus Licht Reserve;;;;;
+1/1/154;Treppenhaus Licht Reserve;;;;;
+1/1/155;Treppenhaus Licht Reserve;;;;;
+1/1/156;Treppenhaus Licht Reserve;;;;;
+1/1/157;Treppenhaus Licht Reserve;;;;;
+1/1/158;Treppenhaus Licht RM An/Aus invertiert;1.011;;;;
+1/1/159;Treppenhaus Licht Sperren;1.003;1/1/59;Treppenhaus Licht Sperren;;
+1/1/160;Treppenhaus Licht Zwangsführung;2.001;;;;
+1/1/161;Treppenhaus Licht Reserve;;;;;
+1/1/162;Treppenhaus Licht Treppenlicht;1.001;;;;
+1/1/163;Treppenhaus Licht Treppenlicht mit Zeit;5.005;;;;
+1/1/164;Treppenhaus Licht Vorwarnung;1.011;;;;
+1/1/165;Treppenhaus Licht Szene;18.001;;;;
+1/1/166;Treppenhaus Licht Reserve;;;;;
+1/1/167;Treppenhaus Licht Reserve;;;;;
+1/1/168;Treppenhaus Licht Schwellwertschalter;5.001;;;;
+1/1/169;Treppenhaus Licht RM Betriebsstunden;13.100;;;;
+1/1/170;Treppenhaus Licht Reset Betriebsstunden;1.001;;;;
+1/1/171;Treppenhaus Licht Service erforderlich;1.005;;;;
+1/1/172;Treppenhaus Licht Reserve;;;;;
+1/1/173;Treppenhaus Licht Reserve;;;;;
+1/1/174;Treppenhaus Licht Reserve;;;;;
+1/1/175;Treppenhaus Licht Reserve;;;;;
+1/1/176;Treppenhaus Licht Reserve;;;;;
+1/1/177;Treppenhaus Licht Reserve;;;;;
+1/1/178;Treppenhaus Licht Reserve;;;;;
+1/1/179;Treppenhaus Licht Reserve;;;;;
+1/2/0;Garderobe Licht An/Aus;1.001;1/2/0;Garderobe Licht An/Aus;;
+1/2/1;Garderobe Licht RM An/Aus;1.011;1/2/1;Garderobe Licht RM An/Aus;;
+1/2/2;Garderobe Licht Reserve;;;;;
+1/2/3;Garderobe Licht Reserve;;;;;
+1/2/4;Garderobe Licht Reserve;;;;;
+1/2/5;Garderobe Licht Reserve;;;;;
+1/2/6;Garderobe Licht Reserve;;;;;
+1/2/7;Garderobe Licht Reserve;;;;;
+1/2/8;Garderobe Licht RM An/Aus invertiert;1.011;;;;
+1/2/9;Garderobe Licht Sperren;1.003;1/2/9;Garderobe Licht Sperren;;
+1/2/10;Garderobe Licht Zwangsführung;2.001;;;;
+1/2/11;Garderobe Licht Reserve;;;;;
+1/2/12;Garderobe Licht Treppenlicht;1.001;;;;
+1/2/13;Garderobe Licht Treppenlicht mit Zeit;5.005;;;;
+1/2/14;Garderobe Licht Vorwarnung;1.011;;;;
+1/2/15;Garderobe Licht Szene;18.001;;;;
+1/2/16;Garderobe Licht Reserve;;;;;
+1/2/17;Garderobe Licht Reserve;;;;;
+1/2/18;Garderobe Licht Schwellwertschalter;5.001;;;;
+1/2/19;Garderobe Licht RM Betriebsstunden;13.100;;;;
+1/2/20;Garderobe Licht Reset Betriebsstunden;1.001;;;;
+1/2/21;Garderobe Licht Service erforderlich;1.005;;;;
+1/2/22;Garderobe Licht Reserve;;;;;
+1/2/23;Garderobe Licht Reserve;;;;;
+1/2/24;Garderobe Licht Reserve;;;;;
+1/2/25;Garderobe Licht Reserve;;;;;
+1/2/26;Garderobe Licht Reserve;;;;;
+1/2/27;Garderobe Licht Reserve;;;;;
+1/2/28;Garderobe Licht Reserve;;;;;
+1/2/29;Garderobe Licht Reserve;;;;;
+1/2/30;Gang Licht An/Aus;1.001;1/2/10;Gang Licht An/Aus;;
+1/2/31;Gang Licht Dimmen Relativ;3.007;1/2/11;Gang Licht Dimmen Relativ;;
+1/2/32;Gang Licht Dimmen Absolut;5.001;1/2/12;Gang Licht Dimmen Absolut;;
+1/2/33;Gang Licht RM An/Aus;1.011;1/2/13;Gang Licht RM An/Aus;;
+1/2/34;Gang Licht RM Dimmwert;5.001;1/2/14;Gang Licht RM Dimmwert;;
+1/2/35;Gang Licht Leistung;14.056;;;;
+1/2/36;Gang Licht Arbeit;13.010;;;;
+1/2/37;Gang Licht Mess-Reset;1.015;;;;
+1/2/38;Gang Licht Einschaltwert;5.001;;;;
+1/2/39;Gang Licht Sperren;1.003;1/2/19;Gang Licht Sperren;;
+1/2/40;Gang Licht Sperren 2;1.003;;;;
+1/2/41;Gang Licht RM Sperre;1.011;;;;
+1/2/42;Gang Licht Treppenlicht;1.001;;;;
+1/2/43;Gang Licht Treppenlicht mit Zeit;7.005;;;;
+1/2/44;Gang Licht Vorwarnung;1.011;;;;
+1/2/45;Gang Licht Szene;18.001;;;;
+1/2/46;Gang Licht Bit-Szene 1;1.022;;;;
+1/2/47;Gang Licht Bit-Szene 2;1.022;;;;
+1/2/48;Gang Licht Bit-Szene 3;1.022;;;;
+1/2/49;Gang Licht Bit-Szene 4;1.022;;;;
+1/2/50;Gang Licht Zeitdimmen An/Aus;1.001;;;;
+1/2/51;Gang Licht RM Zeitdimmen;1.011;;;;
+1/2/52;Gang Licht Übertemperatur;1.005;;;;
+1/2/53;Gang Licht Überlast/Kurzschluss;1.005;;;;
+1/2/54;Gang Licht Netzfehler;1.005;;;;
+1/2/55;Gang Licht Lastausfall;1.005;;;;
+1/2/56;Gang Licht Lampentest starten;1.010;;;;
+1/2/57;Gang Licht Diagnosetext;16.001;;;;
+1/2/58;Gang Licht Reserve;;;;;
+1/2/59;Gang Licht Reserve;;;;;
+1/2/60;WC Licht An/Aus;1.001;1/2/20;WC Licht An/Aus;;
+1/2/61;WC Licht Dimmen Relativ;3.007;1/2/21;WC Licht Dimmen Relativ;;
+1/2/62;WC Licht Dimmen Absolut;5.001;1/2/22;WC Licht Dimmen Absolut;;
+1/2/63;WC Licht RM An/Aus;1.011;1/2/23;WC Licht RM An/Aus;;
+1/2/64;WC Licht RM Dimmwert;5.001;1/2/24;WC Licht RM Dimmwert;;
+1/2/65;WC Licht Leistung;14.056;;;;
+1/2/66;WC Licht Arbeit;13.010;;;;
+1/2/67;WC Licht Mess-Reset;1.015;;;;
+1/2/68;WC Licht Einschaltwert;5.001;;;;
+1/2/69;WC Licht Sperren;1.003;1/2/29;WC Licht Sperren;;
+1/2/70;WC Licht Sperren 2;1.003;;;;
+1/2/71;WC Licht RM Sperre;1.011;;;;
+1/2/72;WC Licht Treppenlicht;1.001;;;;
+1/2/73;WC Licht Treppenlicht mit Zeit;7.005;;;;
+1/2/74;WC Licht Vorwarnung;1.011;;;;
+1/2/75;WC Licht Szene;18.001;;;;
+1/2/76;WC Licht Bit-Szene 1;1.022;;;;
+1/2/77;WC Licht Bit-Szene 2;1.022;;;;
+1/2/78;WC Licht Bit-Szene 3;1.022;;;;
+1/2/79;WC Licht Bit-Szene 4;1.022;;;;
+1/2/80;WC Licht Zeitdimmen An/Aus;1.001;;;;
+1/2/81;WC Licht RM Zeitdimmen;1.011;;;;
+1/2/82;WC Licht Übertemperatur;1.005;;;;
+1/2/83;WC Licht Überlast/Kurzschluss;1.005;;;;
+1/2/84;WC Licht Netzfehler;1.005;;;;
+1/2/85;WC Licht Lastausfall;1.005;;;;
+1/2/86;WC Licht Lampentest starten;1.010;;;;
+1/2/87;WC Licht Diagnosetext;16.001;;;;
+1/2/88;WC Licht Reserve;;;;;
+1/2/89;WC Licht Reserve;;;;;
+1/2/90;Abstellraum Licht An/Aus;1.001;1/2/30;Abstellraum Licht An/Aus;;
+1/2/91;Abstellraum Licht RM An/Aus;1.011;1/2/31;Abstellraum Licht RM An/Aus;;
+1/2/92;Abstellraum Licht Reserve;;;;;
+1/2/93;Abstellraum Licht Reserve;;;;;
+1/2/94;Abstellraum Licht Reserve;;;;;
+1/2/95;Abstellraum Licht Reserve;;;;;
+1/2/96;Abstellraum Licht Reserve;;;;;
+1/2/97;Abstellraum Licht Reserve;;;;;
+1/2/98;Abstellraum Licht RM An/Aus invertiert;1.011;;;;
+1/2/99;Abstellraum Licht Sperren;1.003;1/2/39;Abstellraum Licht Sperren;;
+1/2/100;Abstellraum Licht Zwangsführung;2.001;;;;
+1/2/101;Abstellraum Licht Reserve;;;;;
+1/2/102;Abstellraum Licht Treppenlicht;1.001;;;;
+1/2/103;Abstellraum Licht Treppenlicht mit Zeit;5.005;;;;
+1/2/104;Abstellraum Licht Vorwarnung;1.011;;;;
+1/2/105;Abstellraum Licht Szene;18.001;;;;
+1/2/106;Abstellraum Licht Reserve;;;;;
+1/2/107;Abstellraum Licht Reserve;;;;;
+1/2/108;Abstellraum Licht Schwellwertschalter;5.001;;;;
+1/2/109;Abstellraum Licht RM Betriebsstunden;13.100;;;;
+1/2/110;Abstellraum Licht Reset Betriebsstunden;1.001;;;;
+1/2/111;Abstellraum Licht Service erforderlich;1.005;;;;
+1/2/112;Abstellraum Licht Reserve;;;;;
+1/2/113;Abstellraum Licht Reserve;;;;;
+1/2/114;Abstellraum Licht Reserve;;;;;
+1/2/115;Abstellraum Licht Reserve;;;;;
+1/2/116;Abstellraum Licht Reserve;;;;;
+1/2/117;Abstellraum Licht Reserve;;;;;
+1/2/118;Abstellraum Licht Reserve;;;;;
+1/2/119;Abstellraum Licht Reserve;;;;;
+1/2/120;Küche Hauptlicht An/Aus;1.001;1/2/40;Küche Hauptlicht An/Aus;;
+1/2/121;Küche Hauptlicht Dimmen Relativ;3.007;1/2/41;Küche Hauptlicht Dimmen Relativ;;
+1/2/122;Küche Hauptlicht Dimmen Absolut;5.001;1/2/42;Küche Hauptlicht Dimmen Absolut;;
+1/2/123;Küche Hauptlicht RM An/Aus;1.011;1/2/43;Küche Hauptlicht RM An/Aus;;
+1/2/124;Küche Hauptlicht RM Dimmwert;5.001;1/2/44;Küche Hauptlicht RM Dimmwert;;
+1/2/125;Küche Hauptlicht Leistung;14.056;;;;
+1/2/126;Küche Hauptlicht Arbeit;13.010;;;;
+1/2/127;Küche Hauptlicht Mess-Reset;1.015;;;;
+1/2/128;Küche Hauptlicht Einschaltwert;5.001;;;;
+1/2/129;Küche Hauptlicht Sperren;1.003;1/2/49;Küche Hauptlicht Sperren;;
+1/2/130;Küche Hauptlicht Sperren 2;1.003;;;;
+1/2/131;Küche Hauptlicht RM Sperre;1.011;;;;
+1/2/132;Küche Hauptlicht Treppenlicht;1.001;;;;
+1/2/133;Küche Hauptlicht Treppenlicht mit Zeit;7.005;;;;
+1/2/134;Küche Hauptlicht Vorwarnung;1.011;;;;
+1/2/135;Küche Hauptlicht Szene;18.001;;;;
+1/2/136;Küche Hauptlicht Bit-Szene 1;1.022;;;;
+1/2/137;Küche Hauptlicht Bit-Szene 2;1.022;;;;
+1/2/138;Küche Hauptlicht Bit-Szene 3;1.022;;;;
+1/2/139;Küche Hauptlicht Bit-Szene 4;1.022;;;;
+1/2/140;Küche Hauptlicht Zeitdimmen An/Aus;1.001;;;;
+1/2/141;Küche Hauptlicht RM Zeitdimmen;1.011;;;;
+1/2/142;Küche Hauptlicht Übertemperatur;1.005;;;;
+1/2/143;Küche Hauptlicht Überlast/Kurzschluss;1.005;;;;
+1/2/144;Küche Hauptlicht Netzfehler;1.005;;;;
+1/2/145;Küche Hauptlicht Lastausfall;1.005;;;;
+1/2/146;Küche Hauptlicht Lampentest starten;1.010;;;;
+1/2/147;Küche Hauptlicht Diagnosetext;16.001;;;;
+1/2/148;Küche Hauptlicht Reserve;;;;;
+1/2/149;Küche Hauptlicht Reserve;;;;;
+1/2/150;Küche Gang Licht An/Aus;1.001;1/2/50;Küche Gang Licht An/Aus;;
+1/2/151;Küche Gang Licht Dimmen Relativ;3.007;1/2/51;Küche Gang Licht Dimmen Relativ;;
+1/2/152;Küche Gang Licht Dimmen Absolut;5.001;1/2/52;Küche Gang Licht Dimmen Absolut;;
+1/2/153;Küche Gang Licht RM An/Aus;1.011;1/2/53;Küche Gang Licht RM An/Aus;;
+1/2/154;Küche Gang Licht RM Dimmwert;5.001;1/2/54;Küche Gang Licht RM Dimmwert;;
+1/2/155;Küche Gang Licht Leistung;14.056;;;;
+1/2/156;Küche Gang Licht Arbeit;13.010;;;;
+1/2/157;Küche Gang Licht Mess-Reset;1.015;;;;
+1/2/158;Küche Gang Licht Einschaltwert;5.001;;;;
+1/2/159;Küche Gang Licht Sperren;1.003;1/2/59;Küche Gang Licht Sperren;;
+1/2/160;Küche Gang Licht Sperren 2;1.003;;;;
+1/2/161;Küche Gang Licht RM Sperre;1.011;;;;
+1/2/162;Küche Gang Licht Treppenlicht;1.001;;;;
+1/2/163;Küche Gang Licht Treppenlicht mit Zeit;7.005;;;;
+1/2/164;Küche Gang Licht Vorwarnung;1.011;;;;
+1/2/165;Küche Gang Licht Szene;18.001;;;;
+1/2/166;Küche Gang Licht Bit-Szene 1;1.022;;;;
+1/2/167;Küche Gang Licht Bit-Szene 2;1.022;;;;
+1/2/168;Küche Gang Licht Bit-Szene 3;1.022;;;;
+1/2/169;Küche Gang Licht Bit-Szene 4;1.022;;;;
+1/2/170;Küche Gang Licht Zeitdimmen An/Aus;1.001;;;;
+1/2/171;Küche Gang Licht RM Zeitdimmen;1.011;;;;
+1/2/172;Küche Gang Licht Übertemperatur;1.005;;;;
+1/2/173;Küche Gang Licht Überlast/Kurzschluss;1.005;;;;
+1/2/174;Küche Gang Licht Netzfehler;1.005;;;;
+1/2/175;Küche Gang Licht Lastausfall;1.005;;;;
+1/2/176;Küche Gang Licht Lampentest starten;1.010;;;;
+1/2/177;Küche Gang Licht Diagnosetext;16.001;;;;
+1/2/178;Küche Gang Licht Reserve;;;;;
+1/2/179;Küche Gang Licht Reserve;;;;;
+1/2/180;Küche Spüle Licht An/Aus;1.001;1/2/60;Küche Spüle Licht An/Aus;;
+1/2/181;Küche Spüle Licht RM An/Aus;1.011;1/2/61;Küche Spüle Licht RM An/Aus;;
+1/2/182;Küche Spüle Licht Reserve;;;;;
+1/2/183;Küche Spüle Licht Reserve;;;;;
+1/2/184;Küche Spüle Licht Reserve;;;;;
+1/2/185;Küche Spüle Licht Reserve;;;;;
+1/2/186;Küche Spüle Licht Reserve;;;;;
+1/2/187;Küche Spüle Licht Reserve;;;;;
+1/2/188;Küche Spüle Licht RM An/Aus invertiert;1.011;;;;
+1/2/189;Küche Spüle Licht Sperren;1.003;1/2/69;Küche Spüle Licht Sperren;;
+1/2/190;Küche Spüle Licht Zwangsführung;2.001;;;;
+1/2/191;Küche Spüle Licht Reserve;;;;;
+1/2/192;Küche Spüle Licht Treppenlicht;1.001;;;;
+1/2/193;Küche Spüle Licht Treppenlicht mit Zeit;5.005;;;;
+1/2/194;Küche Spüle Licht Vorwarnung;1.011;;;;
+1/2/195;Küche Spüle Licht Szene;18.001;;;;
+1/2/196;Küche Spüle Licht Reserve;;;;;
+1/2/197;Küche Spüle Licht Reserve;;;;;
+1/2/198;Küche Spüle Licht Schwellwertschalter;5.001;;;;
+1/2/199;Küche Spüle Licht RM Betriebsstunden;13.100;;;;
+1/2/200;Küche Spüle Licht Reset Betriebsstunden;1.001;;;;
+1/2/201;Küche Spüle Licht Service erforderlich;1.005;;;;
+1/2/202;Küche Spüle Licht Reserve;;;;;
+1/2/203;Küche Spüle Licht Reserve;;;;;
+1/2/204;Küche Spüle Licht Reserve;;;;;
+1/2/205;Küche Spüle Licht Reserve;;;;;
+1/2/206;Küche Spüle Licht Reserve;;;;;
+1/2/207;Küche Spüle Licht Reserve;;;;;
+1/2/208;Küche Spüle Licht Reserve;;;;;
+1/2/209;Küche Spüle Licht Reserve;;;;;
+1/2/210;Küche Vitrine Licht An/Aus;1.001;1/2/70;Küche Vitrine Licht An/Aus;;
+1/2/211;Küche Vitrine Licht RM An/Aus;1.011;1/2/71;Küche Vitrine Licht RM An/Aus;;
+1/2/212;Küche Vitrine Licht Reserve;;;;;
+1/2/213;Küche Vitrine Licht Reserve;;;;;
+1/2/214;Küche Vitrine Licht Reserve;;;;;
+1/2/215;Küche Vitrine Licht Reserve;;;;;
+1/2/216;Küche Vitrine Licht Reserve;;;;;
+1/2/217;Küche Vitrine Licht Reserve;;;;;
+1/2/218;Küche Vitrine Licht RM An/Aus invertiert;1.011;;;;
+1/2/219;Küche Vitrine Licht Sperren;1.003;1/2/79;Küche Vitrine Licht Sperren;;
+1/2/220;Küche Vitrine Licht Zwangsführung;2.001;;;;
+1/2/221;Küche Vitrine Licht Reserve;;;;;
+1/2/222;Küche Vitrine Licht Treppenlicht;1.001;;;;
+1/2/223;Küche Vitrine Licht Treppenlicht mit Zeit;5.005;;;;
+1/2/224;Küche Vitrine Licht Vorwarnung;1.011;;;;
+1/2/225;Küche Vitrine Licht Szene;18.001;;;;
+1/2/226;Küche Vitrine Licht Reserve;;;;;
+1/2/227;Küche Vitrine Licht Reserve;;;;;
+1/2/228;Küche Vitrine Licht Schwellwertschalter;5.001;;;;
+1/2/229;Küche Vitrine Licht RM Betriebsstunden;13.100;;;;
+1/2/230;Küche Vitrine Licht Reset Betriebsstunden;1.001;;;;
+1/2/231;Küche Vitrine Licht Service erforderlich;1.005;;;;
+1/2/232;Küche Vitrine Licht Reserve;;;;;
+1/2/233;Küche Vitrine Licht Reserve;;;;;
+1/2/234;Küche Vitrine Licht Reserve;;;;;
+1/2/235;Küche Vitrine Licht Reserve;;;;;
+1/2/236;Küche Vitrine Licht Reserve;;;;;
+1/2/237;Küche Vitrine Licht Reserve;;;;;
+1/2/238;Küche Vitrine Licht Reserve;;;;;
+1/2/239;Küche Vitrine Licht Reserve;;;;;
+1/3/0;Galerie Deckenlicht An/Aus;1.001;1/3/0;Galerie Deckenlicht An/Aus;;
+1/3/1;Galerie Deckenlicht Dimmen Relativ;3.007;1/3/1;Galerie Deckenlicht Dimmen Relativ;;
+1/3/2;Galerie Deckenlicht Dimmen Absolut;5.001;1/3/2;Galerie Deckenlicht Dimmen Absolut;;
+1/3/3;Galerie Deckenlicht RM An/Aus;1.011;1/3/3;Galerie Deckenlicht RM An/Aus;;
+1/3/4;Galerie Deckenlicht RM Dimmwert;5.001;1/3/4;Galerie Deckenlicht RM Dimmwert;;
+1/3/5;Galerie Deckenlicht Leistung;14.056;1/3/5;Gallerie Deckenlicht Leistung;;
+1/3/6;Galerie Deckenlicht Arbeit;13.010;1/3/6;Gallerie Deckenlicht Arbeit;;
+1/3/7;Galerie Deckenlicht Mess-Reset;1.015;1/3/7;Gallerie Deckenlicht Mess-Reset;;
+1/3/8;Galerie Deckenlicht Einschaltwert;5.001;;;;
+1/3/9;Galerie Deckenlicht Sperren;1.003;1/3/9;Galerie Deckenlicht Sperren;;
+1/3/10;Galerie Deckenlicht Sperren 2;1.003;;;;
+1/3/11;Galerie Deckenlicht RM Sperre;1.011;;;;
+1/3/12;Galerie Deckenlicht Treppenlicht;1.001;;;;
+1/3/13;Galerie Deckenlicht Treppenlicht mit Zeit;7.005;;;;
+1/3/14;Galerie Deckenlicht Vorwarnung;1.011;;;;
+1/3/15;Galerie Deckenlicht Szene;18.001;;;;
+1/3/16;Galerie Deckenlicht Bit-Szene 1;1.022;;;;
+1/3/17;Galerie Deckenlicht Bit-Szene 2;1.022;;;;
+1/3/18;Galerie Deckenlicht Bit-Szene 3;1.022;;;;
+1/3/19;Galerie Deckenlicht Bit-Szene 4;1.022;;;;
+1/3/20;Galerie Deckenlicht Zeitdimmen An/Aus;1.001;;;;
+1/3/21;Galerie Deckenlicht RM Zeitdimmen;1.011;;;;
+1/3/22;Galerie Deckenlicht Übertemperatur;1.005;;;;
+1/3/23;Galerie Deckenlicht Überlast/Kurzschluss;1.005;;;;
+1/3/24;Galerie Deckenlicht Netzfehler;1.005;;;;
+1/3/25;Galerie Deckenlicht Lastausfall;1.005;;;;
+1/3/26;Galerie Deckenlicht Lampentest starten;1.010;;;;
+1/3/27;Galerie Deckenlicht Diagnosetext;16.001;;;;
+1/3/28;Galerie Deckenlicht Reserve;;;;;
+1/3/29;Galerie Deckenlicht Reserve;;;;;
+1/3/30;WC Licht An/Aus;1.001;1/3/10;WC Licht An/Aus;;
+1/3/31;WC Licht Dimmen Relativ;3.007;1/3/11;WC Licht Dimmen Relativ;;
+1/3/32;WC Licht Dimmen Absolut;5.001;1/3/12;WC Licht Dimmen Absolut;;
+1/3/33;WC Licht RM An/Aus;1.011;1/3/13;WC Licht RM An/Aus;;
+1/3/34;WC Licht RM Dimmwert;5.001;1/3/14;WC Licht RM Dimmwert;;
+1/3/35;WC Licht Leistung;14.056;1/3/15;WC Licht Leistung;;
+1/3/36;WC Licht Arbeit;13.010;1/3/16;WC Licht Arbeit;;
+1/3/37;WC Licht Mess-Reset;1.015;1/3/17;WC Licht Mess-Reset;;
+1/3/38;WC Licht Einschaltwert;5.001;;;;
+1/3/39;WC Licht Sperren;1.003;1/3/19;WC Licht Sperren;;
+1/3/40;WC Licht Sperren 2;1.003;;;;
+1/3/41;WC Licht RM Sperre;1.011;;;;
+1/3/42;WC Licht Treppenlicht;1.001;;;;
+1/3/43;WC Licht Treppenlicht mit Zeit;7.005;;;;
+1/3/44;WC Licht Vorwarnung;1.011;;;;
+1/3/45;WC Licht Szene;18.001;;;;
+1/3/46;WC Licht Bit-Szene 1;1.022;;;;
+1/3/47;WC Licht Bit-Szene 2;1.022;;;;
+1/3/48;WC Licht Bit-Szene 3;1.022;;;;
+1/3/49;WC Licht Bit-Szene 4;1.022;;;;
+1/3/50;WC Licht Zeitdimmen An/Aus;1.001;;;;
+1/3/51;WC Licht RM Zeitdimmen;1.011;;;;
+1/3/52;WC Licht Übertemperatur;1.005;;;;
+1/3/53;WC Licht Überlast/Kurzschluss;1.005;;;;
+1/3/54;WC Licht Netzfehler;1.005;;;;
+1/3/55;WC Licht Lastausfall;1.005;;;;
+1/3/56;WC Licht Lampentest starten;1.010;;;;
+1/3/57;WC Licht Diagnosetext;16.001;;;;
+1/3/58;WC Licht Reserve;;;;;
+1/3/59;WC Licht Reserve;;;;;
+1/3/60;Kind 1 Licht An/Aus;1.001;1/3/20;Kind 1 Licht An/Aus;;
+1/3/61;Kind 1 Licht Dimmen Relativ;3.007;1/3/21;Kind 1 Licht Dimmen Relativ;;
+1/3/62;Kind 1 Licht Dimmen Absolut;5.001;1/3/22;Kind 1 Licht Dimmen Absolut;;
+1/3/63;Kind 1 Licht RM An/Aus;1.011;1/3/23;Kind 1 Licht RM An/Aus;;
+1/3/64;Kind 1 Licht RM Dimmwert;5.001;1/3/24;Kind 1 Licht RM Dimmwert;;
+1/3/65;Kind 1 Licht Leistung;14.056;1/3/25;Kind 1 Leistung;;
+1/3/66;Kind 1 Licht Arbeit;13.010;1/3/26;Kind 1 Arbeit;;
+1/3/67;Kind 1 Licht Mess-Reset;1.015;1/3/27;Kind 1 Mess-Reset;;
+1/3/68;Kind 1 Licht Einschaltwert;5.001;;;;
+1/3/69;Kind 1 Licht Sperren;1.003;1/3/29;Kind 1 Licht Sperren;;
+1/3/70;Kind 1 Licht Sperren 2;1.003;;;;
+1/3/71;Kind 1 Licht RM Sperre;1.011;;;;
+1/3/72;Kind 1 Licht Treppenlicht;1.001;;;;
+1/3/73;Kind 1 Licht Treppenlicht mit Zeit;7.005;;;;
+1/3/74;Kind 1 Licht Vorwarnung;1.011;;;;
+1/3/75;Kind 1 Licht Szene;18.001;;;;
+1/3/76;Kind 1 Licht Bit-Szene 1;1.022;;;;
+1/3/77;Kind 1 Licht Bit-Szene 2;1.022;;;;
+1/3/78;Kind 1 Licht Bit-Szene 3;1.022;;;;
+1/3/79;Kind 1 Licht Bit-Szene 4;1.022;;;;
+1/3/80;Kind 1 Licht Zeitdimmen An/Aus;1.001;;;;
+1/3/81;Kind 1 Licht RM Zeitdimmen;1.011;;;;
+1/3/82;Kind 1 Licht Übertemperatur;1.005;;;;
+1/3/83;Kind 1 Licht Überlast/Kurzschluss;1.005;;;;
+1/3/84;Kind 1 Licht Netzfehler;1.005;;;;
+1/3/85;Kind 1 Licht Lastausfall;1.005;;;;
+1/3/86;Kind 1 Licht Lampentest starten;1.010;;;;
+1/3/87;Kind 1 Licht Diagnosetext;16.001;;;;
+1/3/88;Kind 1 Licht Reserve;;;;;
+1/3/89;Kind 1 Licht Reserve;;;;;
+1/3/90;Kind 2 Licht An/Aus;1.001;1/3/30;Kind 2 Licht An/Aus;;
+1/3/91;Kind 2 Licht Dimmen Relativ;3.007;1/3/31;Kind 2 Licht Dimmen Relativ;;
+1/3/92;Kind 2 Licht Dimmen Absolut;5.001;1/3/32;Kind 2 Licht Dimmen Absolut;;
+1/3/93;Kind 2 Licht RM An/Aus;1.011;1/3/33;Kind 2 Licht RM An/Aus;;
+1/3/94;Kind 2 Licht RM Dimmwert;5.001;1/3/34;Kind 2 Licht RM Dimmwert;;
+1/3/95;Kind 2 Licht Leistung;14.056;1/3/35;Kind 2 Leistung;;
+1/3/96;Kind 2 Licht Arbeit;13.010;1/3/36;Kind 2 Arbeit ;;
+1/3/97;Kind 2 Licht Mess-Reset;1.015;1/3/37;Kind 2 Mess-Reset;;
+1/3/98;Kind 2 Licht Einschaltwert;5.001;;;;
+1/3/99;Kind 2 Licht Sperren;1.003;1/3/39;Kind 2 Licht Sperren;;
+1/3/100;Kind 2 Licht Sperren 2;1.003;;;;
+1/3/101;Kind 2 Licht RM Sperre;1.011;;;;
+1/3/102;Kind 2 Licht Treppenlicht;1.001;;;;
+1/3/103;Kind 2 Licht Treppenlicht mit Zeit;7.005;;;;
+1/3/104;Kind 2 Licht Vorwarnung;1.011;;;;
+1/3/105;Kind 2 Licht Szene;18.001;;;;
+1/3/106;Kind 2 Licht Bit-Szene 1;1.022;;;;
+1/3/107;Kind 2 Licht Bit-Szene 2;1.022;;;;
+1/3/108;Kind 2 Licht Bit-Szene 3;1.022;;;;
+1/3/109;Kind 2 Licht Bit-Szene 4;1.022;;;;
+1/3/110;Kind 2 Licht Zeitdimmen An/Aus;1.001;;;;
+1/3/111;Kind 2 Licht RM Zeitdimmen;1.011;;;;
+1/3/112;Kind 2 Licht Übertemperatur;1.005;;;;
+1/3/113;Kind 2 Licht Überlast/Kurzschluss;1.005;;;;
+1/3/114;Kind 2 Licht Netzfehler;1.005;;;;
+1/3/115;Kind 2 Licht Lastausfall;1.005;;;;
+1/3/116;Kind 2 Licht Lampentest starten;1.010;;;;
+1/3/117;Kind 2 Licht Diagnosetext;16.001;;;;
+1/3/118;Kind 2 Licht Reserve;;;;;
+1/3/119;Kind 2 Licht Reserve;;;;;
+1/3/120;Schlafzimmer Licht Bett Links An/Aus;1.001;1/3/40;Schlafzimmer Licht Bett Links An/Aus;;
+1/3/121;Schlafzimmer Licht Bett Links Dimmen Relativ;3.007;1/3/41;Schlafzimmer Licht Bett Links Dimmen Relativ;;
+1/3/122;Schlafzimmer Licht Bett Links Dimmen Absolut;5.001;1/3/42;Schlafzimmer Licht Bett Links Dimmen Absolut;;
+1/3/123;Schlafzimmer Licht Bett Links RM An/Aus;1.011;1/3/43;Schlafzimmer Licht Bett Links RM An/Aus;;
+1/3/124;Schlafzimmer Licht Bett Links RM Dimmwert;5.001;1/3/44;Schlafzimmer Licht Bett Links RM Dimmwert;;
+1/3/125;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/126;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/127;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/128;Schlafzimmer Licht Bett Links RM An/Aus invertiert;1.011;;;;
+1/3/129;Schlafzimmer Licht Bett Links Sperren;1.003;1/3/49;Schlafzimmer Licht Bett Links Sperren;;
+1/3/130;Schlafzimmer Licht Bett Links Zwangsführung;2.001;;;;
+1/3/131;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/132;Schlafzimmer Licht Bett Links Treppenlicht;1.001;;;;
+1/3/133;Schlafzimmer Licht Bett Links Treppenlicht mit Zeit;5.005;;;;
+1/3/134;Schlafzimmer Licht Bett Links Vorwarnung;1.011;;;;
+1/3/135;Schlafzimmer Licht Bett Links Szene;18.001;;;;
+1/3/136;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/137;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/138;Schlafzimmer Licht Bett Links Schwellwertschalter;5.001;;;;
+1/3/139;Schlafzimmer Licht Bett Links RM Betriebsstunden;13.100;;;;
+1/3/140;Schlafzimmer Licht Bett Links Reset Betriebsstunden;1.001;;;;
+1/3/141;Schlafzimmer Licht Bett Links Service erforderlich;1.005;;;;
+1/3/142;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/143;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/144;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/145;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/146;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/147;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/148;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/149;Schlafzimmer Licht Bett Links Reserve;;;;;
+1/3/150;Schlafzimmer Licht Bett Rechts An/Aus;1.001;1/3/50;Schlafzimmer Licht Bett Rechts An/Aus;;
+1/3/151;Schlafzimmer Licht Bett Rechts Dimmen Relativ;3.007;1/3/51;Schlafzimmer Licht Bett Rechts Dimmen Relativ;;
+1/3/152;Schlafzimmer Licht Bett Rechts Dimmen Absolut;5.001;1/3/52;Schlafzimmer Licht Bett Rechts Dimmen Absolut;;
+1/3/153;Schlafzimmer Licht Bett Rechts RM An/Aus;1.011;1/3/53;Schlafzimmer Licht Bett Rechts RM An/Aus;;
+1/3/154;Schlafzimmer Licht Bett Rechts RM Dimmwert;5.001;1/3/54;Schlafzimmer Licht Bett Rechts RM Dimmwert;;
+1/3/155;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/156;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/157;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/158;Schlafzimmer Licht Bett Rechts RM An/Aus invertiert;1.011;;;;
+1/3/159;Schlafzimmer Licht Bett Rechts Sperren;1.003;1/3/59;Schlafzimmer Licht Bett Rechts Sperren;;
+1/3/160;Schlafzimmer Licht Bett Rechts Zwangsführung;2.001;;;;
+1/3/161;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/162;Schlafzimmer Licht Bett Rechts Treppenlicht;1.001;;;;
+1/3/163;Schlafzimmer Licht Bett Rechts Treppenlicht mit Zeit;5.005;;;;
+1/3/164;Schlafzimmer Licht Bett Rechts Vorwarnung;1.011;;;;
+1/3/165;Schlafzimmer Licht Bett Rechts Szene;18.001;;;;
+1/3/166;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/167;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/168;Schlafzimmer Licht Bett Rechts Schwellwertschalter;5.001;;;;
+1/3/169;Schlafzimmer Licht Bett Rechts RM Betriebsstunden;13.100;;;;
+1/3/170;Schlafzimmer Licht Bett Rechts Reset Betriebsstunden;1.001;;;;
+1/3/171;Schlafzimmer Licht Bett Rechts Service erforderlich;1.005;;;;
+1/3/172;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/173;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/174;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/175;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/176;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/177;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/178;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/179;Schlafzimmer Licht Bett Rechts Reserve;;;;;
+1/3/180;Schlafzimmer Licht Decke An/Aus;1.001;1/3/60;Schlafzimmer Licht Decke An/Aus;;
+1/3/181;Schlafzimmer Licht Decke Dimmen Relativ;3.007;1/3/61;Schlafzimmer Licht Decke Dimmen Relativ;;
+1/3/182;Schlafzimmer Licht Decke Dimmen Absolut;5.001;1/3/62;Schlafzimmer Licht Decke Dimmen Absolut;;
+1/3/183;Schlafzimmer Licht Decke RM An/Aus;1.011;1/3/63;Schlafzimmer Licht Decke RM An/Aus;;
+1/3/184;Schlafzimmer Licht Decke RM Dimmwert;5.001;1/3/64;Schlafzimmer Licht Decke RM Dimmwert;;
+1/3/185;Schlafzimmer Licht Decke Leistung;14.056;1/3/65;Schlafzimmer Licht Decke Leistung;;
+1/3/186;Schlafzimmer Licht Decke Arbeit;13.010;1/3/66;Schlafzimmer Licht Decke Arbeit;;
+1/3/187;Schlafzimmer Licht Decke Mess-Reset;1.015;1/3/67;Schlafzimmer Licht Decke Mess-Reset;;
+1/3/188;Schlafzimmer Licht Decke Einschaltwert;5.001;;;;
+1/3/189;Schlafzimmer Licht Decke Sperren;1.003;1/3/69;Schlafzimmer Licht Decke Sperren;;
+1/3/190;Schlafzimmer Licht Decke Sperren 2;1.003;;;;
+1/3/191;Schlafzimmer Licht Decke RM Sperre;1.011;;;;
+1/3/192;Schlafzimmer Licht Decke Treppenlicht;1.001;;;;
+1/3/193;Schlafzimmer Licht Decke Treppenlicht mit Zeit;7.005;;;;
+1/3/194;Schlafzimmer Licht Decke Vorwarnung;1.011;;;;
+1/3/195;Schlafzimmer Licht Decke Szene;18.001;;;;
+1/3/196;Schlafzimmer Licht Decke Bit-Szene 1;1.022;;;;
+1/3/197;Schlafzimmer Licht Decke Bit-Szene 2;1.022;;;;
+1/3/198;Schlafzimmer Licht Decke Bit-Szene 3;1.022;;;;
+1/3/199;Schlafzimmer Licht Decke Bit-Szene 4;1.022;;;;
+1/3/200;Schlafzimmer Licht Decke Zeitdimmen An/Aus;1.001;;;;
+1/3/201;Schlafzimmer Licht Decke RM Zeitdimmen;1.011;;;;
+1/3/202;Schlafzimmer Licht Decke Übertemperatur;1.005;;;;
+1/3/203;Schlafzimmer Licht Decke Überlast/Kurzschluss;1.005;;;;
+1/3/204;Schlafzimmer Licht Decke Netzfehler;1.005;;;;
+1/3/205;Schlafzimmer Licht Decke Lastausfall;1.005;;;;
+1/3/206;Schlafzimmer Licht Decke Lampentest starten;1.010;;;;
+1/3/207;Schlafzimmer Licht Decke Diagnosetext;16.001;;;;
+1/3/208;Schlafzimmer Licht Decke Reserve;;;;;
+1/3/209;Schlafzimmer Licht Decke Reserve;;;;;
+1/3/210;Schlafzimmer LED Stripe An/Aus;1.001;1/3/70;Schlafzimmer LED Stripe An/Aus;;
+1/3/211;Schlafzimmer LED Stripe Dimmen Relativ;3.007;1/3/71;Schlafzimmer LED Stripe Dimmen Relativ;;
+1/3/212;Schlafzimmer LED Stripe Dimmen Absolut;5.001;1/3/72;Schlafzimmer LED Stripe Dimmen Absolut;;
+1/3/213;Schlafzimmer LED Stripe RM An/Aus;1.011;1/3/73;Schlafzimmer LED Stripe RM An/Aus;;
+1/3/214;Schlafzimmer LED Stripe RM Dimmwert;5.001;1/3/74;Schlafzimmer LED Stripe RM Dimmwert;;
+1/3/215;Schlafzimmer LED Stripe Leistung;14.056;1/3/75;Schlafzimmer LED Stripe Leistung;;
+1/3/216;Schlafzimmer LED Stripe Arbeit;13.010;1/3/76;Schlafzimmer LED Stripe Arbeit;;
+1/3/217;Schlafzimmer LED Stripe Mess-Reset;1.015;1/3/77;Schlafzimmer LED Stripe Mess-Reset;;
+1/3/218;Schlafzimmer LED Stripe Einschaltwert;5.001;;;;
+1/3/219;Schlafzimmer LED Stripe Sperren;1.003;1/3/79;Schlafzimmer LED Stripe Sperren;;
+1/3/220;Schlafzimmer LED Stripe Sperren 2;1.003;;;;
+1/3/221;Schlafzimmer LED Stripe RM Sperre;1.011;;;;
+1/3/222;Schlafzimmer LED Stripe Treppenlicht;1.001;;;;
+1/3/223;Schlafzimmer LED Stripe Treppenlicht mit Zeit;7.005;;;;
+1/3/224;Schlafzimmer LED Stripe Vorwarnung;1.011;;;;
+1/3/225;Schlafzimmer LED Stripe Szene;18.001;;;;
+1/3/226;Schlafzimmer LED Stripe Bit-Szene 1;1.022;;;;
+1/3/227;Schlafzimmer LED Stripe Bit-Szene 2;1.022;;;;
+1/3/228;Schlafzimmer LED Stripe Bit-Szene 3;1.022;;;;
+1/3/229;Schlafzimmer LED Stripe Bit-Szene 4;1.022;;;;
+1/3/230;Schlafzimmer LED Stripe Zeitdimmen An/Aus;1.001;;;;
+1/3/231;Schlafzimmer LED Stripe RM Zeitdimmen;1.011;;;;
+1/3/232;Schlafzimmer LED Stripe Übertemperatur;1.005;;;;
+1/3/233;Schlafzimmer LED Stripe Überlast/Kurzschluss;1.005;;;;
+1/3/234;Schlafzimmer LED Stripe Netzfehler;1.005;;;;
+1/3/235;Schlafzimmer LED Stripe Lastausfall;1.005;;;;
+1/3/236;Schlafzimmer LED Stripe Lampentest starten;1.010;;;;
+1/3/237;Schlafzimmer LED Stripe Diagnosetext;16.001;;;;
+1/3/238;Schlafzimmer LED Stripe Reserve;;;;;
+1/3/239;Schlafzimmer LED Stripe Reserve;;;;;
+1/4/0;Haustüre Licht An/Aus;1.001;1/4/0;Haustüre Licht An/Aus;;
+1/4/1;Haustüre Licht RM An/Aus;1.011;1/4/1;Haustüre Licht RM An/Aus;;
+1/4/2;Haustüre Licht Reserve;;;;;
+1/4/3;Haustüre Licht Reserve;;;;;
+1/4/4;Haustüre Licht Reserve;;;;;
+1/4/5;Haustüre Licht Reserve;;;;;
+1/4/6;Haustüre Licht Reserve;;;;;
+1/4/7;Haustüre Licht Reserve;;;;;
+1/4/8;Haustüre Licht RM An/Aus invertiert;1.011;;;;
+1/4/9;Haustüre Licht Sperren;1.003;1/4/9;Haustüre Licht Sperren;;
+1/4/10;Haustüre Licht Zwangsführung;2.001;;;;
+1/4/11;Haustüre Licht Reserve;;;;;
+1/4/12;Haustüre Licht Treppenlicht;1.001;;;;
+1/4/13;Haustüre Licht Treppenlicht mit Zeit;5.005;;;;
+1/4/14;Haustüre Licht Vorwarnung;1.011;;;;
+1/4/15;Haustüre Licht Szene;18.001;;;;
+1/4/16;Haustüre Licht Reserve;;;;;
+1/4/17;Haustüre Licht Reserve;;;;;
+1/4/18;Haustüre Licht Schwellwertschalter;5.001;;;;
+1/4/19;Haustüre Licht RM Betriebsstunden;13.100;;;;
+1/4/20;Haustüre Licht Reset Betriebsstunden;1.001;;;;
+1/4/21;Haustüre Licht Service erforderlich;1.005;;;;
+1/4/22;Haustüre Licht Reserve;;;;;
+1/4/23;Haustüre Licht Reserve;;;;;
+1/4/24;Haustüre Licht Reserve;;;;;
+1/4/25;Haustüre Licht Reserve;;;;;
+1/4/26;Haustüre Licht Reserve;;;;;
+1/4/27;Haustüre Licht Reserve;;;;;
+1/4/28;Haustüre Licht Reserve;;;;;
+1/4/29;Haustüre Licht Reserve;;;;;
+1/4/30;Carport Licht An/Aus;1.001;1/4/10;Carport Licht An/Aus;;
+1/4/31;Carport Licht RM An/Aus;1.011;1/4/11;Carport Licht RM An/Aus;;
+1/4/32;Carport Licht Reserve;;;;;
+1/4/33;Carport Licht Reserve;;;;;
+1/4/34;Carport Licht Reserve;;;;;
+1/4/35;Carport Licht Reserve;;;;;
+1/4/36;Carport Licht Reserve;;;;;
+1/4/37;Carport Licht Reserve;;;;;
+1/4/38;Carport Licht RM An/Aus invertiert;1.011;;;;
+1/4/39;Carport Licht Sperren;1.003;1/4/19;Carport Licht Sperren;;
+1/4/40;Carport Licht Zwangsführung;2.001;;;;
+1/4/41;Carport Licht Reserve;;;;;
+1/4/42;Carport Licht Treppenlicht;1.001;;;;
+1/4/43;Carport Licht Treppenlicht mit Zeit;5.005;;;;
+1/4/44;Carport Licht Vorwarnung;1.011;;;;
+1/4/45;Carport Licht Szene;18.001;;;;
+1/4/46;Carport Licht Reserve;;;;;
+1/4/47;Carport Licht Reserve;;;;;
+1/4/48;Carport Licht Schwellwertschalter;5.001;;;;
+1/4/49;Carport Licht RM Betriebsstunden;13.100;;;;
+1/4/50;Carport Licht Reset Betriebsstunden;1.001;;;;
+1/4/51;Carport Licht Service erforderlich;1.005;;;;
+1/4/52;Carport Licht Reserve;;;;;
+1/4/53;Carport Licht Reserve;;;;;
+1/4/54;Carport Licht Reserve;;;;;
+1/4/55;Carport Licht Reserve;;;;;
+1/4/56;Carport Licht Reserve;;;;;
+1/4/57;Carport Licht Reserve;;;;;
+1/4/58;Carport Licht Reserve;;;;;
+1/4/59;Carport Licht Reserve;;;;;
+1/4/60;Terrasse Licht An/Aus;1.001;1/4/20;Terrasse Licht An/Aus;;
+1/4/61;Terrasse Licht RM An/Aus;1.011;1/4/21;Terrasse Licht RM An/Aus;;
+1/4/62;Terrasse Licht Reserve;;;;;
+1/4/63;Terrasse Licht Reserve;;;;;
+1/4/64;Terrasse Licht Reserve;;;;;
+1/4/65;Terrasse Licht Reserve;;;;;
+1/4/66;Terrasse Licht Reserve;;;;;
+1/4/67;Terrasse Licht Reserve;;;;;
+1/4/68;Terrasse Licht RM An/Aus invertiert;1.011;;;;
+1/4/69;Terrasse Licht Sperren;1.003;1/4/29;Terrasse Licht Sperren;;
+1/4/70;Terrasse Licht Zwangsführung;2.001;;;;
+1/4/71;Terrasse Licht Reserve;;;;;
+1/4/72;Terrasse Licht Treppenlicht;1.001;;;;
+1/4/73;Terrasse Licht Treppenlicht mit Zeit;5.005;;;;
+1/4/74;Terrasse Licht Vorwarnung;1.011;;;;
+1/4/75;Terrasse Licht Szene;18.001;;;;
+1/4/76;Terrasse Licht Reserve;;;;;
+1/4/77;Terrasse Licht Reserve;;;;;
+1/4/78;Terrasse Licht Schwellwertschalter;5.001;;;;
+1/4/79;Terrasse Licht RM Betriebsstunden;13.100;;;;
+1/4/80;Terrasse Licht Reset Betriebsstunden;1.001;;;;
+1/4/81;Terrasse Licht Service erforderlich;1.005;;;;
+1/4/82;Terrasse Licht Reserve;;;;;
+1/4/83;Terrasse Licht Reserve;;;;;
+1/4/84;Terrasse Licht Reserve;;;;;
+1/4/85;Terrasse Licht Reserve;;;;;
+1/4/86;Terrasse Licht Reserve;;;;;
+1/4/87;Terrasse Licht Reserve;;;;;
+1/4/88;Terrasse Licht Reserve;;;;;
+1/4/89;Terrasse Licht Reserve;;;;;
+1/5/0;Garage Deckenlicht An/Aus;1.001;1/5/0;Deckenlicht An/Aus;;
+1/5/1;Garage Deckenlicht RM An/Aus;1.011;1/5/1;Deckenlicht RM An/Aus;;
+1/5/2;Garage Deckenlicht Reserve;;;;;
+1/5/3;Garage Deckenlicht Reserve;;;;;
+1/5/4;Garage Deckenlicht Reserve;;;;;
+1/5/5;Garage Deckenlicht Reserve;;;;;
+1/5/6;Garage Deckenlicht Reserve;;;;;
+1/5/7;Garage Deckenlicht Reserve;;;;;
+1/5/8;Garage Deckenlicht RM An/Aus invertiert;1.011;;;;
+1/5/9;Garage Deckenlicht Sperren;1.003;1/5/9;Deckenlicht Sperren;;
+1/5/10;Garage Deckenlicht Zwangsführung;2.001;;;;
+1/5/11;Garage Deckenlicht Reserve;;;;;
+1/5/12;Garage Deckenlicht Treppenlicht;1.001;;;;
+1/5/13;Garage Deckenlicht Treppenlicht mit Zeit;5.005;;;;
+1/5/14;Garage Deckenlicht Vorwarnung;1.011;;;;
+1/5/15;Garage Deckenlicht Szene;18.001;;;;
+1/5/16;Garage Deckenlicht Reserve;;;;;
+1/5/17;Garage Deckenlicht Reserve;;;;;
+1/5/18;Garage Deckenlicht Schwellwertschalter;5.001;;;;
+1/5/19;Garage Deckenlicht RM Betriebsstunden;13.100;;;;
+1/5/20;Garage Deckenlicht Reset Betriebsstunden;1.001;;;;
+1/5/21;Garage Deckenlicht Service erforderlich;1.005;;;;
+1/5/22;Garage Deckenlicht Reserve;;;;;
+1/5/23;Garage Deckenlicht Reserve;;;;;
+1/5/24;Garage Deckenlicht Reserve;;;;;
+1/5/25;Garage Deckenlicht Reserve;;;;;
+1/5/26;Garage Deckenlicht Reserve;;;;;
+1/5/27;Garage Deckenlicht Reserve;;;;;
+1/5/28;Garage Deckenlicht Reserve;;;;;
+1/5/29;Garage Deckenlicht Reserve;;;;;
+1/6/0;Esszimmer Licht An/Aus;1.001;1/2/80;Esszimmer An/Aus;;
+1/6/1;Esszimmer Licht Dimmen Relativ;3.007;1/2/81;Esszimmer Dimmen Relativ;;
+1/6/2;Esszimmer Licht Dimmen Absolut;5.001;1/2/82;Esszimmer Dimmen Absolut;;
+1/6/3;Esszimmer Licht RM An/Aus;1.011;1/2/83;Esszimmer RM An/Aus;;
+1/6/4;Esszimmer Licht RM Dimmwert;5.001;1/2/84;Esszimmer RM Dimmwert;;
+1/6/5;Esszimmer Licht Leistung;14.056;;;;
+1/6/6;Esszimmer Licht Arbeit;13.010;;;;
+1/6/7;Esszimmer Licht Mess-Reset;1.015;;;;
+1/6/8;Esszimmer Licht Einschaltwert;5.001;;;;
+1/6/9;Esszimmer Licht Sperren;1.003;1/2/89;Esszimmer Sperren;;
+1/6/10;Esszimmer Licht Sperren 2;1.003;;;;
+1/6/11;Esszimmer Licht RM Sperre;1.011;;;;
+1/6/12;Esszimmer Licht Treppenlicht;1.001;;;;
+1/6/13;Esszimmer Licht Treppenlicht mit Zeit;7.005;;;;
+1/6/14;Esszimmer Licht Vorwarnung;1.011;;;;
+1/6/15;Esszimmer Licht Szene;18.001;;;;
+1/6/16;Esszimmer Licht Bit-Szene 1;1.022;;;;
+1/6/17;Esszimmer Licht Bit-Szene 2;1.022;;;;
+1/6/18;Esszimmer Licht Bit-Szene 3;1.022;;;;
+1/6/19;Esszimmer Licht Bit-Szene 4;1.022;;;;
+1/6/20;Esszimmer Licht Zeitdimmen An/Aus;1.001;;;;
+1/6/21;Esszimmer Licht RM Zeitdimmen;1.011;;;;
+1/6/22;Esszimmer Licht Übertemperatur;1.005;;;;
+1/6/23;Esszimmer Licht Überlast/Kurzschluss;1.005;;;;
+1/6/24;Esszimmer Licht Netzfehler;1.005;;;;
+1/6/25;Esszimmer Licht Lastausfall;1.005;;;;
+1/6/26;Esszimmer Licht Lampentest starten;1.010;;;;
+1/6/27;Esszimmer Licht Diagnosetext;16.001;;;;
+1/6/28;Esszimmer Licht Reserve;;;;;
+1/6/29;Esszimmer Licht Reserve;;;;;
+1/6/30;Wohnzimmer Hauptlicht An/Aus;1.001;1/2/90;Wohnzimmer Hauptlicht An/Aus;;
+1/6/31;Wohnzimmer Hauptlicht Dimmen Relativ;3.007;1/2/91;Wohnzimmer Hauptlicht Dimmen Relativ;;
+1/6/32;Wohnzimmer Hauptlicht Dimmen Absolut;5.001;1/2/92;Wohnzimmer Hauptlicht Dimmen Absolut;;
+1/6/33;Wohnzimmer Hauptlicht RM An/Aus;1.011;1/2/93;Wohnzimmer Hauptlicht RM An/Aus;;
+1/6/34;Wohnzimmer Hauptlicht RM Dimmwert;5.001;1/2/94;Wohnzimmer Hauptlicht RM Dimmwert;;
+1/6/35;Wohnzimmer Hauptlicht Leistung;14.056;;;;
+1/6/36;Wohnzimmer Hauptlicht Arbeit;13.010;;;;
+1/6/37;Wohnzimmer Hauptlicht Mess-Reset;1.015;;;;
+1/6/38;Wohnzimmer Hauptlicht Einschaltwert;5.001;;;;
+1/6/39;Wohnzimmer Hauptlicht Sperren;1.003;1/2/99;Wohnzimmer Hauptlicht Sperren;;
+1/6/40;Wohnzimmer Hauptlicht Sperren 2;1.003;;;;
+1/6/41;Wohnzimmer Hauptlicht RM Sperre;1.011;;;;
+1/6/42;Wohnzimmer Hauptlicht Treppenlicht;1.001;;;;
+1/6/43;Wohnzimmer Hauptlicht Treppenlicht mit Zeit;7.005;;;;
+1/6/44;Wohnzimmer Hauptlicht Vorwarnung;1.011;;;;
+1/6/45;Wohnzimmer Hauptlicht Szene;18.001;;;;
+1/6/46;Wohnzimmer Hauptlicht Bit-Szene 1;1.022;;;;
+1/6/47;Wohnzimmer Hauptlicht Bit-Szene 2;1.022;;;;
+1/6/48;Wohnzimmer Hauptlicht Bit-Szene 3;1.022;;;;
+1/6/49;Wohnzimmer Hauptlicht Bit-Szene 4;1.022;;;;
+1/6/50;Wohnzimmer Hauptlicht Zeitdimmen An/Aus;1.001;;;;
+1/6/51;Wohnzimmer Hauptlicht RM Zeitdimmen;1.011;;;;
+1/6/52;Wohnzimmer Hauptlicht Übertemperatur;1.005;;;;
+1/6/53;Wohnzimmer Hauptlicht Überlast/Kurzschluss;1.005;;;;
+1/6/54;Wohnzimmer Hauptlicht Netzfehler;1.005;;;;
+1/6/55;Wohnzimmer Hauptlicht Lastausfall;1.005;;;;
+1/6/56;Wohnzimmer Hauptlicht Lampentest starten;1.010;;;;
+1/6/57;Wohnzimmer Hauptlicht Diagnosetext;16.001;;;;
+1/6/58;Wohnzimmer Hauptlicht Reserve;;;;;
+1/6/59;Wohnzimmer Hauptlicht Reserve;;;;;
+1/6/60;Wohnzimmer Wandlicht An/Aus;1.001;1/2/100;Wohnzimmer Wandlicht An/Aus;;
+1/6/61;Wohnzimmer Wandlicht Dimmen Relativ;3.007;1/2/101;Wohnzimmer Wandlicht Dimmen Relativ;;
+1/6/62;Wohnzimmer Wandlicht Dimmen Absolut;5.001;1/2/102;Wohnzimmer Wandlicht Dimmen Absolut;;
+1/6/63;Wohnzimmer Wandlicht RM An/Aus;1.011;1/2/103;Wohnzimmer Wandlicht RM An/Aus;;
+1/6/64;Wohnzimmer Wandlicht RM Dimmwert;5.001;1/2/104;Wohnzimmer Wandlicht RM Dimmwert;;
+1/6/65;Wohnzimmer Wandlicht Leistung;14.056;;;;
+1/6/66;Wohnzimmer Wandlicht Arbeit;13.010;;;;
+1/6/67;Wohnzimmer Wandlicht Mess-Reset;1.015;;;;
+1/6/68;Wohnzimmer Wandlicht Einschaltwert;5.001;;;;
+1/6/69;Wohnzimmer Wandlicht Sperren;1.003;1/2/109;Wohnzimmer Wandlicht Sperren;;
+1/6/70;Wohnzimmer Wandlicht Sperren 2;1.003;;;;
+1/6/71;Wohnzimmer Wandlicht RM Sperre;1.011;;;;
+1/6/72;Wohnzimmer Wandlicht Treppenlicht;1.001;;;;
+1/6/73;Wohnzimmer Wandlicht Treppenlicht mit Zeit;7.005;;;;
+1/6/74;Wohnzimmer Wandlicht Vorwarnung;1.011;;;;
+1/6/75;Wohnzimmer Wandlicht Szene;18.001;;;;
+1/6/76;Wohnzimmer Wandlicht Bit-Szene 1;1.022;;;;
+1/6/77;Wohnzimmer Wandlicht Bit-Szene 2;1.022;;;;
+1/6/78;Wohnzimmer Wandlicht Bit-Szene 3;1.022;;;;
+1/6/79;Wohnzimmer Wandlicht Bit-Szene 4;1.022;;;;
+1/6/80;Wohnzimmer Wandlicht Zeitdimmen An/Aus;1.001;;;;
+1/6/81;Wohnzimmer Wandlicht RM Zeitdimmen;1.011;;;;
+1/6/82;Wohnzimmer Wandlicht Übertemperatur;1.005;;;;
+1/6/83;Wohnzimmer Wandlicht Überlast/Kurzschluss;1.005;;;;
+1/6/84;Wohnzimmer Wandlicht Netzfehler;1.005;;;;
+1/6/85;Wohnzimmer Wandlicht Lastausfall;1.005;;;;
+1/6/86;Wohnzimmer Wandlicht Lampentest starten;1.010;;;;
+1/6/87;Wohnzimmer Wandlicht Diagnosetext;16.001;;;;
+1/6/88;Wohnzimmer Wandlicht Reserve;;;;;
+1/6/89;Wohnzimmer Wandlicht Reserve;;;;;
+1/6/90;Wohnzimmer LED Stripes An/Aus;1.001;1/2/110;Wohnzimmer LED Stripes An/Aus;;
+1/6/91;Wohnzimmer LED Stripes Dimmen Relativ;3.007;1/2/111;Wohnzimmer LED Stripes Dimmen Relativ;;
+1/6/92;Wohnzimmer LED Stripes Dimmen Absolut;5.001;1/2/112;Wohnzimmer LED Stripes Dimmen Absolut;;
+1/6/93;Wohnzimmer LED Stripes RM An/Aus;1.011;1/2/113;Wohnzimmer LED Stripes RM An/Aus;;
+1/6/94;Wohnzimmer LED Stripes RM Dimmwert;5.001;1/2/114;Wohnzimmer LED Stripes RM Dimmwert;;
+1/6/95;Wohnzimmer LED Stripes Leistung;14.056;;;;
+1/6/96;Wohnzimmer LED Stripes Arbeit;13.010;;;;
+1/6/97;Wohnzimmer LED Stripes Mess-Reset;1.015;;;;
+1/6/98;Wohnzimmer LED Stripes Einschaltwert;5.001;;;;
+1/6/99;Wohnzimmer LED Stripes Sperren;1.003;1/2/119;Wohnzimmer LED Stripes Sperren;;
+1/6/100;Wohnzimmer LED Stripes Sperren 2;1.003;;;;
+1/6/101;Wohnzimmer LED Stripes RM Sperre;1.011;;;;
+1/6/102;Wohnzimmer LED Stripes Treppenlicht;1.001;;;;
+1/6/103;Wohnzimmer LED Stripes Treppenlicht mit Zeit;7.005;;;;
+1/6/104;Wohnzimmer LED Stripes Vorwarnung;1.011;;;;
+1/6/105;Wohnzimmer LED Stripes Szene;18.001;;;;
+1/6/106;Wohnzimmer LED Stripes Bit-Szene 1;1.022;;;;
+1/6/107;Wohnzimmer LED Stripes Bit-Szene 2;1.022;;;;
+1/6/108;Wohnzimmer LED Stripes Bit-Szene 3;1.022;;;;
+1/6/109;Wohnzimmer LED Stripes Bit-Szene 4;1.022;;;;
+1/6/110;Wohnzimmer LED Stripes Zeitdimmen An/Aus;1.001;;;;
+1/6/111;Wohnzimmer LED Stripes RM Zeitdimmen;1.011;;;;
+1/6/112;Wohnzimmer LED Stripes Übertemperatur;1.005;;;;
+1/6/113;Wohnzimmer LED Stripes Überlast/Kurzschluss;1.005;;;;
+1/6/114;Wohnzimmer LED Stripes Netzfehler;1.005;;;;
+1/6/115;Wohnzimmer LED Stripes Lastausfall;1.005;;;;
+1/6/116;Wohnzimmer LED Stripes Lampentest starten;1.010;;;;
+1/6/117;Wohnzimmer LED Stripes Diagnosetext;16.001;;;;
+1/6/118;Wohnzimmer LED Stripes Reserve;;;;;
+1/6/119;Wohnzimmer LED Stripes Reserve;;;;;
+1/6/120;Treppenhaus Licht An/Aus;1.001;1/2/120;Treppenhaus Licht An/Aus;;
+1/6/121;Treppenhaus Licht RM An/Aus;1.011;1/2/121;Treppenhaus Licht RM An/Aus;;
+1/6/122;Treppenhaus Licht Reserve;;;;;
+1/6/123;Treppenhaus Licht Reserve;;;;;
+1/6/124;Treppenhaus Licht Reserve;;;;;
+1/6/125;Treppenhaus Licht Reserve;;;;;
+1/6/126;Treppenhaus Licht Reserve;;;;;
+1/6/127;Treppenhaus Licht Reserve;;;;;
+1/6/128;Treppenhaus Licht RM An/Aus invertiert;1.011;;;;
+1/6/129;Treppenhaus Licht Sperren;1.003;1/2/129;Treppenhaus Licht Sperren;;
+1/6/130;Treppenhaus Licht Zwangsführung;2.001;;;;
+1/6/131;Treppenhaus Licht Reserve;;;;;
+1/6/132;Treppenhaus Licht Treppenlicht;1.001;;;;
+1/6/133;Treppenhaus Licht Treppenlicht mit Zeit;5.005;;;;
+1/6/134;Treppenhaus Licht Vorwarnung;1.011;;;;
+1/6/135;Treppenhaus Licht Szene;18.001;;;;
+1/6/136;Treppenhaus Licht Reserve;;;;;
+1/6/137;Treppenhaus Licht Reserve;;;;;
+1/6/138;Treppenhaus Licht Schwellwertschalter;5.001;;;;
+1/6/139;Treppenhaus Licht RM Betriebsstunden;13.100;;;;
+1/6/140;Treppenhaus Licht Reset Betriebsstunden;1.001;;;;
+1/6/141;Treppenhaus Licht Service erforderlich;1.005;;;;
+1/6/142;Treppenhaus Licht Reserve;;;;;
+1/6/143;Treppenhaus Licht Reserve;;;;;
+1/6/144;Treppenhaus Licht Reserve;;;;;
+1/6/145;Treppenhaus Licht Reserve;;;;;
+1/6/146;Treppenhaus Licht Reserve;;;;;
+1/6/147;Treppenhaus Licht Reserve;;;;;
+1/6/148;Treppenhaus Licht Reserve;;;;;
+1/6/149;Treppenhaus Licht Reserve;;;;;
+1/7/0;Bad Hauptlicht An/Aus;1.001;1/3/80;Bad Hauptlicht An/Aus;;
+1/7/1;Bad Hauptlicht Dimmen Relativ;3.007;1/3/81;Bad Hauptlicht Dimmen Relativ;;
+1/7/2;Bad Hauptlicht Dimmen Absolut;5.001;1/3/82;Bad Hauptlicht Dimmen Absolut;;
+1/7/3;Bad Hauptlicht RM An/Aus;1.011;1/3/83;Bad Hauptlicht RM An/Aus;;
+1/7/4;Bad Hauptlicht RM Dimmwert;5.001;1/3/84;Bad Hauptlicht RM Dimmwert;;
+1/7/5;Bad Hauptlicht Leistung;14.056;1/3/85;Bad Hauptlicht Leistung;;
+1/7/6;Bad Hauptlicht Arbeit;13.010;1/3/86;Bad Hauptlicht Arbeit;;
+1/7/7;Bad Hauptlicht Mess-Reset;1.015;1/3/87;Bad Hauptlicht Mess-Reset;;
+1/7/8;Bad Hauptlicht Einschaltwert;5.001;;;;
+1/7/9;Bad Hauptlicht Sperren;1.003;1/3/89;Bad Hauptlicht Sperren;;
+1/7/10;Bad Hauptlicht Sperren 2;1.003;;;;
+1/7/11;Bad Hauptlicht RM Sperre;1.011;;;;
+1/7/12;Bad Hauptlicht Treppenlicht;1.001;;;;
+1/7/13;Bad Hauptlicht Treppenlicht mit Zeit;7.005;;;;
+1/7/14;Bad Hauptlicht Vorwarnung;1.011;;;;
+1/7/15;Bad Hauptlicht Szene;18.001;;;;
+1/7/16;Bad Hauptlicht Bit-Szene 1;1.022;;;;
+1/7/17;Bad Hauptlicht Bit-Szene 2;1.022;;;;
+1/7/18;Bad Hauptlicht Bit-Szene 3;1.022;;;;
+1/7/19;Bad Hauptlicht Bit-Szene 4;1.022;;;;
+1/7/20;Bad Hauptlicht Zeitdimmen An/Aus;1.001;;;;
+1/7/21;Bad Hauptlicht RM Zeitdimmen;1.011;;;;
+1/7/22;Bad Hauptlicht Übertemperatur;1.005;;;;
+1/7/23;Bad Hauptlicht Überlast/Kurzschluss;1.005;;;;
+1/7/24;Bad Hauptlicht Netzfehler;1.005;;;;
+1/7/25;Bad Hauptlicht Lastausfall;1.005;;;;
+1/7/26;Bad Hauptlicht Lampentest starten;1.010;;;;
+1/7/27;Bad Hauptlicht Diagnosetext;16.001;;;;
+1/7/28;Bad Hauptlicht Reserve;;;;;
+1/7/29;Bad Hauptlicht Reserve;;;;;
+1/7/30;Bad Spiegel Licht An/Aus;1.001;1/3/90;Bad Spiegel Licht An/Aus;;
+1/7/31;Bad Spiegel Licht RM An/Aus;1.011;1/3/91;Bad Spiegel Licht RM An/Aus;;
+1/7/32;Bad Spiegel Licht Reserve;;;;;
+1/7/33;Bad Spiegel Licht Reserve;;;;;
+1/7/34;Bad Spiegel Licht Reserve;;;;;
+1/7/35;Bad Spiegel Licht Reserve;;;;;
+1/7/36;Bad Spiegel Licht Reserve;;;;;
+1/7/37;Bad Spiegel Licht Reserve;;;;;
+1/7/38;Bad Spiegel Licht RM An/Aus invertiert;1.011;;;;
+1/7/39;Bad Spiegel Licht Sperren;1.003;1/3/99;Bad Spiegel Licht Sperren;;
+1/7/40;Bad Spiegel Licht Zwangsführung;2.001;;;;
+1/7/41;Bad Spiegel Licht Reserve;;;;;
+1/7/42;Bad Spiegel Licht Treppenlicht;1.001;;;;
+1/7/43;Bad Spiegel Licht Treppenlicht mit Zeit;5.005;;;;
+1/7/44;Bad Spiegel Licht Vorwarnung;1.011;;;;
+1/7/45;Bad Spiegel Licht Szene;18.001;;;;
+1/7/46;Bad Spiegel Licht Reserve;;;;;
+1/7/47;Bad Spiegel Licht Reserve;;;;;
+1/7/48;Bad Spiegel Licht Schwellwertschalter;5.001;;;;
+1/7/49;Bad Spiegel Licht RM Betriebsstunden;13.100;;;;
+1/7/50;Bad Spiegel Licht Reset Betriebsstunden;1.001;;;;
+1/7/51;Bad Spiegel Licht Service erforderlich;1.005;;;;
+1/7/52;Bad Spiegel Licht Reserve;;;;;
+1/7/53;Bad Spiegel Licht Reserve;;;;;
+1/7/54;Bad Spiegel Licht Reserve;;;;;
+1/7/55;Bad Spiegel Licht Reserve;;;;;
+1/7/56;Bad Spiegel Licht Reserve;;;;;
+1/7/57;Bad Spiegel Licht Reserve;;;;;
+1/7/58;Bad Spiegel Licht Reserve;;;;;
+1/7/59;Bad Spiegel Licht Reserve;;;;;
+1/7/60;Bad LED Stripe An/Aus;1.001;1/3/100;Bad LED Stripe An/Aus;;
+1/7/61;Bad LED Stripe Dimmen Relativ;3.007;1/3/101;Bad LED Stripe Dimmen Relativ;;
+1/7/62;Bad LED Stripe Dimmen Absolut;5.001;1/3/102;Bad LED Stripe Dimmen Absolut;;
+1/7/63;Bad LED Stripe RM An/Aus;1.011;1/3/103;Bad LED Stripe RM An/Aus;;
+1/7/64;Bad LED Stripe RM Dimmwert;5.001;1/3/104;Bad LED Stripe RM Dimmwert;;
+1/7/65;Bad LED Stripe Leistung;14.056;1/3/105;Bad LED Stripe Leistung;;
+1/7/66;Bad LED Stripe Arbeit;13.010;1/3/106;Bad LED Stripe Arbeit;;
+1/7/67;Bad LED Stripe Mess-Reset;1.015;1/3/107;Bad LED Stripe Mess-Reset;;
+1/7/68;Bad LED Stripe Einschaltwert;5.001;;;;
+1/7/69;Bad LED Stripe Sperren;1.003;1/3/109;Bad LED Stripe Sperren;;
+1/7/70;Bad LED Stripe Sperren 2;1.003;;;;
+1/7/71;Bad LED Stripe RM Sperre;1.011;;;;
+1/7/72;Bad LED Stripe Treppenlicht;1.001;;;;
+1/7/73;Bad LED Stripe Treppenlicht mit Zeit;7.005;;;;
+1/7/74;Bad LED Stripe Vorwarnung;1.011;;;;
+1/7/75;Bad LED Stripe Szene;18.001;;;;
+1/7/76;Bad LED Stripe Bit-Szene 1;1.022;;;;
+1/7/77;Bad LED Stripe Bit-Szene 2;1.022;;;;
+1/7/78;Bad LED Stripe Bit-Szene 3;1.022;;;;
+1/7/79;Bad LED Stripe Bit-Szene 4;1.022;;;;
+1/7/80;Bad LED Stripe Zeitdimmen An/Aus;1.001;;;;
+1/7/81;Bad LED Stripe RM Zeitdimmen;1.011;;;;
+1/7/82;Bad LED Stripe Übertemperatur;1.005;;;;
+1/7/83;Bad LED Stripe Überlast/Kurzschluss;1.005;;;;
+1/7/84;Bad LED Stripe Netzfehler;1.005;;;;
+1/7/85;Bad LED Stripe Lastausfall;1.005;;;;
+1/7/86;Bad LED Stripe Lampentest starten;1.010;;;;
+1/7/87;Bad LED Stripe Diagnosetext;16.001;;;;
+1/7/88;Bad LED Stripe Reserve;;;;;
+1/7/89;Bad LED Stripe Reserve;;;;;
+2/0/0;Netzspannung L1;;2/0/0;Netzspannung L1;;
+2/0/1;Netzspannung L2;;2/0/1;Netzspannung L2;;
+2/0/2;Netzspannung L3;;2/0/2;Netzspannung L3;;
+2/0/3;Netzspannungsfehler;;2/0/3;Netzspannungsfehler;;
+2/0/4;Aktueller Verbrauch Leistung  L1;;2/0/4;Aktueller Verbrauch Leistung  L1;;
+2/0/5;Aktueller Verbrauch Leistung  L2;;2/0/5;Aktueller Verbrauch Leistung  L2;;
+2/0/6;Aktueller Verbrauch Leistung  L3;;2/0/6;Aktueller Verbrauch Leistung  L3;;
+2/0/7;Aktueller Verbrauch Strom L1;;2/0/7;Aktueller Verbrauch Strom L1;;
+2/0/8;Aktueller Verbrauch Strom L2;;2/0/8;Aktueller Verbrauch Strom L2;;
+2/0/9;Aktueller Verbrauch Strom L3;;2/0/9;Aktueller Verbrauch Strom L3;;
+2/0/10;Aktuelle Einspeisung Strom L1;;2/0/10;Aktuelle Einspeisung Strom L1;;
+2/0/11;Aktuelle Einspeisung Strom L2;;2/0/11;Aktuelle Einspeisung Strom L2;;
+2/0/12;Aktuelle Einspeisung Strom L3;;2/0/12;Aktuelle Einspeisung Strom L3;;
+2/0/13;Aktuelle Einspeisung Strom Total;;2/0/13;Aktuelle Einspeisung Strom Total;;
+2/0/14;Aktueller Verbrauch Strom Total;;2/0/14;Aktueller Verbrauch Strom Total;;
+2/0/15;Aktuelle Einspeisung Leistung L1;;2/0/15;Aktuelle Einspeisung Leistung L1;;
+2/0/16;Aktuelle Einspeisung Leistung L2;;2/0/16;Aktuelle Einspeisung Leistung L2;;
+2/0/17;Aktuelle Einspeisung Leistung L3;;2/0/17;Aktuelle Einspeisung Leistung L3;;
+2/0/18;Aktueller Verbrauch Arbeit L1;;2/0/18;Aktueller Verbrauch Arbeit L1;;
+2/0/19;Aktueller Verbrauch Arbeit L2;;2/0/19;Aktueller Verbrauch Arbeit L2;;
+2/0/20;Aktueller Verbrauch Arbeit L3;;2/0/20;Aktueller Verbrauch Arbeit L3;;
+2/0/21;Aktuelle Einspeisung Arbeit L1;;2/0/21;Aktuelle Einspeisung Arbeit L1;;
+2/0/22;Aktuelle Einspeisung Arbeit L2;;2/0/22;Aktuelle Einspeisung Arbeit L2;;
+2/0/23;Aktuelle Einspeisung Arbeit L3;;2/0/23;Aktuelle Einspeisung Arbeit L3;;
+2/0/24;Aktuelle Einspeisung Arbeit Total;;2/0/24;Aktuelle Einspeisung Arbeit Total;;
+2/0/25;Aktueller Verbrauch Arbeit Total;;2/0/25;Aktueller Verbrauch Arbeit Total;;
+2/0/26;Tag Einspeisung Arbeit L1;;2/0/26;Tag Einspeisung Arbeit L1;;
+2/0/27;Tag Einspeisung Arbeit L2;;2/0/27;Tag Einspeisung Arbeit L2;;
+2/0/28;Tag Einspeisung Arbeit L3;;2/0/28;Tag Einspeisung Arbeit L3;;
+2/0/29;Tag Verbrauch Arbeit L1;;2/0/29;Tag Verbrauch Arbeit L1;;
+2/0/30;Tag Verbrauch Arbeit L2;;2/0/30;Tag Verbrauch Arbeit L2;;
+2/0/31;Tag Verbrauch Arbeit L3;;2/0/31;Tag Verbrauch Arbeit L3;;
+2/0/32;Tag Verbrauch Arbeit Total;;2/0/32;Tag Verbrauch Arbeit Total;;
+2/0/33;Tag Einspeisung Arbeit Total;;2/0/33;Tag Einspeisung Arbeit Total;;
+2/0/34;Nacht Einspeisung Arbeit L1;;2/0/34;Nacht Einspeisung Arbeit L1;;
+2/0/35;Nacht Einspeisung Arbeit L2;;2/0/35;Nacht Einspeisung Arbeit L2;;
+2/0/36;Nacht Einspeisung Arbeit L3;;2/0/36;Nacht Einspeisung Arbeit L3;;
+2/0/37;Nacht Verbrauch Arbeit L1;;2/0/37;Nacht Verbrauch Arbeit L1;;
+2/0/38;Nacht Verbrauch Arbeit L2;;2/0/38;Nacht Verbrauch Arbeit L2;;
+2/0/39;Nacht Verbrauch Arbeit L3;;2/0/39;Nacht Verbrauch Arbeit L3;;
+2/0/40;Nacht Verbrauch Arbeit Total;;2/0/40;Nacht Verbrauch Arbeit Total;;
+2/0/41;Nacht Einspeisung Arbeit Total;;2/0/41;Nacht Einspeisung Arbeit Total;;
+2/0/42;Reset Consumption L1;;2/0/42;Reset Consumption L1;;
+2/0/43;Reset Consumption L2;;2/0/43;Reset Consumption L2;;
+2/0/44;Reset Consumption L3;;2/0/44;Reset Consumption L3;;
+2/0/45;Reset Total Generated;;2/0/45;Reset Total Generated;;
+2/0/46;Reset Total Consumption;;2/0/46;Reset Total Consumption;;
+2/0/47;Reset Generation L1;;2/0/47;Reset Generation L1;;
+2/0/48;Cos Phi L1;;2/0/48;Cos Phi L1;;
+2/0/49;Cos Phi L2;;2/0/49;Cos Phi L2;;
+2/0/50;Cos Phi L3;;2/0/50;Cos Phi L3;;
+2/0/60;Verbrauch L1 Blindleistung (W);14.056;;;1.1.7;53
+2/0/61;Verbrauch L1 Scheinleistung (W);14.056;;;1.1.7;54
+2/0/62;Verbrauch L1 Last unterschritten;1.011;;;1.1.7;56
+2/0/63;Verbrauch L1 Last überschritten;1.011;;;1.1.7;57
+2/0/64;Verbrauch L1 Strom unterschritten;1.011;;;1.1.7;58
+2/0/65;Verbrauch L1 Strom überschritten;1.011;;;1.1.7;59
+2/0/66;Verbrauch L1 Spannung unterschritten;1.011;;;1.1.7;60
+2/0/67;Verbrauch L1 Spannung überschritten;1.011;;;1.1.7;61
+2/0/68;Verbrauch L1 Zwischenzähler Arbeit (Wh);13.010;;;1.1.7;62
+2/0/69;Verbrauch L1 Zwischenzähler Kosten Cent;;;;1.1.7;63
+2/0/70;Verbrauch L1 Zwischenzähler Zählerstand Tag;13.010;;;1.1.7;64
+2/0/71;Verbrauch L1 Zwischenzähler Zählerstand Nacht;13.010;;;1.1.7;65
+2/0/72;Verbrauch L1 Zwischenzähler Reset;1.003;;;1.1.7;66
+2/0/73;Verbrauch L1 Hauptzähler Kosten Cent;;;;1.1.7;68
+2/0/74;Verbrauch L1 Ereignis A;1.010;;;1.1.7;72
+2/0/75;Verbrauch L1 Ereignis B;1.010;;;1.1.7;73
+2/0/76;Reserve;;;;1.1.7;
+2/0/77;Reserve;;;;1.1.7;
+2/0/78;Reserve;;;;1.1.7;
+2/0/79;Reserve;;;;1.1.7;
+2/0/80;Verbrauch L2 Blindleistung (W);14.056;;;1.1.7;78
+2/0/81;Verbrauch L2 Scheinleistung (W);14.056;;;1.1.7;79
+2/0/82;Verbrauch L2 Last unterschritten;1.011;;;1.1.7;81
+2/0/83;Verbrauch L2 Last überschritten;1.011;;;1.1.7;82
+2/0/84;Verbrauch L2 Strom unterschritten;1.011;;;1.1.7;83
+2/0/85;Verbrauch L2 Strom überschritten;1.011;;;1.1.7;84
+2/0/86;Verbrauch L2 Spannung unterschritten;1.011;;;1.1.7;85
+2/0/87;Verbrauch L2 Spannung überschritten;1.011;;;1.1.7;86
+2/0/88;Verbrauch L2 Zwischenzähler Arbeit (Wh);13.010;;;1.1.7;87
+2/0/89;Verbrauch L2 Zwischenzähler Kosten Cent;;;;1.1.7;88
+2/0/90;Verbrauch L2 Zwischenzähler Zählerstand Tag;13.010;;;1.1.7;89
+2/0/91;Verbrauch L2 Zwischenzähler Zählerstand Nacht;13.010;;;1.1.7;90
+2/0/92;Verbrauch L2 Zwischenzähler Reset;1.003;;;1.1.7;91
+2/0/93;Verbrauch L2 Hauptzähler Kosten Cent;;;;1.1.7;93
+2/0/94;Verbrauch L2 Ereignis A;1.010;;;1.1.7;97
+2/0/95;Verbrauch L2 Ereignis B;1.010;;;1.1.7;98
+2/0/96;Reserve;;;;1.1.7;
+2/0/97;Reserve;;;;1.1.7;
+2/0/98;Reserve;;;;1.1.7;
+2/0/99;Reserve;;;;1.1.7;
+2/0/100;Verbrauch L3 Blindleistung (W);14.056;;;1.1.7;103
+2/0/101;Verbrauch L3 Scheinleistung (W);14.056;;;1.1.7;104
+2/0/102;Verbrauch L3 Last unterschritten;1.011;;;1.1.7;106
+2/0/103;Verbrauch L3 Last überschritten;1.011;;;1.1.7;107
+2/0/104;Verbrauch L3 Strom unterschritten;1.011;;;1.1.7;108
+2/0/105;Verbrauch L3 Strom überschritten;1.011;;;1.1.7;109
+2/0/106;Verbrauch L3 Spannung unterschritten;1.011;;;1.1.7;110
+2/0/107;Verbrauch L3 Spannung überschritten;1.011;;;1.1.7;111
+2/0/108;Verbrauch L3 Zwischenzähler Arbeit (Wh);13.010;;;1.1.7;112
+2/0/109;Verbrauch L3 Zwischenzähler Kosten Cent;;;;1.1.7;113
+2/0/110;Verbrauch L3 Zwischenzähler Zählerstand Tag;13.010;;;1.1.7;114
+2/0/111;Verbrauch L3 Zwischenzähler Zählerstand Nacht;13.010;;;1.1.7;115
+2/0/112;Verbrauch L3 Zwischenzähler Reset;1.003;;;1.1.7;116
+2/0/113;Verbrauch L3 Hauptzähler Kosten Cent;;;;1.1.7;118
+2/0/114;Verbrauch L3 Ereignis A;1.010;;;1.1.7;122
+2/0/115;Verbrauch L3 Ereignis B;1.010;;;1.1.7;123
+2/0/116;Reserve;;;;1.1.7;
+2/0/117;Reserve;;;;1.1.7;
+2/0/118;Reserve;;;;1.1.7;
+2/0/119;Reserve;;;;1.1.7;
+2/0/120;Einspeisung L1 Last unterschritten;1.011;;;1.1.7;131
+2/0/121;Einspeisung L1 Last überschritten;1.011;;;1.1.7;132
+2/0/122;Einspeisung L1 Strom unterschritten;1.011;;;1.1.7;133
+2/0/123;Einspeisung L1 Strom überschritten;1.011;;;1.1.7;134
+2/0/124;Einspeisung L1 Zwischenzähler Arbeit (Wh);13.010;;;1.1.7;137
+2/0/125;Einspeisung L1 Zwischenzähler Ertrag Cent;;;;1.1.7;138
+2/0/126;Einspeisung L1 Zwischenzähler Zählerstand Tag;13.010;;;1.1.7;139
+2/0/127;Einspeisung L1 Zwischenzähler Zählerstand Nacht;13.010;;;1.1.7;140
+2/0/128;Einspeisung L1 Zwischenzähler Reset;1.003;;;1.1.7;141
+2/0/129;Einspeisung L1 Hauptzähler Ertrag Cent;;;;1.1.7;143
+2/0/130;Einspeisung L1 Ereignis A;1.010;;;1.1.7;147
+2/0/131;Einspeisung L1 Ereignis B;1.010;;;1.1.7;148
+2/0/132;Reserve;;;;1.1.7;
+2/0/133;Reserve;;;;1.1.7;
+2/0/134;Reserve;;;;1.1.7;
+2/0/135;Reserve;;;;1.1.7;
+2/0/136;Reserve;;;;1.1.7;
+2/0/137;Reserve;;;;1.1.7;
+2/0/138;Reserve;;;;1.1.7;
+2/0/139;Reserve;;;;1.1.7;
+2/0/140;Einspeisung L2 Last unterschritten;1.011;;;1.1.7;156
+2/0/141;Einspeisung L2 Last überschritten;1.011;;;1.1.7;157
+2/0/142;Einspeisung L2 Strom unterschritten;1.011;;;1.1.7;158
+2/0/143;Einspeisung L2 Strom überschritten;1.011;;;1.1.7;159
+2/0/144;Einspeisung L2 Zwischenzähler Arbeit (Wh);13.010;;;1.1.7;162
+2/0/145;Einspeisung L2 Zwischenzähler Ertrag Cent;;;;1.1.7;163
+2/0/146;Einspeisung L2 Zwischenzähler Zählerstand Tag;13.010;;;1.1.7;164
+2/0/147;Einspeisung L2 Zwischenzähler Zählerstand Nacht;13.010;;;1.1.7;165
+2/0/148;Einspeisung L2 Zwischenzähler Reset;1.003;;;1.1.7;166
+2/0/149;Einspeisung L2 Hauptzähler Ertrag Cent;;;;1.1.7;168
+2/0/150;Einspeisung L2 Hauptzähler Reset;1.003;;;1.1.7;171
+2/0/151;Einspeisung L2 Ereignis A;1.010;;;1.1.7;172
+2/0/152;Einspeisung L2 Ereignis B;1.010;;;1.1.7;173
+2/0/153;Reserve;;;;1.1.7;
+2/0/154;Reserve;;;;1.1.7;
+2/0/155;Reserve;;;;1.1.7;
+2/0/156;Reserve;;;;1.1.7;
+2/0/157;Reserve;;;;1.1.7;
+2/0/158;Reserve;;;;1.1.7;
+2/0/159;Reserve;;;;1.1.7;
+2/0/160;Einspeisung L3 Last unterschritten;1.011;;;1.1.7;181
+2/0/161;Einspeisung L3 Last überschritten;1.011;;;1.1.7;182
+2/0/162;Einspeisung L3 Strom unterschritten;1.011;;;1.1.7;183
+2/0/163;Einspeisung L3 Strom überschritten;1.011;;;1.1.7;184
+2/0/164;Einspeisung L3 Zwischenzähler Arbeit (Wh);13.010;;;1.1.7;187
+2/0/165;Einspeisung L3 Zwischenzähler Ertrag Cent;;;;1.1.7;188
+2/0/166;Einspeisung L3 Zwischenzähler Zählerstand Tag;13.010;;;1.1.7;189
+2/0/167;Einspeisung L3 Zwischenzähler Zählerstand Nacht;13.010;;;1.1.7;190
+2/0/168;Einspeisung L3 Zwischenzähler Reset;1.003;;;1.1.7;191
+2/0/169;Einspeisung L3 Hauptzähler Ertrag Cent;;;;1.1.7;193
+2/0/170;Einspeisung L3 Hauptzähler Reset;1.003;;;1.1.7;196
+2/0/171;Einspeisung L3 Ereignis A;1.010;;;1.1.7;197
+2/0/172;Einspeisung L3 Ereignis B;1.010;;;1.1.7;198
+2/0/173;Reserve;;;;1.1.7;
+2/0/174;Reserve;;;;1.1.7;
+2/0/175;Reserve;;;;1.1.7;
+2/0/176;Reserve;;;;1.1.7;
+2/0/177;Reserve;;;;1.1.7;
+2/0/178;Reserve;;;;1.1.7;
+2/0/179;Reserve;;;;1.1.7;
+2/0/180;Verbrauch Total Last unterschritten;1.011;;;1.1.7;9
+2/0/181;Verbrauch Total Last überschritten 1;1.011;;;1.1.7;10
+2/0/182;Verbrauch Total Last überschritten 2;1.011;;;1.1.7;11
+2/0/183;Verbrauch Total Last überschritten 3;1.011;;;1.1.7;12
+2/0/184;Verbrauch Total Zwischenzähler Arbeit (Wh);13.010;;;1.1.7;13
+2/0/185;Verbrauch Total Zwischenzähler Kosten Cent;;;;1.1.7;14
+2/0/186;Verbrauch Total Zwischenzähler Zählerstand Tag;13.010;;;1.1.7;15
+2/0/187;Verbrauch Total Zwischenzähler Zählerstand Nacht;13.010;;;1.1.7;16
+2/0/188;Verbrauch Total Zwischenzähler Reset;1.003;;;1.1.7;17
+2/0/189;Verbrauch Total Hauptzähler Costs in Cents;;;;1.1.7;19
+2/0/190;Verbrauch Total Ereignis A;1.010;;;1.1.7;23
+2/0/191;Verbrauch Total Ereignis B;1.010;;;1.1.7;24
+2/0/192;Reserve;;;;1.1.7;
+2/0/193;Reserve;;;;1.1.7;
+2/0/194;Reserve;;;;1.1.7;
+2/0/195;Reserve;;;;1.1.7;
+2/0/196;Reserve;;;;1.1.7;
+2/0/197;Reserve;;;;1.1.7;
+2/0/198;Reserve;;;;1.1.7;
+2/0/199;Reserve;;;;1.1.7;
+2/0/200;Einspeisung Total Last unterschritten;1.011;;;1.1.7;30
+2/0/201;Einspeisung Total Last überschritten 1;1.011;;;1.1.7;31
+2/0/202;Einspeisung Total Last überschritten 2;1.011;;;1.1.7;32
+2/0/203;Einspeisung Total Last überschritten 3;1.011;;;1.1.7;33
+2/0/204;Einspeisung Total Zwischenzähler Arbeit (Wh);13.010;;;1.1.7;34
+2/0/205;Einspeisung Total Zwischenzähler Ertrag Cent;;;;1.1.7;35
+2/0/206;Einspeisung Total Zwischenzähler Zählerstand Tag;13.010;;;1.1.7;36
+2/0/207;Einspeisung Total Zwischenzähler Zählerstand Nacht;13.010;;;1.1.7;37
+2/0/208;Einspeisung Total Zwischenzähler Reset;1.003;;;1.1.7;38
+2/0/209;Einspeisung Total Hauptzähler Ertrag Cent;;;;1.1.7;40
+2/0/210;Einspeisung Total Ereignis A;1.010;;;1.1.7;44
+2/0/211;Einspeisung Total Ereignis B;1.010;;;1.1.7;45
+2/0/212;Reserve;;;;1.1.7;
+2/0/213;Reserve;;;;1.1.7;
+2/0/214;Reserve;;;;1.1.7;
+2/0/215;Reserve;;;;1.1.7;
+2/0/216;Reserve;;;;1.1.7;
+2/0/217;Reserve;;;;1.1.7;
+2/0/218;Reserve;;;;1.1.7;
+2/0/219;Reserve;;;;1.1.7;
+2/0/220;Zähler In Betrieb;1.011;;;1.1.7;0
+2/0/221;Verbrauch Preis Tag Tarif Cent Eingang;;;;1.1.7;25
+2/0/222;Verbrauch Preis Nacht Tarif Cent Eingang;;;;1.1.7;26
+2/0/223;Verbrauch Preis aktuell Tarif Euro;;;;1.1.7;27
+2/0/224;Einspeisung Preis Tag Tarif Cent Eingang;;;;1.1.7;46
+2/0/225;Einspeisung Preis Nacht Tarif Cent Eingang;;;;1.1.7;47
+2/0/226;Einspeisung Preis aktuell Tarif Cent Ausgang;;;;1.1.7;48
+2/0/227;Reserve;;;;1.1.7;
+2/0/228;Reserve;;;;1.1.7;
+2/0/229;Reserve;;;;1.1.7;
+2/0/230;Reserve;;;;1.1.7;
+2/0/231;Reserve;;;;1.1.7;
+2/0/232;Reserve;;;;1.1.7;
+2/0/233;Reserve;;;;1.1.7;
+2/0/234;Reserve;;;;1.1.7;
+2/0/235;Reserve;;;;1.1.7;
+2/0/236;Reserve;;;;1.1.7;
+2/0/237;Reserve;;;;1.1.7;
+2/0/238;Reserve;;;;1.1.7;
+2/0/239;Reserve;;;;1.1.7;
+2/3/0;Bad Heizkörper An/Aus;1.001;2/3/0;Bad Heizkörper An/Aus;;
+2/3/1;Bad Heizkörper RM An/Aus;1.011;2/3/1;Bad Heizkörper RM An/Aus;;
+2/3/2;Bad Heizkörper Reserve;;;;;
+2/3/3;Bad Heizkörper Reserve;;;;;
+2/3/4;Bad Heizkörper Sperren;1.003;2/3/4;Bad Heizkörper Sperren;;
+2/3/5;Bad Heizkörper Reserve;;;;;
+2/3/6;Bad Heizkörper Reserve;;;;;
+2/3/7;Bad Heizkörper Reserve;;;;;
+2/3/8;Bad Heizkörper RM An/Aus invertiert;1.011;;;;
+2/3/9;Bad Heizkörper Reserve;;;;;
+2/3/10;Bad Heizkörper Zwangsführung;2.001;;;;
+2/3/11;Bad Heizkörper Reserve;;;;;
+2/3/12;Bad Heizkörper Treppenlicht;1.001;;;;
+2/3/13;Bad Heizkörper Treppenlicht mit Zeit;5.005;;;;
+2/3/14;Bad Heizkörper Vorwarnung;1.011;;;;
+2/3/15;Bad Heizkörper Szene;18.001;;;;
+2/3/16;Bad Heizkörper Reserve;;;;;
+2/3/17;Bad Heizkörper Reserve;;;;;
+2/3/18;Bad Heizkörper Schwellwertschalter;5.001;;;;
+2/3/19;Bad Heizkörper RM Betriebsstunden;13.100;;;;
+2/3/20;Bad Heizkörper Reset Betriebsstunden;1.001;;;;
+2/3/21;Bad Heizkörper Service erforderlich;1.005;;;;
+2/3/22;Bad Heizkörper Reserve;;;;;
+2/3/23;Bad Heizkörper Reserve;;;;;
+2/3/24;Bad Heizkörper Reserve;;;;;
+2/3/25;Bad Heizkörper Reserve;;;;;
+2/3/26;Bad Heizkörper Reserve;;;;;
+2/3/27;Bad Heizkörper Reserve;;;;;
+2/3/28;Bad Heizkörper Reserve;;;;;
+2/3/29;Bad Heizkörper Reserve;;;;;
+2/3/30;Frei 1.1.17 Kanal H An/Aus;1.001;;;;
+2/3/31;Frei 1.1.17 Kanal H RM An/Aus;1.011;;;;
+2/3/32;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/33;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/34;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/35;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/36;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/37;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/38;Frei 1.1.17 Kanal H RM An/Aus invertiert;1.011;;;;
+2/3/39;Frei 1.1.17 Kanal H Sperren;1.003;;;;
+2/3/40;Frei 1.1.17 Kanal H Zwangsführung;2.001;;;;
+2/3/41;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/42;Frei 1.1.17 Kanal H Treppenlicht;1.001;;;;
+2/3/43;Frei 1.1.17 Kanal H Treppenlicht mit Zeit;5.005;;;;
+2/3/44;Frei 1.1.17 Kanal H Vorwarnung;1.011;;;;
+2/3/45;Frei 1.1.17 Kanal H Szene;18.001;;;;
+2/3/46;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/47;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/48;Frei 1.1.17 Kanal H Schwellwertschalter;5.001;;;;
+2/3/49;Frei 1.1.17 Kanal H RM Betriebsstunden;13.100;;;;
+2/3/50;Frei 1.1.17 Kanal H Reset Betriebsstunden;1.001;;;;
+2/3/51;Frei 1.1.17 Kanal H Service erforderlich;1.005;;;;
+2/3/52;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/53;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/54;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/55;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/56;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/57;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/58;Frei 1.1.17 Kanal H Reserve;;;;;
+2/3/59;Frei 1.1.17 Kanal H Reserve;;;;;
+2/6/0;Frei 1.1.3 Kanal B An/Aus;1.001;;;;
+2/6/1;Frei 1.1.3 Kanal B RM An/Aus;1.011;;;;
+2/6/2;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/3;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/4;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/5;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/6;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/7;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/8;Frei 1.1.3 Kanal B RM An/Aus invertiert;1.011;;;;
+2/6/9;Frei 1.1.3 Kanal B Sperren;1.003;;;;
+2/6/10;Frei 1.1.3 Kanal B Zwangsführung;2.001;;;;
+2/6/11;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/12;Frei 1.1.3 Kanal B Treppenlicht;1.001;;;;
+2/6/13;Frei 1.1.3 Kanal B Treppenlicht mit Zeit;5.005;;;;
+2/6/14;Frei 1.1.3 Kanal B Vorwarnung;1.011;;;;
+2/6/15;Frei 1.1.3 Kanal B Szene;18.001;;;;
+2/6/16;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/17;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/18;Frei 1.1.3 Kanal B Schwellwertschalter;5.001;;;;
+2/6/19;Frei 1.1.3 Kanal B RM Betriebsstunden;13.100;;;;
+2/6/20;Frei 1.1.3 Kanal B Reset Betriebsstunden;1.001;;;;
+2/6/21;Frei 1.1.3 Kanal B Service erforderlich;1.005;;;;
+2/6/22;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/23;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/24;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/25;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/26;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/27;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/28;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/29;Frei 1.1.3 Kanal B Reserve;;;;;
+2/6/30;Frei 1.1.3 Kanal F An/Aus;1.001;;;;
+2/6/31;Frei 1.1.3 Kanal F RM An/Aus;1.011;;;;
+2/6/32;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/33;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/34;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/35;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/36;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/37;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/38;Frei 1.1.3 Kanal F RM An/Aus invertiert;1.011;;;;
+2/6/39;Frei 1.1.3 Kanal F Sperren;1.003;;;;
+2/6/40;Frei 1.1.3 Kanal F Zwangsführung;2.001;;;;
+2/6/41;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/42;Frei 1.1.3 Kanal F Treppenlicht;1.001;;;;
+2/6/43;Frei 1.1.3 Kanal F Treppenlicht mit Zeit;5.005;;;;
+2/6/44;Frei 1.1.3 Kanal F Vorwarnung;1.011;;;;
+2/6/45;Frei 1.1.3 Kanal F Szene;18.001;;;;
+2/6/46;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/47;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/48;Frei 1.1.3 Kanal F Schwellwertschalter;5.001;;;;
+2/6/49;Frei 1.1.3 Kanal F RM Betriebsstunden;13.100;;;;
+2/6/50;Frei 1.1.3 Kanal F Reset Betriebsstunden;1.001;;;;
+2/6/51;Frei 1.1.3 Kanal F Service erforderlich;1.005;;;;
+2/6/52;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/53;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/54;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/55;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/56;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/57;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/58;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/59;Frei 1.1.3 Kanal F Reserve;;;;;
+2/6/60;Frei 1.1.3 Kanal G An/Aus;1.001;;;;
+2/6/61;Frei 1.1.3 Kanal G RM An/Aus;1.011;;;;
+2/6/62;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/63;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/64;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/65;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/66;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/67;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/68;Frei 1.1.3 Kanal G RM An/Aus invertiert;1.011;;;;
+2/6/69;Frei 1.1.3 Kanal G Sperren;1.003;;;;
+2/6/70;Frei 1.1.3 Kanal G Zwangsführung;2.001;;;;
+2/6/71;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/72;Frei 1.1.3 Kanal G Treppenlicht;1.001;;;;
+2/6/73;Frei 1.1.3 Kanal G Treppenlicht mit Zeit;5.005;;;;
+2/6/74;Frei 1.1.3 Kanal G Vorwarnung;1.011;;;;
+2/6/75;Frei 1.1.3 Kanal G Szene;18.001;;;;
+2/6/76;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/77;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/78;Frei 1.1.3 Kanal G Schwellwertschalter;5.001;;;;
+2/6/79;Frei 1.1.3 Kanal G RM Betriebsstunden;13.100;;;;
+2/6/80;Frei 1.1.3 Kanal G Reset Betriebsstunden;1.001;;;;
+2/6/81;Frei 1.1.3 Kanal G Service erforderlich;1.005;;;;
+2/6/82;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/83;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/84;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/85;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/86;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/87;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/88;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/89;Frei 1.1.3 Kanal G Reserve;;;;;
+2/6/90;Frei 1.1.3 Kanal H An/Aus;1.001;;;;
+2/6/91;Frei 1.1.3 Kanal H RM An/Aus;1.011;;;;
+2/6/92;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/93;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/94;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/95;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/96;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/97;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/98;Frei 1.1.3 Kanal H RM An/Aus invertiert;1.011;;;;
+2/6/99;Frei 1.1.3 Kanal H Sperren;1.003;;;;
+2/6/100;Frei 1.1.3 Kanal H Zwangsführung;2.001;;;;
+2/6/101;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/102;Frei 1.1.3 Kanal H Treppenlicht;1.001;;;;
+2/6/103;Frei 1.1.3 Kanal H Treppenlicht mit Zeit;5.005;;;;
+2/6/104;Frei 1.1.3 Kanal H Vorwarnung;1.011;;;;
+2/6/105;Frei 1.1.3 Kanal H Szene;18.001;;;;
+2/6/106;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/107;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/108;Frei 1.1.3 Kanal H Schwellwertschalter;5.001;;;;
+2/6/109;Frei 1.1.3 Kanal H RM Betriebsstunden;13.100;;;;
+2/6/110;Frei 1.1.3 Kanal H Reset Betriebsstunden;1.001;;;;
+2/6/111;Frei 1.1.3 Kanal H Service erforderlich;1.005;;;;
+2/6/112;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/113;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/114;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/115;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/116;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/117;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/118;Frei 1.1.3 Kanal H Reserve;;;;;
+2/6/119;Frei 1.1.3 Kanal H Reserve;;;;;
+2/7/0;Frei 1.1.8 Kanal K An/Aus;1.001;;;;
+2/7/1;Frei 1.1.8 Kanal K RM An/Aus;1.011;;;;
+2/7/2;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/3;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/4;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/5;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/6;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/7;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/8;Frei 1.1.8 Kanal K RM An/Aus invertiert;1.011;;;;
+2/7/9;Frei 1.1.8 Kanal K Sperren;1.003;;;;
+2/7/10;Frei 1.1.8 Kanal K Zwangsführung;2.001;;;;
+2/7/11;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/12;Frei 1.1.8 Kanal K Treppenlicht;1.001;;;;
+2/7/13;Frei 1.1.8 Kanal K Treppenlicht mit Zeit;5.005;;;;
+2/7/14;Frei 1.1.8 Kanal K Vorwarnung;1.011;;;;
+2/7/15;Frei 1.1.8 Kanal K Szene;18.001;;;;
+2/7/16;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/17;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/18;Frei 1.1.8 Kanal K Schwellwertschalter;5.001;;;;
+2/7/19;Frei 1.1.8 Kanal K RM Betriebsstunden;13.100;;;;
+2/7/20;Frei 1.1.8 Kanal K Reset Betriebsstunden;1.001;;;;
+2/7/21;Frei 1.1.8 Kanal K Service erforderlich;1.005;;;;
+2/7/22;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/23;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/24;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/25;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/26;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/27;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/28;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/29;Frei 1.1.8 Kanal K Reserve;;;;;
+2/7/30;Frei 1.1.8 Kanal L An/Aus;1.001;;;;
+2/7/31;Frei 1.1.8 Kanal L RM An/Aus;1.011;;;;
+2/7/32;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/33;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/34;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/35;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/36;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/37;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/38;Frei 1.1.8 Kanal L RM An/Aus invertiert;1.011;;;;
+2/7/39;Frei 1.1.8 Kanal L Sperren;1.003;;;;
+2/7/40;Frei 1.1.8 Kanal L Zwangsführung;2.001;;;;
+2/7/41;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/42;Frei 1.1.8 Kanal L Treppenlicht;1.001;;;;
+2/7/43;Frei 1.1.8 Kanal L Treppenlicht mit Zeit;5.005;;;;
+2/7/44;Frei 1.1.8 Kanal L Vorwarnung;1.011;;;;
+2/7/45;Frei 1.1.8 Kanal L Szene;18.001;;;;
+2/7/46;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/47;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/48;Frei 1.1.8 Kanal L Schwellwertschalter;5.001;;;;
+2/7/49;Frei 1.1.8 Kanal L RM Betriebsstunden;13.100;;;;
+2/7/50;Frei 1.1.8 Kanal L Reset Betriebsstunden;1.001;;;;
+2/7/51;Frei 1.1.8 Kanal L Service erforderlich;1.005;;;;
+2/7/52;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/53;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/54;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/55;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/56;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/57;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/58;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/59;Frei 1.1.8 Kanal L Reserve;;;;;
+2/7/60;Frei 1.1.8 Kanal M An/Aus;1.001;;;;
+2/7/61;Frei 1.1.8 Kanal M RM An/Aus;1.011;;;;
+2/7/62;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/63;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/64;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/65;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/66;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/67;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/68;Frei 1.1.8 Kanal M RM An/Aus invertiert;1.011;;;;
+2/7/69;Frei 1.1.8 Kanal M Sperren;1.003;;;;
+2/7/70;Frei 1.1.8 Kanal M Zwangsführung;2.001;;;;
+2/7/71;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/72;Frei 1.1.8 Kanal M Treppenlicht;1.001;;;;
+2/7/73;Frei 1.1.8 Kanal M Treppenlicht mit Zeit;5.005;;;;
+2/7/74;Frei 1.1.8 Kanal M Vorwarnung;1.011;;;;
+2/7/75;Frei 1.1.8 Kanal M Szene;18.001;;;;
+2/7/76;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/77;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/78;Frei 1.1.8 Kanal M Schwellwertschalter;5.001;;;;
+2/7/79;Frei 1.1.8 Kanal M RM Betriebsstunden;13.100;;;;
+2/7/80;Frei 1.1.8 Kanal M Reset Betriebsstunden;1.001;;;;
+2/7/81;Frei 1.1.8 Kanal M Service erforderlich;1.005;;;;
+2/7/82;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/83;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/84;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/85;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/86;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/87;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/88;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/89;Frei 1.1.8 Kanal M Reserve;;;;;
+2/7/90;Frei 1.1.8 Kanal N An/Aus;1.001;;;;
+2/7/91;Frei 1.1.8 Kanal N RM An/Aus;1.011;;;;
+2/7/92;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/93;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/94;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/95;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/96;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/97;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/98;Frei 1.1.8 Kanal N RM An/Aus invertiert;1.011;;;;
+2/7/99;Frei 1.1.8 Kanal N Sperren;1.003;;;;
+2/7/100;Frei 1.1.8 Kanal N Zwangsführung;2.001;;;;
+2/7/101;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/102;Frei 1.1.8 Kanal N Treppenlicht;1.001;;;;
+2/7/103;Frei 1.1.8 Kanal N Treppenlicht mit Zeit;5.005;;;;
+2/7/104;Frei 1.1.8 Kanal N Vorwarnung;1.011;;;;
+2/7/105;Frei 1.1.8 Kanal N Szene;18.001;;;;
+2/7/106;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/107;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/108;Frei 1.1.8 Kanal N Schwellwertschalter;5.001;;;;
+2/7/109;Frei 1.1.8 Kanal N RM Betriebsstunden;13.100;;;;
+2/7/110;Frei 1.1.8 Kanal N Reset Betriebsstunden;1.001;;;;
+2/7/111;Frei 1.1.8 Kanal N Service erforderlich;1.005;;;;
+2/7/112;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/113;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/114;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/115;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/116;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/117;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/118;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/119;Frei 1.1.8 Kanal N Reserve;;;;;
+2/7/120;Frei 1.1.8 Kanal O An/Aus;1.001;;;;
+2/7/121;Frei 1.1.8 Kanal O RM An/Aus;1.011;;;;
+2/7/122;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/123;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/124;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/125;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/126;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/127;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/128;Frei 1.1.8 Kanal O RM An/Aus invertiert;1.011;;;;
+2/7/129;Frei 1.1.8 Kanal O Sperren;1.003;;;;
+2/7/130;Frei 1.1.8 Kanal O Zwangsführung;2.001;;;;
+2/7/131;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/132;Frei 1.1.8 Kanal O Treppenlicht;1.001;;;;
+2/7/133;Frei 1.1.8 Kanal O Treppenlicht mit Zeit;5.005;;;;
+2/7/134;Frei 1.1.8 Kanal O Vorwarnung;1.011;;;;
+2/7/135;Frei 1.1.8 Kanal O Szene;18.001;;;;
+2/7/136;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/137;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/138;Frei 1.1.8 Kanal O Schwellwertschalter;5.001;;;;
+2/7/139;Frei 1.1.8 Kanal O RM Betriebsstunden;13.100;;;;
+2/7/140;Frei 1.1.8 Kanal O Reset Betriebsstunden;1.001;;;;
+2/7/141;Frei 1.1.8 Kanal O Service erforderlich;1.005;;;;
+2/7/142;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/143;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/144;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/145;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/146;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/147;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/148;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/149;Frei 1.1.8 Kanal O Reserve;;;;;
+2/7/150;Frei 1.1.8 Kanal P An/Aus;1.001;;;;
+2/7/151;Frei 1.1.8 Kanal P RM An/Aus;1.011;;;;
+2/7/152;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/153;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/154;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/155;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/156;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/157;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/158;Frei 1.1.8 Kanal P RM An/Aus invertiert;1.011;;;;
+2/7/159;Frei 1.1.8 Kanal P Sperren;1.003;;;;
+2/7/160;Frei 1.1.8 Kanal P Zwangsführung;2.001;;;;
+2/7/161;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/162;Frei 1.1.8 Kanal P Treppenlicht;1.001;;;;
+2/7/163;Frei 1.1.8 Kanal P Treppenlicht mit Zeit;5.005;;;;
+2/7/164;Frei 1.1.8 Kanal P Vorwarnung;1.011;;;;
+2/7/165;Frei 1.1.8 Kanal P Szene;18.001;;;;
+2/7/166;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/167;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/168;Frei 1.1.8 Kanal P Schwellwertschalter;5.001;;;;
+2/7/169;Frei 1.1.8 Kanal P RM Betriebsstunden;13.100;;;;
+2/7/170;Frei 1.1.8 Kanal P Reset Betriebsstunden;1.001;;;;
+2/7/171;Frei 1.1.8 Kanal P Service erforderlich;1.005;;;;
+2/7/172;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/173;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/174;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/175;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/176;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/177;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/178;Frei 1.1.8 Kanal P Reserve;;;;;
+2/7/179;Frei 1.1.8 Kanal P Reserve;;;;;
+4/0/0;Beschattung Zentral Z-Auf/Ab;;4/0/0;Beschattung Zentral Z-Auf/Ab;;
+4/0/1;Beschattung Zentral Z-Lamellenverstellung/Stopp;;4/0/1;Beschattung Zentral Z-Lamellenverstellung/Stopp;;
+4/0/2;Beschattung Zentral Z-Stopp;;4/0/2;Beschattung Zentral Z-Stopp;;
+4/0/3;Beschattung Zentral Z-Absolute Position;;4/0/3;Beschattung Zentral Z-Absolute Position;;
+4/0/4;Beschattung Zentral Z-Absolute Lamellenposition;;4/0/4;Beschattung Zentral Z-Absolute Lamellenposition;;
+4/0/5;Beschattung Zentral Z-Beschattung sperren;;4/0/5;Beschattung Zentral Z-Beschattung sperren;;
+4/0/6;Beschattung Zentral Z-RM Beschattung Diagnose;;4/0/6;Beschattung Zentral Z-RM Beschattung Diagnose;;
+4/0/7;Beschattung Zentral Z-Fahrzeitmessung starten;;4/0/7;Beschattung Zentral Z-Fahrzeitmessung starten;;
+4/0/10;Raff Zentral Z-Auf/Ab;;4/0/10;Raff Zentral Z-Auf/Ab;;
+4/0/11;Raff Zentral Z-Lamellenverstellung/Stopp;;4/0/11;Raff Zentral Z-Lamellenverstellung/Stopp;;
+4/0/12;Raff Zentral Z-Stopp;;4/0/12;Raff Zentral Z-Stopp;;
+4/0/13;Raff Zentral Z-Absolute Position;;4/0/13;Raff Zentral Z-Absolute Position;;
+4/0/14;Raff Zentral Z-Absolute Lamellenposition;;4/0/14;Raff Zentral Z-Absolute Lamellenposition;;
+4/0/15;Raff Zentral Z-Beschattung sperren;;4/0/15;Raff Zentral Z-Beschattung sperren;;
+4/0/16;Raff Zentral Z-RM Beschattung Diagnose;;4/0/16;Raff Zentral Z-RM Beschattung Diagnose;;
+4/0/17;Raff Zentral Z-Fahrzeitmessung starten;;4/0/17;Raff Zentral Z-Fahrzeitmessung starten;;
+4/0/20;Rollladen Zentral Z-Auf/Ab;;4/0/20;Rollladen Zentral Z-Auf/Ab;;
+4/0/21;Rollladen Zentral Z-Stopp;;4/0/21;Rollladen Zentral Z-Stopp;;
+4/0/22;Rollladen Zentral Z-Absolute Position;;4/0/22;Rollladen Zentral Z-Absolute Position;;
+4/0/23;Rollladen Zentral Z-Beschattung sperren;;4/0/23;Rollladen Zentral Z-Beschattung sperren;;
+4/0/24;Rollladen Zentral Z-RM Beschattung Diagnose;;4/0/24;Rollladen Zentral Z-RM Beschattung Diagnose;;
+4/1/0;Garderobe Raff Auf/Ab;1.008;4/1/0;Garderobe Raff Auf/Ab;;
+4/1/1;Garderobe Raff Lamellenverstellung/Stopp;1.007;4/1/1;Garderobe Raff Lamellenverstellung/Stopp;;
+4/1/2;Garderobe Raff Stopp;1.017;4/1/2;Garderobe Raff Stopp;;
+4/1/3;Garderobe Raff Absolute Position;5.001;4/1/3;Garderobe Raff Absolute Position;;
+4/1/4;Garderobe Raff Absolute Lamellenposition;5.001;4/1/4;Garderobe Raff Absolute Lamellenposition;;
+4/1/5;Garderobe Raff RM aktuelle Richtung;1.008;4/1/5;Garderobe Raff RM aktuelle Richtung;;
+4/1/6;Garderobe Raff RM aktuelle Position;5.001;4/1/6;Garderobe Raff RM aktuelle Position;;
+4/1/7;Garderobe Raff RM aktuelle Lamellenposition;5.001;4/1/7;Garderobe Raff RM aktuelle Lamellenposition;;
+4/1/8;Garderobe Raff RM obere Position;1.011;4/1/8;Garderobe Raff RM obere Position;;
+4/1/9;Garderobe Raff RM untere Position;1.011;4/1/9;Garderobe Raff RM untere Position;;
+4/1/10;Garderobe Raff Windalarm;1.005;4/1/10;Garderobe Raff Windalarm;;
+4/1/11;Garderobe Raff Fensterkontakt;1.002;4/1/11;Garderobe Raff Fensterkontakt;;
+4/1/12;Garderobe Raff Fensterkontakt 2;1.002;;;;
+4/1/13;Garderobe Raff Regenalarm;1.005;;;;
+4/1/14;Garderobe Raff Frostalarm;1.005;;;;
+4/1/15;Garderobe Raff RM Alarme;1.011;;;;
+4/1/16;Garderobe Raff RM Fahrt Auf;1.011;;;;
+4/1/17;Garderobe Raff RM Fahrt Ab;1.011;;;;
+4/1/18;Garderobe Raff Fahrzeitmessung starten;1.010;4/1/18;Garderobe Raff Fahrzeitmessung starten;;
+4/1/19;Garderobe Raff Sperren;1.003;4/1/19;Garderobe Raff Sperren;;
+4/1/20;Garderobe Raff Szene;18.001;;;;
+4/1/21;Garderobe Raff Position anfahren;1.001;;;;
+4/1/22;Garderobe Raff Zentralobjekt sperren;1.003;;;;
+4/1/23;Garderobe Raff Absolute Position sperren;1.003;;;;
+4/1/24;Garderobe Raff Funktionen sperren;1.003;;;;
+4/1/25;Garderobe Raff Raumtemperatur;9.001;;;;
+4/1/26;Garderobe Raff Beschattung sperren;1.003;;;;
+4/1/27;Garderobe Raff RM Beschattung;1.011;;;;
+4/1/28;Garderobe Raff Diagnosetext;16.000;;;;
+4/1/29;Garderobe Raff Reserve;;;;;
+4/1/30;Abstellraum Raff Auf/Ab;1.008;4/1/20;Abstellraum Raff Auf/Ab;;
+4/1/31;Abstellraum Raff Lamellenverstellung/Stopp;1.007;4/1/21;Abstellraum Raff Lamellenverstellung/Stopp;;
+4/1/32;Abstellraum Raff Stopp;1.017;4/1/22;Abstellraum Raff Stopp;;
+4/1/33;Abstellraum Raff Absolute Position;5.001;4/1/23;Abstellraum Raff Absolute Position;;
+4/1/34;Abstellraum Raff Absolute Lamellenposition;5.001;4/1/24;Abstellraum Raff Absolute Lamellenposition;;
+4/1/35;Abstellraum Raff RM aktuelle Richtung;1.008;4/1/25;Abstellraum Raff RM aktuelle Richtung;;
+4/1/36;Abstellraum Raff RM aktuelle Position;5.001;4/1/26;Abstellraum Raff RM aktuelle Position;;
+4/1/37;Abstellraum Raff RM aktuelle Lamellenposition;5.001;4/1/27;Abstellraum Raff RM aktuelle Lamellenposition;;
+4/1/38;Abstellraum Raff RM obere Position;1.011;4/1/28;Abstellraum Raff RM obere Position;;
+4/1/39;Abstellraum Raff RM untere Position;1.011;4/1/29;Abstellraum Raff RM untere Position;;
+4/1/40;Abstellraum Raff Windalarm;1.005;4/1/30;Abstellraum Raff Windalarm;;
+4/1/41;Abstellraum Raff Fensterkontakt;1.002;4/1/31;Abstellraum Raff Fensterkontakt;;
+4/1/42;Abstellraum Raff Fensterkontakt 2;1.002;;;;
+4/1/43;Abstellraum Raff Regenalarm;1.005;;;;
+4/1/44;Abstellraum Raff Frostalarm;1.005;;;;
+4/1/45;Abstellraum Raff RM Alarme;1.011;;;;
+4/1/46;Abstellraum Raff RM Fahrt Auf;1.011;;;;
+4/1/47;Abstellraum Raff RM Fahrt Ab;1.011;;;;
+4/1/48;Abstellraum Raff Fahrzeitmessung starten;1.010;4/1/38;Abstellraum Raff Fahrzeitmessung starten;;
+4/1/49;Abstellraum Raff Sperren;1.003;4/1/39;Abstellraum Raff Sperren;;
+4/1/50;Abstellraum Raff Szene;18.001;;;;
+4/1/51;Abstellraum Raff Position anfahren;1.001;;;;
+4/1/52;Abstellraum Raff Zentralobjekt sperren;1.003;;;;
+4/1/53;Abstellraum Raff Absolute Position sperren;1.003;;;;
+4/1/54;Abstellraum Raff Funktionen sperren;1.003;;;;
+4/1/55;Abstellraum Raff Raumtemperatur;9.001;;;;
+4/1/56;Abstellraum Raff Beschattung sperren;1.003;;;;
+4/1/57;Abstellraum Raff RM Beschattung;1.011;;;;
+4/1/58;Abstellraum Raff Diagnosetext;16.000;;;;
+4/1/59;Abstellraum Raff Reserve;;;;;
+4/1/60;WC Raff Auf/Ab;1.008;4/1/40;WC Raff Auf/Ab;;
+4/1/61;WC Raff Lamellenverstellung/Stopp;1.007;4/1/41;WC Raff Lamellenverstellung/Stopp;;
+4/1/62;WC Raff Stopp;1.017;4/1/42;WC Raff Stopp;;
+4/1/63;WC Raff Absolute Position;5.001;4/1/43;WC Raff Absolute Position;;
+4/1/64;WC Raff Absolute Lamellenposition;5.001;4/1/44;WC Raff Absolute Lamellenposition;;
+4/1/65;WC Raff RM aktuelle Richtung;1.008;4/1/45;WC Raff RM aktuelle Richtung;;
+4/1/66;WC Raff RM aktuelle Position;5.001;4/1/46;WC Raff RM aktuelle Position;;
+4/1/67;WC Raff RM aktuelle Lamellenposition;5.001;4/1/47;WC Raff RM aktuelle Lamellenposition;;
+4/1/68;WC Raff RM obere Position;1.011;4/1/48;WC Raff RM obere Position;;
+4/1/69;WC Raff RM untere Position;1.011;4/1/49;WC Raff RM untere Position;;
+4/1/70;WC Raff Windalarm;1.005;4/1/50;WC Raff Windalarm;;
+4/1/71;WC Raff Fensterkontakt;1.002;4/1/51;WC Raff Fensterkontakt;;
+4/1/72;WC Raff Fensterkontakt 2;1.002;;;;
+4/1/73;WC Raff Regenalarm;1.005;;;;
+4/1/74;WC Raff Frostalarm;1.005;;;;
+4/1/75;WC Raff RM Alarme;1.011;;;;
+4/1/76;WC Raff RM Fahrt Auf;1.011;;;;
+4/1/77;WC Raff RM Fahrt Ab;1.011;;;;
+4/1/78;WC Raff Fahrzeitmessung starten;1.010;4/1/58;WC Raff Fahrzeitmessung starten;;
+4/1/79;WC Raff Sperren;1.003;4/1/59;WC Raff Sperren;;
+4/1/80;WC Raff Szene;18.001;;;;
+4/1/81;WC Raff Position anfahren;1.001;;;;
+4/1/82;WC Raff Zentralobjekt sperren;1.003;;;;
+4/1/83;WC Raff Absolute Position sperren;1.003;;;;
+4/1/84;WC Raff Funktionen sperren;1.003;;;;
+4/1/85;WC Raff Raumtemperatur;9.001;;;;
+4/1/86;WC Raff Beschattung sperren;1.003;;;;
+4/1/87;WC Raff RM Beschattung;1.011;;;;
+4/1/88;WC Raff Diagnosetext;16.000;;;;
+4/1/89;WC Raff Reserve;;;;;
+4/1/90;Küche Raff Auf/Ab;1.008;4/1/60;Kueche Raff Auf/Ab;;
+4/1/91;Küche Raff Lamellenverstellung/Stopp;1.007;4/1/61;Küche Raff Lamellenverstellung/Stopp;;
+4/1/92;Küche Raff Stopp;1.017;4/1/62;Küche Raff Stopp;;
+4/1/93;Küche Raff Absolute Position;5.001;4/1/63;Küche Raff Absolute Position;;
+4/1/94;Küche Raff Absolute Lamellenposition;5.001;4/1/64;Küche Raff Absolute Lamellenposition;;
+4/1/95;Küche Raff RM aktuelle Richtung;1.008;4/1/65;Küche Raff RM aktuelle Richtung;;
+4/1/96;Küche Raff RM aktuelle Position;5.001;4/1/66;Küche Raff RM aktuelle Position;;
+4/1/97;Küche Raff RM aktuelle Lamellenposition;5.001;4/1/67;Küche Raff RM aktuelle Lamellenposition;;
+4/1/98;Küche Raff RM obere Position;1.011;4/1/68;Küche Raff RM obere Position;;
+4/1/99;Küche Raff RM untere Position;1.011;4/1/69;Küche Raff RM untere Position;;
+4/1/100;Küche Raff Windalarm;1.005;4/1/70;Küche Raff Windalarm;;
+4/1/101;Küche Raff Fensterkontakt;1.002;4/1/71;Küche Raff Fensterkontakt;;
+4/1/102;Küche Raff Fensterkontakt 2;1.002;;;;
+4/1/103;Küche Raff Regenalarm;1.005;;;;
+4/1/104;Küche Raff Frostalarm;1.005;;;;
+4/1/105;Küche Raff RM Alarme;1.011;;;;
+4/1/106;Küche Raff RM Fahrt Auf;1.011;;;;
+4/1/107;Küche Raff RM Fahrt Ab;1.011;;;;
+4/1/108;Küche Raff Fahrzeitmessung starten;1.010;4/1/78;Küche Raff Fahrzeitmessung starten;;
+4/1/109;Küche Raff Sperren;1.003;4/1/79;Küche Raff Sperren;;
+4/1/110;Küche Raff Szene;18.001;;;;
+4/1/111;Küche Raff Position anfahren;1.001;;;;
+4/1/112;Küche Raff Zentralobjekt sperren;1.003;;;;
+4/1/113;Küche Raff Absolute Position sperren;1.003;;;;
+4/1/114;Küche Raff Funktionen sperren;1.003;;;;
+4/1/115;Küche Raff Raumtemperatur;9.001;;;;
+4/1/116;Küche Raff Beschattung sperren;1.003;;;;
+4/1/117;Küche Raff RM Beschattung;1.011;;;;
+4/1/118;Küche Raff Diagnosetext;16.000;;;;
+4/1/119;Küche Raff Reserve;;;;;
+4/1/120;Esszimmer Raff Auf/Ab;1.008;4/1/80;Esszimmer Raff Auf/Ab;;
+4/1/121;Esszimmer Raff Lamellenverstellung/Stopp;1.007;4/1/81;Esszimmer Raff Lamellenverstellung/Stopp;;
+4/1/122;Esszimmer Raff Stopp;1.017;4/1/82;Esszimmer Raff Stopp;;
+4/1/123;Esszimmer Raff Absolute Position;5.001;4/1/83;Esszimmer Raff Absolute Position;;
+4/1/124;Esszimmer Raff Absolute Lamellenposition;5.001;4/1/84;Esszimmer Raff Absolute Lamellenposition;;
+4/1/125;Esszimmer Raff RM aktuelle Richtung;1.008;4/1/85;Esszimmer Raff RM aktuelle Richtung;;
+4/1/126;Esszimmer Raff RM aktuelle Position;5.001;4/1/86;Esszimmer Raff RM aktuelle Position;;
+4/1/127;Esszimmer Raff RM aktuelle Lamellenposition;5.001;4/1/87;Esszimmer Raff RM aktuelle Lamellenposition;;
+4/1/128;Esszimmer Raff RM obere Position;1.011;4/1/88;Esszimmer Raff RM obere Position;;
+4/1/129;Esszimmer Raff RM untere Position;1.011;4/1/89;Esszimmer Raff RM untere Position;;
+4/1/130;Esszimmer Raff Windalarm;1.005;4/1/90;Esszimmer Raff Windalarm;;
+4/1/131;Esszimmer Raff Fensterkontakt;1.002;4/1/91;Esszimmer Raff Fensterkontakt;;
+4/1/132;Esszimmer Raff Fensterkontakt 2;1.002;;;;
+4/1/133;Esszimmer Raff Regenalarm;1.005;;;;
+4/1/134;Esszimmer Raff Frostalarm;1.005;;;;
+4/1/135;Esszimmer Raff RM Alarme;1.011;;;;
+4/1/136;Esszimmer Raff RM Fahrt Auf;1.011;;;;
+4/1/137;Esszimmer Raff RM Fahrt Ab;1.011;;;;
+4/1/138;Esszimmer Raff Fahrzeitmessung starten;1.010;4/1/98;Esszimmer Raff Fahrzeitmessung starten;;
+4/1/139;Esszimmer Raff Sperren;1.003;4/1/99;Esszimmer Raff Sperren;;
+4/1/140;Esszimmer Raff Szene;18.001;;;;
+4/1/141;Esszimmer Raff Position anfahren;1.001;;;;
+4/1/142;Esszimmer Raff Zentralobjekt sperren;1.003;;;;
+4/1/143;Esszimmer Raff Absolute Position sperren;1.003;;;;
+4/1/144;Esszimmer Raff Funktionen sperren;1.003;;;;
+4/1/145;Esszimmer Raff Raumtemperatur;9.001;;;;
+4/1/146;Esszimmer Raff Beschattung sperren;1.003;;;;
+4/1/147;Esszimmer Raff RM Beschattung;1.011;;;;
+4/1/148;Esszimmer Raff Diagnosetext;16.000;;;;
+4/1/149;Esszimmer Raff Reserve;;;;;
+4/1/150;Wohnzimmer HST Raff Auf/Ab;1.008;4/1/100;Wohnzimmer HST Raff Auf/Ab;;
+4/1/151;Wohnzimmer HST Raff Lamellenverstellung/Stopp;1.007;4/1/101;Wohnzimmer HST Raff Lamellenverstellung/Stopp;;
+4/1/152;Wohnzimmer HST Raff Stopp;1.017;4/1/102;Wohnzimmer HST Raff Stopp;;
+4/1/153;Wohnzimmer HST Raff Absolute Position;5.001;4/1/103;Wohnzimmer HST Raff Absolute Position;;
+4/1/154;Wohnzimmer HST Raff Absolute Lamellenposition;5.001;4/1/104;Wohnzimmer HST Raff Absolute Lamellenposition;;
+4/1/155;Wohnzimmer HST Raff RM aktuelle Richtung;1.008;4/1/105;Wohnzimmer HST Raff RM aktuelle Richtung;;
+4/1/156;Wohnzimmer HST Raff RM aktuelle Position;5.001;4/1/106;Wohnzimmer HST Raff RM aktuelle Position;;
+4/1/157;Wohnzimmer HST Raff RM aktuelle Lamellenposition;5.001;4/1/107;Wohnzimmer HST Raff RM aktuelle Lamellenposition;;
+4/1/158;Wohnzimmer HST Raff RM obere Position;1.011;4/1/108;Wohnzimmer HST Raff RM obere Position;;
+4/1/159;Wohnzimmer HST Raff RM untere Position;1.011;4/1/109;Wohnzimmer HST Raff RM untere Position;;
+4/1/160;Wohnzimmer HST Raff Windalarm;1.005;4/1/110;Wohnzimmer HST Raff Windalarm;;
+4/1/161;Wohnzimmer HST Raff Fensterkontakt;1.002;4/1/111;Wohnzimmer HST Raff Fensterkontakt;;
+4/1/162;Wohnzimmer HST Raff Fensterkontakt 2;1.002;;;;
+4/1/163;Wohnzimmer HST Raff Regenalarm;1.005;;;;
+4/1/164;Wohnzimmer HST Raff Frostalarm;1.005;;;;
+4/1/165;Wohnzimmer HST Raff RM Alarme;1.011;;;;
+4/1/166;Wohnzimmer HST Raff RM Fahrt Auf;1.011;;;;
+4/1/167;Wohnzimmer HST Raff RM Fahrt Ab;1.011;;;;
+4/1/168;Wohnzimmer HST Raff Fahrzeitmessung starten;1.010;4/1/118;Wohnzimmer HST Raff Fahrzeitmessung starten;;
+4/1/169;Wohnzimmer HST Raff Sperren;1.003;4/1/119;Wohnzimmer HST Raff Sperren;;
+4/1/170;Wohnzimmer HST Raff Szene;18.001;;;;
+4/1/171;Wohnzimmer HST Raff Position anfahren;1.001;;;;
+4/1/172;Wohnzimmer HST Raff Zentralobjekt sperren;1.003;;;;
+4/1/173;Wohnzimmer HST Raff Absolute Position sperren;1.003;;;;
+4/1/174;Wohnzimmer HST Raff Funktionen sperren;1.003;;;;
+4/1/175;Wohnzimmer HST Raff Raumtemperatur;9.001;;;;
+4/1/176;Wohnzimmer HST Raff Beschattung sperren;1.003;;;;
+4/1/177;Wohnzimmer HST Raff RM Beschattung;1.011;;;;
+4/1/178;Wohnzimmer HST Raff Diagnosetext;16.000;;;;
+4/1/179;Wohnzimmer HST Raff Reserve;;;;;
+4/1/180;Wohnzimmer Fenster Raff Auf/Ab;1.008;4/1/120;Wohnzimmer Fenster Raff Auf/Ab;;
+4/1/181;Wohnzimmer Fenster Raff Lamellenverstellung/Stopp;1.007;4/1/121;Wohnzimmer Fenster Raff Lamellenverstellung/Stopp;;
+4/1/182;Wohnzimmer Fenster Raff Stopp;1.017;4/1/122;Wohnzimmer Fenster Raff Stopp;;
+4/1/183;Wohnzimmer Fenster Raff Absolute Position;5.001;4/1/123;Wohnzimmer Fenster Raff Absolute Position;;
+4/1/184;Wohnzimmer Fenster Raff Absolute Lamellenposition;5.001;4/1/124;Wohnzimmer Fenster Raff Absolute Lamellenposition;;
+4/1/185;Wohnzimmer Fenster Raff RM aktuelle Richtung;1.008;4/1/125;Wohnzimmer Fenster Raff RM aktuelle Richtung;;
+4/1/186;Wohnzimmer Fenster Raff RM aktuelle Position;5.001;4/1/126;Wohnzimmer Fenster Raff RM aktuelle Position;;
+4/1/187;Wohnzimmer Fenster Raff RM aktuelle Lamellenposition;5.001;4/1/127;Wohnzimmer Fenster Raff RM aktuelle Lamellenposition;;
+4/1/188;Wohnzimmer Fenster Raff RM obere Position;1.011;4/1/128;Wohnzimmer Fenster Raff RM obere Position;;
+4/1/189;Wohnzimmer Fenster Raff RM untere Position;1.011;4/1/129;Wohnzimmer Fenster Raff RM untere Position;;
+4/1/190;Wohnzimmer Fenster Raff Windalarm;1.005;4/1/130;Wohnzimmer Fenster Raff Windalarm;;
+4/1/191;Wohnzimmer Fenster Raff Fensterkontakt;1.002;4/1/131;Wohnzimmer Fenster Raff Fensterkontakt;;
+4/1/192;Wohnzimmer Fenster Raff Fensterkontakt 2;1.002;;;;
+4/1/193;Wohnzimmer Fenster Raff Regenalarm;1.005;;;;
+4/1/194;Wohnzimmer Fenster Raff Frostalarm;1.005;;;;
+4/1/195;Wohnzimmer Fenster Raff RM Alarme;1.011;;;;
+4/1/196;Wohnzimmer Fenster Raff RM Fahrt Auf;1.011;;;;
+4/1/197;Wohnzimmer Fenster Raff RM Fahrt Ab;1.011;;;;
+4/1/198;Wohnzimmer Fenster Raff Fahrzeitmessung starten;1.010;4/1/138;Wohnzimmer Fenster Raff Fahrzeitmessung starten;;
+4/1/199;Wohnzimmer Fenster Raff Sperren;1.003;4/1/139;Wohnzimmer Fenster Raff Sperren;;
+4/1/200;Wohnzimmer Fenster Raff Szene;18.001;;;;
+4/1/201;Wohnzimmer Fenster Raff Position anfahren;1.001;;;;
+4/1/202;Wohnzimmer Fenster Raff Zentralobjekt sperren;1.003;;;;
+4/1/203;Wohnzimmer Fenster Raff Absolute Position sperren;1.003;;;;
+4/1/204;Wohnzimmer Fenster Raff Funktionen sperren;1.003;;;;
+4/1/205;Wohnzimmer Fenster Raff Raumtemperatur;9.001;;;;
+4/1/206;Wohnzimmer Fenster Raff Beschattung sperren;1.003;;;;
+4/1/207;Wohnzimmer Fenster Raff RM Beschattung;1.011;;;;
+4/1/208;Wohnzimmer Fenster Raff Diagnosetext;16.000;;;;
+4/1/209;Wohnzimmer Fenster Raff Reserve;;;;;
+4/1/210;Frei 1.1.6 Kanal H Auf/Ab;1.008;;;;
+4/1/211;Frei 1.1.6 Kanal H Lamellenverstellung/Stopp;1.007;;;;
+4/1/212;Frei 1.1.6 Kanal H Stopp;1.017;;;;
+4/1/213;Frei 1.1.6 Kanal H Absolute Position;5.001;;;;
+4/1/214;Frei 1.1.6 Kanal H Absolute Lamellenposition;5.001;;;;
+4/1/215;Frei 1.1.6 Kanal H RM aktuelle Richtung;1.008;;;;
+4/1/216;Frei 1.1.6 Kanal H RM aktuelle Position;5.001;;;;
+4/1/217;Frei 1.1.6 Kanal H RM aktuelle Lamellenposition;5.001;;;;
+4/1/218;Frei 1.1.6 Kanal H RM obere Position;1.011;;;;
+4/1/219;Frei 1.1.6 Kanal H RM untere Position;1.011;;;;
+4/1/220;Frei 1.1.6 Kanal H Windalarm;1.005;;;;
+4/1/221;Frei 1.1.6 Kanal H Fensterkontakt;1.002;;;;
+4/1/222;Frei 1.1.6 Kanal H Fensterkontakt 2;1.002;;;;
+4/1/223;Frei 1.1.6 Kanal H Regenalarm;1.005;;;;
+4/1/224;Frei 1.1.6 Kanal H Frostalarm;1.005;;;;
+4/1/225;Frei 1.1.6 Kanal H RM Alarme;1.011;;;;
+4/1/226;Frei 1.1.6 Kanal H RM Fahrt Auf;1.011;;;;
+4/1/227;Frei 1.1.6 Kanal H RM Fahrt Ab;1.011;;;;
+4/1/228;Frei 1.1.6 Kanal H Fahrzeitmessung starten;1.010;;;;
+4/1/229;Frei 1.1.6 Kanal H Sperren;1.003;;;;
+4/1/230;Frei 1.1.6 Kanal H Szene;18.001;;;;
+4/1/231;Frei 1.1.6 Kanal H Position anfahren;1.001;;;;
+4/1/232;Frei 1.1.6 Kanal H Zentralobjekt sperren;1.003;;;;
+4/1/233;Frei 1.1.6 Kanal H Absolute Position sperren;1.003;;;;
+4/1/234;Frei 1.1.6 Kanal H Funktionen sperren;1.003;;;;
+4/1/235;Frei 1.1.6 Kanal H Raumtemperatur;9.001;;;;
+4/1/236;Frei 1.1.6 Kanal H Beschattung sperren;1.003;;;;
+4/1/237;Frei 1.1.6 Kanal H RM Beschattung;1.011;;;;
+4/1/238;Frei 1.1.6 Kanal H Diagnosetext;16.000;;;;
+4/1/239;Frei 1.1.6 Kanal H Reserve;;;;;
+4/2/0;Bad Raff Auf/Ab;1.008;4/2/0;Bad Raff Auf/Ab;;
+4/2/1;Bad Raff Lamellenverstellung/Stopp;1.007;4/2/1;Bad Raff Lamellenverstellung/Stopp;;
+4/2/2;Bad Raff Stopp;1.017;4/2/2;Bad Raff Stopp;;
+4/2/3;Bad Raff Absolute Position;5.001;4/2/3;Bad Raff Absolute Position;;
+4/2/4;Bad Raff Absolute Lamellenposition;5.001;4/2/4;Bad Raff Absolute Lamellenposition;;
+4/2/5;Bad Raff RM aktuelle Richtung;1.008;4/2/5;Bad Raff RM aktuelle Richtung;;
+4/2/6;Bad Raff RM aktuelle Position;5.001;4/2/6;Bad Raff RM aktuelle Position;;
+4/2/7;Bad Raff RM aktuelle Lamellenposition;5.001;4/2/7;Bad Raff RM aktuelle Lamellenposition;;
+4/2/8;Bad Raff RM obere Position;1.011;4/2/8;Bad Raff RM obere Position;;
+4/2/9;Bad Raff RM untere Position;1.011;4/2/9;Bad Raff RM untere Position;;
+4/2/10;Bad Raff Windalarm;1.005;4/2/10;Bad Raff Windalarm;;
+4/2/11;Bad Raff Fensterkontakt;1.002;4/2/11;Bad Raff Fensterkontakt;;
+4/2/12;Bad Raff Fensterkontakt 2;1.002;;;;
+4/2/13;Bad Raff Regenalarm;1.005;;;;
+4/2/14;Bad Raff Frostalarm;1.005;;;;
+4/2/15;Bad Raff RM Alarme;1.011;;;;
+4/2/16;Bad Raff RM Fahrt Auf;1.011;;;;
+4/2/17;Bad Raff RM Fahrt Ab;1.011;;;;
+4/2/18;Bad Raff Fahrzeitmessung starten;1.010;4/2/18;Bad Raff Fahrzeitmessung starten;;
+4/2/19;Bad Raff Sperren;1.003;4/2/19;Bad Raff Sperren;;
+4/2/20;Bad Raff Szene;18.001;;;;
+4/2/21;Bad Raff Position anfahren;1.001;;;;
+4/2/22;Bad Raff Zentralobjekt sperren;1.003;;;;
+4/2/23;Bad Raff Absolute Position sperren;1.003;;;;
+4/2/24;Bad Raff Funktionen sperren;1.003;;;;
+4/2/25;Bad Raff Raumtemperatur;9.001;;;;
+4/2/26;Bad Raff Beschattung sperren;1.003;;;;
+4/2/27;Bad Raff RM Beschattung;1.011;;;;
+4/2/28;Bad Raff Diagnosetext;16.000;;;;
+4/2/29;Bad Raff Reserve;;;;;
+4/2/30;WC Raff Auf/Ab;1.008;4/2/20;WC Raff Auf/Ab;;
+4/2/31;WC Raff Lamellenverstellung/Stopp;1.007;4/2/21;WC Raff Lamellenverstellung/Stopp;;
+4/2/32;WC Raff Stopp;1.017;4/2/22;WC Raff Stopp;;
+4/2/33;WC Raff Absolute Position;5.001;4/2/23;WC Raff Absolute Position;;
+4/2/34;WC Raff Absolute Lamellenposition;5.001;4/2/24;WC Raff Absolute Lamellenposition;;
+4/2/35;WC Raff RM aktuelle Richtung;1.008;4/2/25;WC Raff RM aktuelle Richtung;;
+4/2/36;WC Raff RM aktuelle Position;5.001;4/2/26;WC Raff RM aktuelle Position;;
+4/2/37;WC Raff RM aktuelle Lamellenposition;5.001;4/2/27;WC Raff RM aktuelle Lamellenposition;;
+4/2/38;WC Raff RM obere Position;1.011;4/2/28;WC Raff RM obere Position;;
+4/2/39;WC Raff RM untere Position;1.011;4/2/29;WC Raff RM untere Position;;
+4/2/40;WC Raff Windalarm;1.005;4/2/30;WC Raff Windalarm;;
+4/2/41;WC Raff Fensterkontakt;1.002;4/2/31;WC Raff Fensterkontakt;;
+4/2/42;WC Raff Fensterkontakt 2;1.002;;;;
+4/2/43;WC Raff Regenalarm;1.005;;;;
+4/2/44;WC Raff Frostalarm;1.005;;;;
+4/2/45;WC Raff RM Alarme;1.011;;;;
+4/2/46;WC Raff RM Fahrt Auf;1.011;;;;
+4/2/47;WC Raff RM Fahrt Ab;1.011;;;;
+4/2/48;WC Raff Fahrzeitmessung starten;1.010;4/2/38;WC Raff Fahrzeitmessung starten;;
+4/2/49;WC Raff Sperren;1.003;4/2/39;WC Raff Sperren;;
+4/2/50;WC Raff Szene;18.001;;;;
+4/2/51;WC Raff Position anfahren;1.001;;;;
+4/2/52;WC Raff Zentralobjekt sperren;1.003;;;;
+4/2/53;WC Raff Absolute Position sperren;1.003;;;;
+4/2/54;WC Raff Funktionen sperren;1.003;;;;
+4/2/55;WC Raff Raumtemperatur;9.001;;;;
+4/2/56;WC Raff Beschattung sperren;1.003;;;;
+4/2/57;WC Raff RM Beschattung;1.011;;;;
+4/2/58;WC Raff Diagnosetext;16.000;;;;
+4/2/59;WC Raff Reserve;;;;;
+4/2/60;Schlafzimmer Rollladen Auf/Ab;1.008;4/2/40;Schlafzimmer Rollladen Auf/Ab;;
+4/2/61;Schlafzimmer Rollladen Stopp;1.017;4/2/41;Schlafzimmer Rollladen Stopp;;
+4/2/62;Schlafzimmer Rollladen Absolute Position;5.001;4/2/42;Schlafzimmer Rollladen Absolute Position;;
+4/2/63;Schlafzimmer Rollladen RM aktuelle Richtung;1.008;4/2/43;Schlafzimmer Rollladen RM aktuelle Richtung;;
+4/2/64;Schlafzimmer Rollladen RM aktuelle Position;5.001;4/2/44;Schlafzimmer Rollladen RM aktuelle Position;;
+4/2/65;Schlafzimmer Rollladen RM obere Position;1.011;4/2/45;Schlafzimmer Rollladen RM obere Position;;
+4/2/66;Schlafzimmer Rollladen RM untere Position;1.011;4/2/46;Schlafzimmer Rollladen RM untere Position;;
+4/2/67;Schlafzimmer Rollladen RM Alarme;1.011;4/2/47;Schlafzimmer Rollladen RM Alarme;;
+4/2/68;Schlafzimmer Rollladen Windalarm;1.005;4/2/48;Schlafzimmer Rollladen Windalarm;;
+4/2/69;Schlafzimmer Rollladen Fensterkontakt;1.002;4/2/49;Schlafzimmer Rollladen Fensterkontakt;;
+4/2/70;Schlafzimmer Rollladen Fensterkontakt 2;1.002;;;;
+4/2/71;Schlafzimmer Rollladen Regenalarm;1.005;;;;
+4/2/72;Schlafzimmer Rollladen Frostalarm;1.005;;;;
+4/2/73;Schlafzimmer Rollladen RM Fahrt Auf;1.011;;;;
+4/2/74;Schlafzimmer Rollladen RM Fahrt Ab;1.011;;;;
+4/2/75;Schlafzimmer Rollladen Szene;18.001;;;;
+4/2/76;Schlafzimmer Rollladen Position anfahren;1.001;;;;
+4/2/77;Schlafzimmer Rollladen Zentralobjekt sperren;1.003;;;;
+4/2/78;Schlafzimmer Rollladen Fahrzeitmessung starten;1.010;4/2/58;Schlafzimmer Rollladen Fahrzeitmessung starten;;
+4/2/79;Schlafzimmer Rollladen Sperren;1.003;4/2/59;Schlafzimmer Rollladen Sperren;;
+4/2/80;Schlafzimmer Rollladen Absolute Position sperren;1.003;;;;
+4/2/81;Schlafzimmer Rollladen Funktionen sperren;1.003;;;;
+4/2/82;Schlafzimmer Rollladen Raumtemperatur;9.001;;;;
+4/2/83;Schlafzimmer Rollladen Beschattung sperren;1.003;;;;
+4/2/84;Schlafzimmer Rollladen RM Beschattung;1.011;;;;
+4/2/85;Schlafzimmer Rollladen Diagnosetext;16.000;;;;
+4/2/86;Schlafzimmer Rollladen Reserve;;;;;
+4/2/87;Schlafzimmer Rollladen Reserve;;;;;
+4/2/88;Schlafzimmer Rollladen Reserve;;;;;
+4/2/89;Schlafzimmer Rollladen Reserve;;;;;
+4/2/90;Kind 1 Rollladen Auf/Ab;1.008;4/2/60;Kind 1 Rollladen Auf/Ab;;
+4/2/91;Kind 1 Rollladen Stopp;1.017;4/2/61;Kind 1 Rollladen Stopp;;
+4/2/92;Kind 1 Rollladen Absolute Position;5.001;4/2/62;Kind 1 Rollladen Absolute Position;;
+4/2/93;Kind 1 Rollladen RM aktuelle Richtung;1.008;4/2/63;Kind 1 Rollladen RM aktuelle Richtung;;
+4/2/94;Kind 1 Rollladen RM aktuelle Position;5.001;4/2/64;Kind 1 Rollladen RM aktuelle Position;;
+4/2/95;Kind 1 Rollladen RM obere Position;1.011;4/2/65;Kind 1 Rollladen RM obere Position;;
+4/2/96;Kind 1 Rollladen RM untere Position;1.011;4/2/66;Kind 1 Rollladen RM untere Position;;
+4/2/97;Kind 1 Rollladen RM Alarme;1.011;4/2/67;Kind 1 Rollladen RM Alarme;;
+4/2/98;Kind 1 Rollladen Windalarm;1.005;4/2/68;Kind 1 Rollladen Windalarm;;
+4/2/99;Kind 1 Rollladen Fensterkontakt;1.002;4/2/69;Kind 1 Rollladen Fensterkontakt;;
+4/2/100;Kind 1 Rollladen Fensterkontakt 2;1.002;;;;
+4/2/101;Kind 1 Rollladen Regenalarm;1.005;;;;
+4/2/102;Kind 1 Rollladen Frostalarm;1.005;;;;
+4/2/103;Kind 1 Rollladen RM Fahrt Auf;1.011;;;;
+4/2/104;Kind 1 Rollladen RM Fahrt Ab;1.011;;;;
+4/2/105;Kind 1 Rollladen Szene;18.001;;;;
+4/2/106;Kind 1 Rollladen Position anfahren;1.001;;;;
+4/2/107;Kind 1 Rollladen Zentralobjekt sperren;1.003;;;;
+4/2/108;Kind 1 Rollladen Fahrzeitmessung starten;1.010;4/2/78;Kind 1 Rollladen Fahrzeitmessung starten;;
+4/2/109;Kind 1 Rollladen Sperren;1.003;4/2/79;Kind 1 Rollladen Sperren;;
+4/2/110;Kind 1 Rollladen Absolute Position sperren;1.003;;;;
+4/2/111;Kind 1 Rollladen Funktionen sperren;1.003;;;;
+4/2/112;Kind 1 Rollladen Raumtemperatur;9.001;;;;
+4/2/113;Kind 1 Rollladen Beschattung sperren;1.003;;;;
+4/2/114;Kind 1 Rollladen RM Beschattung;1.011;;;;
+4/2/115;Kind 1 Rollladen Diagnosetext;16.000;;;;
+4/2/116;Kind 1 Rollladen Reserve;;;;;
+4/2/117;Kind 1 Rollladen Reserve;;;;;
+4/2/118;Kind 1 Rollladen Reserve;;;;;
+4/2/119;Kind 1 Rollladen Reserve;;;;;
+4/2/120;Kind 2 Rollladen Auf/Ab;1.008;4/2/80;Kind 2 Rolladen Auf/Ab;;
+4/2/121;Kind 2 Rollladen Stopp;1.017;4/2/81;Kind 2 Rolladen Stopp;;
+4/2/122;Kind 2 Rollladen Absolute Position;5.001;4/2/82;Kind 2 Rolladen Absolute Position;;
+4/2/123;Kind 2 Rollladen RM aktuelle Richtung;1.008;4/2/83;Kind 2 Rolladen RM aktuelle Richtung;;
+4/2/124;Kind 2 Rollladen RM aktuelle Position;5.001;4/2/84;Kind 2 Rolladen RM aktuelle Position;;
+4/2/125;Kind 2 Rollladen RM obere Position;1.011;4/2/85;Kind 2 Rolladen RM obere Position;;
+4/2/126;Kind 2 Rollladen RM untere Position;1.011;4/2/86;Kind 2 Rolladen RM untere Position;;
+4/2/127;Kind 2 Rollladen RM Alarme;1.011;4/2/87;Kind 2 Rolladen RM Alarme;;
+4/2/128;Kind 2 Rollladen Windalarm;1.005;4/2/88;Kind 2 Rolladen Windalarm;;
+4/2/129;Kind 2 Rollladen Fensterkontakt;1.002;4/2/89;Kind 2 Rolladen Fensterkontakt;;
+4/2/130;Kind 2 Rollladen Fensterkontakt 2;1.002;;;;
+4/2/131;Kind 2 Rollladen Regenalarm;1.005;;;;
+4/2/132;Kind 2 Rollladen Frostalarm;1.005;;;;
+4/2/133;Kind 2 Rollladen RM Fahrt Auf;1.011;;;;
+4/2/134;Kind 2 Rollladen RM Fahrt Ab;1.011;;;;
+4/2/135;Kind 2 Rollladen Szene;18.001;;;;
+4/2/136;Kind 2 Rollladen Position anfahren;1.001;;;;
+4/2/137;Kind 2 Rollladen Zentralobjekt sperren;1.003;;;;
+4/2/138;Kind 2 Rollladen Fahrzeitmessung starten;1.010;4/2/98;Kind 2 Rolladen Fahrzeitmessung starten;;
+4/2/139;Kind 2 Rollladen Sperren;1.003;4/2/99;Kind 2 Rolladen Sperren;;
+4/2/140;Kind 2 Rollladen Absolute Position sperren;1.003;;;;
+4/2/141;Kind 2 Rollladen Funktionen sperren;1.003;;;;
+4/2/142;Kind 2 Rollladen Raumtemperatur;9.001;;;;
+4/2/143;Kind 2 Rollladen Beschattung sperren;1.003;;;;
+4/2/144;Kind 2 Rollladen RM Beschattung;1.011;;;;
+4/2/145;Kind 2 Rollladen Diagnosetext;16.000;;;;
+4/2/146;Kind 2 Rollladen Reserve;;;;;
+4/2/147;Kind 2 Rollladen Reserve;;;;;
+4/2/148;Kind 2 Rollladen Reserve;;;;;
+4/2/149;Kind 2 Rollladen Reserve;;;;;
+5/1/0;Vorraum Lichtkanal 1 An/Aus;1.001;5/1/0;Vorraum  Lichtkanal 1 An/Aus;1.1.34;0
+5/1/1;Vorraum Lichtkanal 1 Sperren;1.003;5/1/1;Vorraum  Lichtkanal 1 Sperren;1.1.34;8
+5/1/2;Vorraum Lichtkanal 1 RM Sperre;1.011;5/1/2;Vorraum  Lichtkanal 1 RM Sperre;1.1.34;10
+5/1/3;Vorraum Lichtkanal 1 Nachlaufzeit;7.005;5/1/3;Vorraum  Lichtkanal 1 Nachlaufzeit;1.1.34;13
+5/1/4;Vorraum Lichtkanal HVAC;1.001;;;1.1.34;60
+5/1/5;Vorraum Lichtkanal 2 An/Aus;1.001;;;1.1.34;15
+5/1/6;Vorraum Lichtkanal 2 Sperren;1.003;;;1.1.34;23
+5/1/7;Vorraum Lichtkanal 2 RM Sperre;1.011;;;1.1.34;25
+5/1/8;Vorraum Lichtkanal 2 Nachlaufzeit;7.005;;;1.1.34;28
+5/1/9;Vorraum Reserve;;;;1.1.34;
+5/1/10;Vorraum Reserve;;;;1.1.34;
+5/1/11;Vorraum Reserve;;;;1.1.34;
+5/1/12;Vorraum Reserve;;;;1.1.34;
+5/1/13;Vorraum Reserve;;;;1.1.34;
+5/1/14;Vorraum Reserve;;;;1.1.34;
+5/1/15;Vorraum Reserve;;;;1.1.34;
+5/1/16;Vorraum Reserve;;;;1.1.34;
+5/1/17;Vorraum RM Helligkeit;9.004;5/1/17;Vorraum  RM Helligkeit;1.1.34;97
+5/1/18;Vorraum Licht Schaltschwelle;9.004;5/1/18;Vorraum  Licht Schaltschwelle;1.1.34;98
+5/1/19;Vorraum Reserve;;;;1.1.34;
+5/1/20;Vorraum Lichtkanal 1 An/Aus (Nacht);1.001;;;1.1.34;1
+5/1/21;Vorraum Lichtkanal 1 An/Aus 2;1.001;;;1.1.34;2
+5/1/22;Vorraum Lichtkanal 1 externer Taster kurz;1.001;;;1.1.34;3
+5/1/23;Vorraum Lichtkanal 1 externer Taster lang;1.001;;;1.1.34;4
+5/1/24;Vorraum Lichtkanal 1 externe Bewegung;1.001;;;1.1.34;5
+5/1/25;Vorraum Lichtkanal 1 RM Aktorkanal;1.001;;;1.1.34;6
+5/1/26;Vorraum Lichtkanal 1 Bewegung sperren;1.003;;;1.1.34;7
+5/1/27;Vorraum Lichtkanal 1 Sperren EIN;1.003;;;1.1.34;9
+5/1/28;Vorraum Lichtkanal 1 Dunkel schalten;1.001;;;1.1.34;11
+5/1/29;Vorraum Lichtkanal 1 Teach-in Dimmwert;5.001;;;1.1.34;12
+5/1/30;Vorraum Lichtkanal 2 An/Aus (Nacht);1.001;;;1.1.34;16
+5/1/31;Vorraum Lichtkanal 2 An/Aus 2;1.001;;;1.1.34;17
+5/1/32;Vorraum Lichtkanal 2 externer Taster kurz;1.001;;;1.1.34;18
+5/1/33;Vorraum Lichtkanal 2 externer Taster lang;1.001;;;1.1.34;19
+5/1/34;Vorraum Lichtkanal 2 externe Bewegung;1.001;;;1.1.34;20
+5/1/35;Vorraum Lichtkanal 2 RM Aktorkanal;1.001;;;1.1.34;21
+5/1/36;Vorraum Lichtkanal 2 Bewegung sperren;1.003;;;1.1.34;22
+5/1/37;Vorraum Lichtkanal 2 Sperren EIN;1.003;;;1.1.34;24
+5/1/38;Vorraum Lichtkanal 2 Dunkel schalten;1.001;;;1.1.34;26
+5/1/39;Vorraum Lichtkanal 2 Teach-in Dimmwert;5.001;;;1.1.34;27
+5/1/40;Vorraum HVAC externer Taster kurz;1.001;;;1.1.34;63
+5/1/41;Vorraum HVAC externer Taster lang;1.001;;;1.1.34;64
+5/1/42;Vorraum HVAC externe Bewegung;1.001;;;1.1.34;65
+5/1/43;Vorraum HVAC RM Aktorkanal;1.001;;;1.1.34;66
+5/1/44;Vorraum HVAC Bewegung sperren;1.003;;;1.1.34;67
+5/1/45;Vorraum HVAC Sperren;1.003;;;1.1.34;68
+5/1/46;Vorraum HVAC Sperren EIN;1.003;;;1.1.34;69
+5/1/47;Vorraum HVAC RM Sperre;1.011;;;1.1.34;70
+5/1/48;Vorraum HVAC Dunkel schalten;1.001;;;1.1.34;71
+5/1/49;Vorraum HVAC Teach-in Dimmwert;5.001;;;1.1.34;72
+5/1/50;Vorraum HVAC Nachlaufzeit;7.005;;;1.1.34;73
+5/1/51;Vorraum Alarm Tag;1.001;;;1.1.34;75
+5/1/52;Vorraum Alarm Nacht;1.001;;;1.1.34;76
+5/1/53;Vorraum Alarm sperren;1.003;;;1.1.34;83
+5/1/54;Vorraum Tag/Nacht;1.002;;;1.1.34;90
+5/1/55;Vorraum LED grün;1.001;;;1.1.34;91
+5/1/56;Vorraum LED rot;1.001;;;1.1.34;92
+5/1/57;Vorraum LED weiß;1.001;;;1.1.34;93
+5/1/58;Vorraum Szene;17.001;;;1.1.34;94
+5/1/59;Vorraum In Betrieb;1.011;;;1.1.34;95
+5/1/60;Vorraum Gehrichtung 1;1.001;;;1.1.34;101
+5/1/61;Vorraum Gehrichtung 2;1.001;;;1.1.34;102
+5/1/62;Vorraum Taste links kurz;;;;1.1.34;131
+5/1/63;Vorraum Taste links kurz RM/lang;;;;1.1.34;132
+5/1/64;Vorraum Taste links lang;;;;1.1.34;133
+5/1/65;Vorraum Taste links lang RM;1.011;;;1.1.34;134
+5/1/66;Vorraum Taste rechts kurz;;;;1.1.34;136
+5/1/67;Vorraum Taste rechts kurz RM/lang;;;;1.1.34;137
+5/1/68;Vorraum Taste rechts lang;;;;1.1.34;138
+5/1/69;Vorraum Taste rechts lang RM;1.011;;;1.1.34;139
+5/1/70;Vorraum Reserve;;;;1.1.34;
+5/1/71;Vorraum Reserve;;;;1.1.34;
+5/1/72;Vorraum Reserve;;;;1.1.34;
+5/1/73;Vorraum Reserve;;;;1.1.34;
+5/1/74;Vorraum Reserve;;;;1.1.34;
+5/1/75;Vorraum Reserve;;;;1.1.34;
+5/1/76;Vorraum Reserve;;;;1.1.34;
+5/1/77;Vorraum Reserve;;;;1.1.34;
+5/1/78;Vorraum Reserve;;;;1.1.34;
+5/1/79;Vorraum Reserve;;;;1.1.34;
+5/1/80;Vorraum Reserve;;;;1.1.34;
+5/1/81;Vorraum Reserve;;;;1.1.34;
+5/1/82;Vorraum Reserve;;;;1.1.34;
+5/1/83;Vorraum Reserve;;;;1.1.34;
+5/1/84;Vorraum Reserve;;;;1.1.34;
+5/1/85;Vorraum Reserve;;;;1.1.34;
+5/1/86;Vorraum Reserve;;;;1.1.34;
+5/1/87;Vorraum Reserve;;;;1.1.34;
+5/1/88;Vorraum Reserve;;;;1.1.34;
+5/1/89;Vorraum Reserve;;;;1.1.34;
+5/1/90;Vorraum Reserve;;;;1.1.34;
+5/1/91;Vorraum Reserve;;;;1.1.34;
+5/1/92;Vorraum Reserve;;;;1.1.34;
+5/1/93;Vorraum Reserve;;;;1.1.34;
+5/1/94;Vorraum Reserve;;;;1.1.34;
+5/1/95;Vorraum Reserve;;;;1.1.34;
+5/1/96;Vorraum Reserve;;;;1.1.34;
+5/1/97;Vorraum Reserve;;;;1.1.34;
+5/1/98;Vorraum Reserve;;;;1.1.34;
+5/1/99;Vorraum Reserve;;;;1.1.34;
+5/2/0;Garderobe Lichtkanal 1 An/Aus;1.001;5/2/0;Garderobe Lichtkanal 1 An/Aus;1.1.48;0
+5/2/1;Garderobe Lichtkanal 1 Sperren;1.003;5/2/1;Garderobe Lichtkanal 1 Sperren;1.1.48;8
+5/2/2;Garderobe Lichtkanal 1 RM Sperre;1.011;5/2/2;Garderobe Lichtkanal 1 RM Sperre;1.1.48;10
+5/2/3;Garderobe Lichtkanal 1 Nachlaufzeit;7.005;5/2/3;Garderobe Lichtkanal 1 Nachlaufzeit;1.1.48;13
+5/2/4;Garderobe Lichtkanal HVAC;1.001;5/2/4;Garderobe Lichtkanal HVAC;1.1.48;60
+5/2/5;Garderobe Lichtkanal 2 An/Aus;1.001;;;1.1.48;15
+5/2/6;Garderobe Lichtkanal 2 Sperren;1.003;;;1.1.48;23
+5/2/7;Garderobe Lichtkanal 2 RM Sperre;1.011;;;1.1.48;25
+5/2/8;Garderobe Lichtkanal 2 Nachlaufzeit;7.005;;;1.1.48;28
+5/2/9;Garderobe Reserve;;;;1.1.48;
+5/2/10;Garderobe Reserve;;;;1.1.48;
+5/2/11;Garderobe Reserve;;;;1.1.48;
+5/2/12;Garderobe Reserve;;;;1.1.48;
+5/2/13;Garderobe Reserve;;;;1.1.48;
+5/2/14;Garderobe Reserve;;;;1.1.48;
+5/2/15;Garderobe Reserve;;;;1.1.48;
+5/2/16;Garderobe Reserve;;;;1.1.48;
+5/2/17;Garderobe RM Helligkeit;9.004;5/2/17;Garderobe RM Helligkeit;1.1.48;97
+5/2/18;Garderobe Licht Schaltschwelle;9.004;5/2/18;Garderobe Licht Schaltschwelle;1.1.48;98
+5/2/19;Garderobe Reserve;;;;1.1.48;
+5/2/20;Garderobe Lichtkanal 1 An/Aus (Nacht);1.001;;;1.1.48;1
+5/2/21;Garderobe Lichtkanal 1 An/Aus 2;1.001;;;1.1.48;2
+5/2/22;Garderobe Lichtkanal 1 externer Taster kurz;1.001;;;1.1.48;3
+5/2/23;Garderobe Lichtkanal 1 externer Taster lang;1.001;;;1.1.48;4
+5/2/24;Garderobe Lichtkanal 1 externe Bewegung;1.001;;;1.1.48;5
+5/2/25;Garderobe Lichtkanal 1 RM Aktorkanal;1.001;;;1.1.48;6
+5/2/26;Garderobe Lichtkanal 1 Bewegung sperren;1.003;;;1.1.48;7
+5/2/27;Garderobe Lichtkanal 1 Sperren EIN;1.003;;;1.1.48;9
+5/2/28;Garderobe Lichtkanal 1 Dunkel schalten;1.001;;;1.1.48;11
+5/2/29;Garderobe Lichtkanal 1 Teach-in Dimmwert;5.001;;;1.1.48;12
+5/2/30;Garderobe Lichtkanal 2 An/Aus (Nacht);1.001;;;1.1.48;16
+5/2/31;Garderobe Lichtkanal 2 An/Aus 2;1.001;;;1.1.48;17
+5/2/32;Garderobe Lichtkanal 2 externer Taster kurz;1.001;;;1.1.48;18
+5/2/33;Garderobe Lichtkanal 2 externer Taster lang;1.001;;;1.1.48;19
+5/2/34;Garderobe Lichtkanal 2 externe Bewegung;1.001;;;1.1.48;20
+5/2/35;Garderobe Lichtkanal 2 RM Aktorkanal;1.001;;;1.1.48;21
+5/2/36;Garderobe Lichtkanal 2 Bewegung sperren;1.003;;;1.1.48;22
+5/2/37;Garderobe Lichtkanal 2 Sperren EIN;1.003;;;1.1.48;24
+5/2/38;Garderobe Lichtkanal 2 Dunkel schalten;1.001;;;1.1.48;26
+5/2/39;Garderobe Lichtkanal 2 Teach-in Dimmwert;5.001;;;1.1.48;27
+5/2/40;Garderobe HVAC externer Taster kurz;1.001;;;1.1.48;63
+5/2/41;Garderobe HVAC externer Taster lang;1.001;;;1.1.48;64
+5/2/42;Garderobe HVAC externe Bewegung;1.001;;;1.1.48;65
+5/2/43;Garderobe HVAC RM Aktorkanal;1.001;;;1.1.48;66
+5/2/44;Garderobe HVAC Bewegung sperren;1.003;;;1.1.48;67
+5/2/45;Garderobe HVAC Sperren;1.003;;;1.1.48;68
+5/2/46;Garderobe HVAC Sperren EIN;1.003;;;1.1.48;69
+5/2/47;Garderobe HVAC RM Sperre;1.011;;;1.1.48;70
+5/2/48;Garderobe HVAC Dunkel schalten;1.001;;;1.1.48;71
+5/2/49;Garderobe HVAC Teach-in Dimmwert;5.001;;;1.1.48;72
+5/2/50;Garderobe HVAC Nachlaufzeit;7.005;;;1.1.48;73
+5/2/51;Garderobe Alarm Tag;1.001;;;1.1.48;75
+5/2/52;Garderobe Alarm Nacht;1.001;;;1.1.48;76
+5/2/53;Garderobe Alarm sperren;1.003;;;1.1.48;83
+5/2/54;Garderobe Tag/Nacht;1.002;;;1.1.48;90
+5/2/55;Garderobe LED grün;1.001;;;1.1.48;91
+5/2/56;Garderobe LED rot;1.001;;;1.1.48;92
+5/2/57;Garderobe LED weiß;1.001;;;1.1.48;93
+5/2/58;Garderobe Szene;17.001;;;1.1.48;94
+5/2/59;Garderobe In Betrieb;1.011;;;1.1.48;95
+5/2/60;Garderobe Gehrichtung 1;1.001;;;1.1.48;101
+5/2/61;Garderobe Gehrichtung 2;1.001;;;1.1.48;102
+5/2/62;Garderobe Taste links kurz;;;;1.1.48;131
+5/2/63;Garderobe Taste links kurz RM/lang;;;;1.1.48;132
+5/2/64;Garderobe Taste links lang;;;;1.1.48;133
+5/2/65;Garderobe Taste links lang RM;1.011;;;1.1.48;134
+5/2/66;Garderobe Taste rechts kurz;;;;1.1.48;136
+5/2/67;Garderobe Taste rechts kurz RM/lang;;;;1.1.48;137
+5/2/68;Garderobe Taste rechts lang;;;;1.1.48;138
+5/2/69;Garderobe Taste rechts lang RM;1.011;;;1.1.48;139
+5/2/70;Garderobe Reserve;;;;1.1.48;
+5/2/71;Garderobe Reserve;;;;1.1.48;
+5/2/72;Garderobe Reserve;;;;1.1.48;
+5/2/73;Garderobe Reserve;;;;1.1.48;
+5/2/74;Garderobe Reserve;;;;1.1.48;
+5/2/75;Garderobe Reserve;;;;1.1.48;
+5/2/76;Garderobe Reserve;;;;1.1.48;
+5/2/77;Garderobe Reserve;;;;1.1.48;
+5/2/78;Garderobe Reserve;;;;1.1.48;
+5/2/79;Garderobe Reserve;;;;1.1.48;
+5/2/80;Garderobe Reserve;;;;1.1.48;
+5/2/81;Garderobe Reserve;;;;1.1.48;
+5/2/82;Garderobe Reserve;;;;1.1.48;
+5/2/83;Garderobe Reserve;;;;1.1.48;
+5/2/84;Garderobe Reserve;;;;1.1.48;
+5/2/85;Garderobe Reserve;;;;1.1.48;
+5/2/86;Garderobe Reserve;;;;1.1.48;
+5/2/87;Garderobe Reserve;;;;1.1.48;
+5/2/88;Garderobe Reserve;;;;1.1.48;
+5/2/89;Garderobe Reserve;;;;1.1.48;
+5/2/90;Garderobe Reserve;;;;1.1.48;
+5/2/91;Garderobe Reserve;;;;1.1.48;
+5/2/92;Garderobe Reserve;;;;1.1.48;
+5/2/93;Garderobe Reserve;;;;1.1.48;
+5/2/94;Garderobe Reserve;;;;1.1.48;
+5/2/95;Garderobe Reserve;;;;1.1.48;
+5/2/96;Garderobe Reserve;;;;1.1.48;
+5/2/97;Garderobe Reserve;;;;1.1.48;
+5/2/98;Garderobe Reserve;;;;1.1.48;
+5/2/99;Garderobe Reserve;;;;1.1.48;
+5/2/100;WC Lichtkanal 1 An/Aus;1.001;;;1.1.12;0
+5/2/101;WC Lichtkanal 1 Sperren;1.003;;;1.1.12;8
+5/2/102;WC Lichtkanal 1 RM Sperre;1.011;;;1.1.12;10
+5/2/103;WC Lichtkanal 1 Nachlaufzeit;7.005;;;1.1.12;13
+5/2/104;WC Lichtkanal HVAC;1.001;;;1.1.12;60
+5/2/105;WC Lichtkanal 2 An/Aus;1.001;;;1.1.12;15
+5/2/106;WC Lichtkanal 2 Sperren;1.003;;;1.1.12;23
+5/2/107;WC Lichtkanal 2 RM Sperre;1.011;;;1.1.12;25
+5/2/108;WC Lichtkanal 2 Nachlaufzeit;7.005;;;1.1.12;28
+5/2/109;WC Reserve;;;;1.1.12;
+5/2/110;WC Reserve;;;;1.1.12;
+5/2/111;WC Reserve;;;;1.1.12;
+5/2/112;WC Reserve;;;;1.1.12;
+5/2/113;WC Reserve;;;;1.1.12;
+5/2/114;WC Reserve;;;;1.1.12;
+5/2/115;WC Reserve;;;;1.1.12;
+5/2/116;WC Reserve;;;;1.1.12;
+5/2/117;WC RM Helligkeit;9.004;;;1.1.12;97
+5/2/118;WC Licht Schaltschwelle;9.004;;;1.1.12;98
+5/2/119;WC Reserve;;;;1.1.12;
+5/2/120;WC Lichtkanal 1 An/Aus (Nacht);1.001;;;1.1.12;1
+5/2/121;WC Lichtkanal 1 An/Aus 2;1.001;;;1.1.12;2
+5/2/122;WC Lichtkanal 1 externer Taster kurz;1.001;;;1.1.12;3
+5/2/123;WC Lichtkanal 1 externer Taster lang;1.001;;;1.1.12;4
+5/2/124;WC Lichtkanal 1 externe Bewegung;1.001;;;1.1.12;5
+5/2/125;WC Lichtkanal 1 RM Aktorkanal;1.001;;;1.1.12;6
+5/2/126;WC Lichtkanal 1 Bewegung sperren;1.003;;;1.1.12;7
+5/2/127;WC Lichtkanal 1 Sperren EIN;1.003;;;1.1.12;9
+5/2/128;WC Lichtkanal 1 Dunkel schalten;1.001;;;1.1.12;11
+5/2/129;WC Lichtkanal 1 Teach-in Dimmwert;5.001;;;1.1.12;12
+5/2/130;WC Lichtkanal 2 An/Aus (Nacht);1.001;;;1.1.12;16
+5/2/131;WC Lichtkanal 2 An/Aus 2;1.001;;;1.1.12;17
+5/2/132;WC Lichtkanal 2 externer Taster kurz;1.001;;;1.1.12;18
+5/2/133;WC Lichtkanal 2 externer Taster lang;1.001;;;1.1.12;19
+5/2/134;WC Lichtkanal 2 externe Bewegung;1.001;;;1.1.12;20
+5/2/135;WC Lichtkanal 2 RM Aktorkanal;1.001;;;1.1.12;21
+5/2/136;WC Lichtkanal 2 Bewegung sperren;1.003;;;1.1.12;22
+5/2/137;WC Lichtkanal 2 Sperren EIN;1.003;;;1.1.12;24
+5/2/138;WC Lichtkanal 2 Dunkel schalten;1.001;;;1.1.12;26
+5/2/139;WC Lichtkanal 2 Teach-in Dimmwert;5.001;;;1.1.12;27
+5/2/140;WC HVAC externer Taster kurz;1.001;;;1.1.12;63
+5/2/141;WC HVAC externer Taster lang;1.001;;;1.1.12;64
+5/2/142;WC HVAC externe Bewegung;1.001;;;1.1.12;65
+5/2/143;WC HVAC RM Aktorkanal;1.001;;;1.1.12;66
+5/2/144;WC HVAC Bewegung sperren;1.003;;;1.1.12;67
+5/2/145;WC HVAC Sperren;1.003;;;1.1.12;68
+5/2/146;WC HVAC Sperren EIN;1.003;;;1.1.12;69
+5/2/147;WC HVAC RM Sperre;1.011;;;1.1.12;70
+5/2/148;WC HVAC Dunkel schalten;1.001;;;1.1.12;71
+5/2/149;WC HVAC Teach-in Dimmwert;5.001;;;1.1.12;72
+5/2/150;WC HVAC Nachlaufzeit;7.005;;;1.1.12;73
+5/2/151;WC Alarm Tag;1.001;;;1.1.12;75
+5/2/152;WC Alarm Nacht;1.001;;;1.1.12;76
+5/2/153;WC Alarm sperren;1.003;;;1.1.12;83
+5/2/154;WC Tag/Nacht;1.002;;;1.1.12;90
+5/2/155;WC LED grün;1.001;;;1.1.12;91
+5/2/156;WC LED rot;1.001;;;1.1.12;92
+5/2/157;WC LED weiß;1.001;;;1.1.12;93
+5/2/158;WC Szene;17.001;;;1.1.12;94
+5/2/159;WC In Betrieb;1.011;;;1.1.12;95
+5/2/160;WC Gehrichtung 1;1.001;;;1.1.12;101
+5/2/161;WC Gehrichtung 2;1.001;;;1.1.12;102
+5/2/162;WC Taste links kurz;;;;1.1.12;131
+5/2/163;WC Taste links kurz RM/lang;;;;1.1.12;132
+5/2/164;WC Taste links lang;;;;1.1.12;133
+5/2/165;WC Taste links lang RM;1.011;;;1.1.12;134
+5/2/166;WC Taste rechts kurz;;;;1.1.12;136
+5/2/167;WC Taste rechts kurz RM/lang;;;;1.1.12;137
+5/2/168;WC Taste rechts lang;;;;1.1.12;138
+5/2/169;WC Taste rechts lang RM;1.011;;;1.1.12;139
+5/2/170;WC Reserve;;;;1.1.12;
+5/2/171;WC Reserve;;;;1.1.12;
+5/2/172;WC Reserve;;;;1.1.12;
+5/2/173;WC Reserve;;;;1.1.12;
+5/2/174;WC Reserve;;;;1.1.12;
+5/2/175;WC Reserve;;;;1.1.12;
+5/2/176;WC Reserve;;;;1.1.12;
+5/2/177;WC Reserve;;;;1.1.12;
+5/2/178;WC Reserve;;;;1.1.12;
+5/2/179;WC Reserve;;;;1.1.12;
+5/2/180;WC Reserve;;;;1.1.12;
+5/2/181;WC Reserve;;;;1.1.12;
+5/2/182;WC Reserve;;;;1.1.12;
+5/2/183;WC Reserve;;;;1.1.12;
+5/2/184;WC Reserve;;;;1.1.12;
+5/2/185;WC Reserve;;;;1.1.12;
+5/2/186;WC Reserve;;;;1.1.12;
+5/2/187;WC Reserve;;;;1.1.12;
+5/2/188;WC Reserve;;;;1.1.12;
+5/2/189;WC Reserve;;;;1.1.12;
+5/2/190;WC Reserve;;;;1.1.12;
+5/2/191;WC Reserve;;;;1.1.12;
+5/2/192;WC Reserve;;;;1.1.12;
+5/2/193;WC Reserve;;;;1.1.12;
+5/2/194;WC Reserve;;;;1.1.12;
+5/2/195;WC Reserve;;;;1.1.12;
+5/2/196;WC Reserve;;;;1.1.12;
+5/2/197;WC Reserve;;;;1.1.12;
+5/2/198;WC Reserve;;;;1.1.12;
+5/2/199;WC Reserve;;;;1.1.12;
+5/2/200;Wohnzimmer Präsenz Lichtkanal 1 Schalten;1.001;5/2/20;Wohnzimmer Präsenz Lichtkanal 1 Schalten;1.1.23;4
+5/2/201;Wohnzimmer Präsenz Lichtkanal 1 Sperren;1.003;5/2/21;Wohnzimmer Präsenz Lichtkanal 1 Sperren;1.1.23;0
+5/2/202;Wohnzimmer Präsenz Lichtkanal 1 RM Sperre;;5/2/22;Wohnzimmer Präsenz Lichtkanal 1 RM Sperre;1.1.23;
+5/2/203;Wohnzimmer Präsenz Lichtkanal 1 Nachlaufzeit;;5/2/23;Wohnzimmer Präsenz Lichtkanal 1 Nachlaufzeit;1.1.23;
+5/2/204;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/205;Wohnzimmer Präsenz Lichtkanal 2 Schalten;1.001;5/2/25;Wohnzimmer Präsenz Lichtkanal 2 Schalten;1.1.23;5
+5/2/206;Wohnzimmer Präsenz Lichtkanal 2 Sperren;;5/2/26;Wohnzimmer Präsenz Lichtkanal 2 Sperren;1.1.23;
+5/2/207;Wohnzimmer Präsenz Lichtkanal 2 RM Sperre;;5/2/27;Wohnzimmer Präsenz Lichtkanal 2 RM Sperre;1.1.23;
+5/2/208;Wohnzimmer Präsenz Lichtkanal 2 Nachlaufzeit;;5/2/28;Wohnzimmer Präsenz Lichtkanal 2 Nachlaufzeit;1.1.23;
+5/2/209;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/210;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/211;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/212;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/213;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/214;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/215;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/216;Wohnzimmer Praesenz HVAC Presence;1.001;5/2/36;Wohnzimmer Praesenz HVAC Presence;1.1.23;17
+5/2/217;Wohnzimmer Präsenz RM Helligkeit;9.004;5/2/37;Wohnzimmer Präsenz RM Helligkeit;1.1.23;15
+5/2/218;Wohnzimmer Präsenz Einschaltschwelle;9.004;5/2/38;Wohnzimmer Präsenz Einschaltschwelle;1.1.23;
+5/2/219;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/220;Wohnzimmer Präsenz Licht manuell An/Aus;1.001;;;1.1.23;1
+5/2/221;Wohnzimmer Präsenz Licht manuell Dimmen;3.007;;;1.1.23;2
+5/2/222;Wohnzimmer Präsenz Licht manuell Dimmwert;5.001;;;1.1.23;3
+5/2/223;Wohnzimmer Präsenz Licht Dimmen;3.007;;;1.1.23;6
+5/2/224;Wohnzimmer Präsenz Licht Dimmwert 1;5.001;;;1.1.23;7
+5/2/225;Wohnzimmer Präsenz Licht Dimmwert 2;5.001;;;1.1.23;8
+5/2/226;Wohnzimmer Präsenz RM Aktorkanal 1;1.011;;;1.1.23;9
+5/2/227;Wohnzimmer Präsenz RM Aktorkanal 2;1.011;;;1.1.23;10
+5/2/228;Wohnzimmer Präsenz Orientierungslicht wählen;;;;1.1.23;11
+5/2/229;Wohnzimmer Präsenz Orientierungslicht An/Aus;1.001;;;1.1.23;12
+5/2/230;Wohnzimmer Präsenz Helligkeit senden sperren;1.003;;;1.1.23;13
+5/2/231;Wohnzimmer Präsenz externe Helligkeit;9.004;;;1.1.23;14
+5/2/232;Wohnzimmer Präsenz HVAC Sperren;1.003;;;1.1.23;16
+5/2/233;Wohnzimmer Präsenz Bewegung Slave/Master;1.001;;;1.1.23;18
+5/2/234;Wohnzimmer Präsenz Bewegung sperren;1.003;;;1.1.23;19
+5/2/235;Wohnzimmer Präsenz Bewegung links;1.001;;;1.1.23;20
+5/2/236;Wohnzimmer Präsenz Bewegung rechts;1.001;;;1.1.23;21
+5/2/237;Wohnzimmer Präsenz Dämmerungsschalter manuell;1.001;;;1.1.23;22
+5/2/238;Wohnzimmer Präsenz Dämmerungsschalter An/Aus;1.001;;;1.1.23;23
+5/2/239;Wohnzimmer Präsenz Anwesenheitssimulation;1.001;;;1.1.23;24
+5/2/240;Wohnzimmer Präsenz Nachtlicht An/Aus;1.001;;;1.1.23;25
+5/2/241;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/242;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/243;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/244;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/245;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/246;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/247;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/248;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/2/249;Wohnzimmer Präsenz Reserve;;;;1.1.23;
+5/3/0;Galerie Lichtkanal 1 An/Aus;1.001;5/3/0;Galerie Lichtkanal 1 An/Aus;1.1.84;0
+5/3/1;Galerie Lichtkanal 1 Sperren;1.003;5/3/1;Galerie Lichtkanal 1 Sperren;1.1.84;8
+5/3/2;Galerie Lichtkanal 1 RM Sperre;1.011;5/3/2;Galerie Lichtkanal 1 RM Sperre;1.1.84;10
+5/3/3;Galerie Lichtkanal 1 Nachlaufzeit;7.005;5/3/3;Galerie Lichtkanal 1 Nachlaufzeit;1.1.84;13
+5/3/4;Galerie Lichtkanal HVAC;1.001;;;1.1.84;60
+5/3/5;Galerie Lichtkanal 2 An/Aus;1.001;;;1.1.84;15
+5/3/6;Galerie Lichtkanal 2 Sperren;1.003;;;1.1.84;23
+5/3/7;Galerie Lichtkanal 2 RM Sperre;1.011;;;1.1.84;25
+5/3/8;Galerie Lichtkanal 2 Nachlaufzeit;7.005;;;1.1.84;28
+5/3/9;Galerie Reserve;;;;1.1.84;
+5/3/10;Galerie Reserve;;;;1.1.84;
+5/3/11;Galerie Reserve;;;;1.1.84;
+5/3/12;Galerie Reserve;;;;1.1.84;
+5/3/13;Galerie Reserve;;;;1.1.84;
+5/3/14;Galerie Reserve;;;;1.1.84;
+5/3/15;Galerie Reserve;;;;1.1.84;
+5/3/16;Galerie Reserve;;;;1.1.84;
+5/3/17;Galerie RM Helligkeit;9.004;5/3/17;Galerie RM Helligkeit;1.1.84;97
+5/3/18;Galerie Licht Schaltschwelle;9.004;5/3/18;Galerie Licht Schaltschwelle;1.1.84;98
+5/3/19;Galerie Reserve;;;;1.1.84;
+5/3/20;Galerie Lichtkanal 1 An/Aus (Nacht);1.001;;;1.1.84;1
+5/3/21;Galerie Lichtkanal 1 An/Aus 2;1.001;;;1.1.84;2
+5/3/22;Galerie Lichtkanal 1 externer Taster kurz;1.001;;;1.1.84;3
+5/3/23;Galerie Lichtkanal 1 externer Taster lang;1.001;;;1.1.84;4
+5/3/24;Galerie Lichtkanal 1 externe Bewegung;1.001;;;1.1.84;5
+5/3/25;Galerie Lichtkanal 1 RM Aktorkanal;1.001;;;1.1.84;6
+5/3/26;Galerie Lichtkanal 1 Bewegung sperren;1.003;;;1.1.84;7
+5/3/27;Galerie Lichtkanal 1 Sperren EIN;1.003;;;1.1.84;9
+5/3/28;Galerie Lichtkanal 1 Dunkel schalten;1.001;;;1.1.84;11
+5/3/29;Galerie Lichtkanal 1 Teach-in Dimmwert;5.001;;;1.1.84;12
+5/3/30;Galerie Lichtkanal 2 An/Aus (Nacht);1.001;;;1.1.84;16
+5/3/31;Galerie Lichtkanal 2 An/Aus 2;1.001;;;1.1.84;17
+5/3/32;Galerie Lichtkanal 2 externer Taster kurz;1.001;;;1.1.84;18
+5/3/33;Galerie Lichtkanal 2 externer Taster lang;1.001;;;1.1.84;19
+5/3/34;Galerie Lichtkanal 2 externe Bewegung;1.001;;;1.1.84;20
+5/3/35;Galerie Lichtkanal 2 RM Aktorkanal;1.001;;;1.1.84;21
+5/3/36;Galerie Lichtkanal 2 Bewegung sperren;1.003;;;1.1.84;22
+5/3/37;Galerie Lichtkanal 2 Sperren EIN;1.003;;;1.1.84;24
+5/3/38;Galerie Lichtkanal 2 Dunkel schalten;1.001;;;1.1.84;26
+5/3/39;Galerie Lichtkanal 2 Teach-in Dimmwert;5.001;;;1.1.84;27
+5/3/40;Galerie HVAC externer Taster kurz;1.001;;;1.1.84;63
+5/3/41;Galerie HVAC externer Taster lang;1.001;;;1.1.84;64
+5/3/42;Galerie HVAC externe Bewegung;1.001;;;1.1.84;65
+5/3/43;Galerie HVAC RM Aktorkanal;1.001;;;1.1.84;66
+5/3/44;Galerie HVAC Bewegung sperren;1.003;;;1.1.84;67
+5/3/45;Galerie HVAC Sperren;1.003;;;1.1.84;68
+5/3/46;Galerie HVAC Sperren EIN;1.003;;;1.1.84;69
+5/3/47;Galerie HVAC RM Sperre;1.011;;;1.1.84;70
+5/3/48;Galerie HVAC Dunkel schalten;1.001;;;1.1.84;71
+5/3/49;Galerie HVAC Teach-in Dimmwert;5.001;;;1.1.84;72
+5/3/50;Galerie HVAC Nachlaufzeit;7.005;;;1.1.84;73
+5/3/51;Galerie Alarm Tag;1.001;;;1.1.84;75
+5/3/52;Galerie Alarm Nacht;1.001;;;1.1.84;76
+5/3/53;Galerie Alarm sperren;1.003;;;1.1.84;83
+5/3/54;Galerie Tag/Nacht;1.002;;;1.1.84;90
+5/3/55;Galerie LED grün;1.001;;;1.1.84;91
+5/3/56;Galerie LED rot;1.001;;;1.1.84;92
+5/3/57;Galerie LED weiß;1.001;;;1.1.84;93
+5/3/58;Galerie Szene;17.001;;;1.1.84;94
+5/3/59;Galerie In Betrieb;1.011;;;1.1.84;95
+5/3/60;Galerie Gehrichtung 1;1.001;;;1.1.84;101
+5/3/61;Galerie Gehrichtung 2;1.001;;;1.1.84;102
+5/3/62;Galerie Reserve;;;;1.1.84;
+5/3/63;Galerie Reserve;;;;1.1.84;
+5/3/64;Galerie Reserve;;;;1.1.84;
+5/3/65;Galerie Reserve;;;;1.1.84;
+5/3/66;Galerie Reserve;;;;1.1.84;
+5/3/67;Galerie Reserve;;;;1.1.84;
+5/3/68;Galerie Reserve;;;;1.1.84;
+5/3/69;Galerie Reserve;;;;1.1.84;
+5/3/70;Galerie Reserve;;;;1.1.84;
+5/3/71;Galerie Reserve;;;;1.1.84;
+5/3/72;Galerie Reserve;;;;1.1.84;
+5/3/73;Galerie Reserve;;;;1.1.84;
+5/3/74;Galerie Reserve;;;;1.1.84;
+5/3/75;Galerie Reserve;;;;1.1.84;
+5/3/76;Galerie Reserve;;;;1.1.84;
+5/3/77;Galerie Reserve;;;;1.1.84;
+5/3/78;Galerie Reserve;;;;1.1.84;
+5/3/79;Galerie Reserve;;;;1.1.84;
+5/3/80;Galerie Reserve;;;;1.1.84;
+5/3/81;Galerie Reserve;;;;1.1.84;
+5/3/82;Galerie Reserve;;;;1.1.84;
+5/3/83;Galerie Reserve;;;;1.1.84;
+5/3/84;Galerie Reserve;;;;1.1.84;
+5/3/85;Galerie Reserve;;;;1.1.84;
+5/3/86;Galerie Reserve;;;;1.1.84;
+5/3/87;Galerie Reserve;;;;1.1.84;
+5/3/88;Galerie Reserve;;;;1.1.84;
+5/3/89;Galerie Reserve;;;;1.1.84;
+5/3/90;Galerie Reserve;;;;1.1.84;
+5/3/91;Galerie Reserve;;;;1.1.84;
+5/3/92;Galerie Reserve;;;;1.1.84;
+5/3/93;Galerie Reserve;;;;1.1.84;
+5/3/94;Galerie Reserve;;;;1.1.84;
+5/3/95;Galerie Reserve;;;;1.1.84;
+5/3/96;Galerie Reserve;;;;1.1.84;
+5/3/97;Galerie Reserve;;;;1.1.84;
+5/3/98;Galerie Reserve;;;;1.1.84;
+5/3/99;Galerie Reserve;;;;1.1.84;
+5/4/0;Carport Praesentz RM Helligkeit;9.004;5/4/0;Carport Praesentz RM Helligkeit;1.1.11;20
+5/4/1;Carport Präsenz Sabotage;1.001;;;1.1.11;10
+5/4/2;Carport Präsenz Szene Ausgang;18.001;;;1.1.11;15
+5/4/3;Carport Präsenz Präsenzausgang RM Präsenz;1.001;5/4/3;Carport Präsenz Präsenzausgang RM Präsenz;1.1.11;35
+5/4/4;Carport Präsenz PräsenzausgangNachlaufzeit;7.005;5/4/4;Carport Präsenz PräsenzausgangNachlaufzeit;1.1.11;36
+5/4/5;Carport Präsenz Präsenzausgang Sperren;1.003;5/4/5;Carport Präsenz Präsenzausgang Sperren;1.1.11;38
+5/4/6;Carport Präsenz Präsenzausgang RM Sperre;1.011;5/4/6;Carport Präsenz Präsenzausgang RM Sperre;1.1.11;39
+5/4/7;Carport Präsenz Dämmerungsschalter;1.001;;;1.1.11;25
+5/4/8;Carport Präsenz Dämmerungsschalter Schwelle;9.004;;;1.1.11;26
+5/4/9;Carport Präsenz Lichtkanal 1 An/Aus;1.001;5/4/9;Carport Präsenz Lichtkanal 1 An/Aus;1.1.11;55
+5/4/10;Carport Präsenz Lichtkanal 1 Schaltschwelle;9.004;5/4/10;Carport Präsenz Lichtkanal 1 Schaltschwelle;1.1.11;63
+5/4/11;Carport Präsenz Lichtkanal 1 Nachlaufzeit;7.005;5/4/11;Carport Präsenz Lichtkanal 1 Nachlaufzeit;1.1.11;64
+5/4/12;Carport Präsenz Lichtkanal 1 Sperren;1.003;5/4/12;Carport Präsenz Lichtkanal 1 Sperren;1.1.11;67
+5/4/13;Carport Präsenz Lichtkanal 1 RM Sperre;1.011;5/4/13;Carport Präsenz Lichtkanal 1 RM Sperre;1.1.11;68
+5/4/14;Carport Präsenz Dämmerungsschalter Sperren;1.003;;;1.1.11;27
+5/4/15;Carport Präsenz Dämmerungsschalter RM Sperre;1.011;;;1.1.11;28
+5/4/16;Carport Präsenz Präsenzausgang Einschaltverzögerung;7.005;;;1.1.11;37
+5/4/17;Carport Präsenz Abwesenheit;1.001;;;1.1.11;45
+5/4/18;Carport Präsenz Abwesenheit Nachlaufzeit;7.005;;;1.1.11;46
+5/4/19;Carport Präsenz Abwesenheit Einschaltverzögerung;7.005;;;1.1.11;47
+5/4/20;Carport Präsenz Abwesenheit Sperren;1.003;;;1.1.11;48
+5/4/21;Carport Präsenz Abwesenheit RM Sperre;1.011;;;1.1.11;49
+5/4/22;Carport Präsenz Lichtkanal 1 Auslöser;1.001;;;1.1.11;56
+5/4/23;Carport Präsenz Lichtkanal 1 Dimmwert;5.001;;;1.1.11;57
+5/4/24;Carport Präsenz Lichtkanal 1 Dimmen;3.007;;;1.1.11;58
+5/4/25;Carport Präsenz Lichtkanal 1 Dimmen Eingang;3.007;;;1.1.11;59
+5/4/26;Carport Präsenz Lichtkanal 1 Dimmwert Eingang;5.001;;;1.1.11;60
+5/4/27;Carport Präsenz Lichtkanal 1 Szene;18.001;;;1.1.11;61
+5/4/28;Carport Präsenz Lichtkanal 1 Slave;1.001;;;1.1.11;62
+5/4/29;Carport Präsenz Lichtkanal 1 externe Helligkeit;9.004;;;1.1.11;65
+5/4/30;Carport Präsenz Lichtkanal 1 Nacht;1.001;;;1.1.11;66
+5/4/31;Carport Präsenz Lichtkanal 2 An/Aus;1.001;;;1.1.11;75
+5/4/32;Carport Präsenz Lichtkanal 2 Auslöser;1.001;;;1.1.11;76
+5/4/33;Carport Präsenz Lichtkanal 2 Dimmwert;5.001;;;1.1.11;77
+5/4/34;Carport Präsenz Lichtkanal 2 Dimmen;3.007;;;1.1.11;78
+5/4/35;Carport Präsenz Lichtkanal 2 Dimmen Eingang;3.007;;;1.1.11;79
+5/4/36;Carport Präsenz Lichtkanal 2 Dimmwert Eingang;5.001;;;1.1.11;80
+5/4/37;Carport Präsenz Lichtkanal 2 Szene;18.001;;;1.1.11;81
+5/4/38;Carport Präsenz Lichtkanal 2 Slave;1.001;;;1.1.11;82
+5/4/39;Carport Präsenz Lichtkanal 2 Schaltschwelle;9.004;;;1.1.11;83
+5/4/40;Carport Präsenz Lichtkanal 2 Nachlaufzeit;7.005;;;1.1.11;84
+5/4/41;Carport Präsenz Lichtkanal 2 externe Helligkeit;9.004;;;1.1.11;85
+5/4/42;Carport Präsenz Lichtkanal 2 Nacht;1.001;;;1.1.11;86
+5/4/43;Carport Präsenz Lichtkanal 2 Sperren;1.003;;;1.1.11;87
+5/4/44;Carport Präsenz Lichtkanal 2 RM Sperre;1.011;;;1.1.11;88
+5/4/45;Carport Präsenz Konstantlicht Sollwert;9.004;;;1.1.11;170
+5/4/46;Carport Präsenz Konstantlicht Nachlaufzeit;7.005;;;1.1.11;171
+5/4/47;Carport Präsenz Konstantlicht 1 An/Aus;1.001;;;1.1.11;172
+5/4/48;Carport Präsenz Konstantlicht 1 Dimmwert;5.001;;;1.1.11;173
+5/4/49;Carport Präsenz Konstantlicht 1 Dimmen;3.007;;;1.1.11;174
+5/4/50;Carport Präsenz Konstantlicht 1 An/Aus Eingang;1.001;;;1.1.11;175
+5/4/51;Carport Präsenz Konstantlicht 1 Dimmen Eingang;3.007;;;1.1.11;176
+5/4/52;Carport Präsenz Konstantlicht 1 Dimmwert Eingang;5.001;;;1.1.11;177
+5/4/53;Carport Präsenz Konstantlicht 2 An/Aus;1.001;;;1.1.11;179
+5/4/54;Carport Präsenz Konstantlicht 2 Dimmwert;5.001;;;1.1.11;180
+5/4/55;Carport Präsenz Konstantlicht 2 Dimmen;3.007;;;1.1.11;181
+5/4/56;Carport Präsenz Konstantlicht 2 An/Aus Eingang;1.001;;;1.1.11;182
+5/4/57;Carport Präsenz Konstantlicht 2 Dimmen Eingang;3.007;;;1.1.11;183
+5/4/58;Carport Präsenz Konstantlicht 2 Dimmwert Eingang;5.001;;;1.1.11;184
+5/4/59;Carport Präsenz Konstantlicht Teach-in;1.001;;;1.1.11;178
+5/4/60;Carport Präsenz Konstantlicht Slave;1.001;;;1.1.11;185
+5/4/61;Carport Präsenz Konstantlicht externe Helligkeit;9.004;;;1.1.11;186
+5/4/62;Carport Präsenz Konstantlicht Nacht;1.001;;;1.1.11;187
+5/4/63;Carport Präsenz Konstantlicht Sperren;1.003;;;1.1.11;188
+5/4/64;Carport Präsenz Konstantlicht RM Sperre;1.011;;;1.1.11;189
+5/4/65;Carport Präsenz Nahfeld An/Aus;1.001;;;1.1.11;200
+5/4/66;Carport Präsenz Nahfeld Sperren;1.003;;;1.1.11;201
+5/4/67;Carport Präsenz Nahfeld RM Sperre;1.011;;;1.1.11;202
+5/4/68;Carport Präsenz Sensor 1 An/Aus;1.001;;;1.1.11;210
+5/4/69;Carport Präsenz Sensor 1 Wert;5.001;;;1.1.11;211
+5/4/70;Carport Präsenz Sensor 2 An/Aus;1.001;;;1.1.11;212
+5/4/71;Carport Präsenz Sensor 2 Wert;5.001;;;1.1.11;213
+5/4/72;Carport Präsenz Sensor 3 An/Aus;1.001;;;1.1.11;214
+5/4/73;Carport Präsenz Sensor 3 Wert;5.001;;;1.1.11;215
+5/4/74;Carport Präsenz Sensor 4 An/Aus;1.001;;;1.1.11;216
+5/4/75;Carport Präsenz Sensor 4 Wert;5.001;;;1.1.11;217
+5/4/76;Carport Präsenz Reserve;;;;1.1.11;
+5/4/77;Carport Präsenz Reserve;;;;1.1.11;
+5/4/78;Carport Präsenz Reserve;;;;1.1.11;
+5/4/79;Carport Präsenz Reserve;;;;1.1.11;
+5/4/80;Carport Präsenz Reserve;;;;1.1.11;
+5/4/81;Carport Präsenz Reserve;;;;1.1.11;
+5/4/82;Carport Präsenz Reserve;;;;1.1.11;
+5/4/83;Carport Präsenz Reserve;;;;1.1.11;
+5/4/84;Carport Präsenz Reserve;;;;1.1.11;
+5/4/85;Carport Präsenz Reserve;;;;1.1.11;
+5/4/86;Carport Präsenz Reserve;;;;1.1.11;
+5/4/87;Carport Präsenz Reserve;;;;1.1.11;
+5/4/88;Carport Präsenz Reserve;;;;1.1.11;
+5/4/89;Carport Präsenz Reserve;;;;1.1.11;
+5/4/90;Carport Präsenz Reserve;;;;1.1.11;
+5/4/91;Carport Präsenz Reserve;;;;1.1.11;
+5/4/92;Carport Präsenz Reserve;;;;1.1.11;
+5/4/93;Carport Präsenz Reserve;;;;1.1.11;
+5/4/94;Carport Präsenz Reserve;;;;1.1.11;
+5/4/95;Carport Präsenz Reserve;;;;1.1.11;
+5/4/96;Carport Präsenz Reserve;;;;1.1.11;
+5/4/97;Carport Präsenz Reserve;;;;1.1.11;
+5/4/98;Carport Präsenz Reserve;;;;1.1.11;
+5/4/99;Carport Präsenz Reserve;;;;1.1.11;
+5/4/100;Carport Präsenz Reserve;;;;1.1.11;
+5/4/101;Carport Präsenz Reserve;;;;1.1.11;
+5/4/102;Carport Präsenz Reserve;;;;1.1.11;
+5/4/103;Carport Präsenz Reserve;;;;1.1.11;
+5/4/104;Carport Präsenz Reserve;;;;1.1.11;
+5/4/105;Carport Präsenz Reserve;;;;1.1.11;
+5/4/106;Carport Präsenz Reserve;;;;1.1.11;
+5/4/107;Carport Präsenz Reserve;;;;1.1.11;
+5/4/108;Carport Präsenz Reserve;;;;1.1.11;
+5/4/109;Carport Präsenz Reserve;;;;1.1.11;
+5/4/110;Carport Präsenz Reserve;;;;1.1.11;
+5/4/111;Carport Präsenz Reserve;;;;1.1.11;
+5/4/112;Carport Präsenz Reserve;;;;1.1.11;
+5/4/113;Carport Präsenz Reserve;;;;1.1.11;
+5/4/114;Carport Präsenz Reserve;;;;1.1.11;
+5/4/115;Carport Präsenz Reserve;;;;1.1.11;
+5/4/116;Carport Präsenz Reserve;;;;1.1.11;
+5/4/117;Carport Präsenz Reserve;;;;1.1.11;
+5/4/118;Carport Präsenz Reserve;;;;1.1.11;
+5/4/119;Carport Präsenz Reserve;;;;1.1.11;
+7/0/0;Sommer/Winter;;7/0/0;Sommer/Winter;;
+7/1/0;Technikraum TS Temperatur;;7/1/0;Technikraum TS Temperatur;;
+7/1/1;Technikraum TS Relative Luftfeuchte;;7/1/1;Technikraum TS Relative Luftfeuchte;;
+7/1/5;Keller 1 TS Temperatur;;7/1/5;Keller 1 TS Temperatur;;
+7/1/6;Keller 1 TS Relative Luftfeuchte;;7/1/6;Keller 1 TS Relative Luftfeuchte;;
+7/1/10;Keller 2 TS Temperatur;;7/1/10;Keller 2 TS Temperatur;;
+7/1/11;Keller 2 TS Relative Luftfeuchte;;7/1/11;Keller 2 TS Relative Luftfeuchte;;
+7/1/15;Vorraum BWM Temperatur;;7/1/15;Vorraum BWM Temperatur;;
+7/1/16;Vorraum BWM Relative Luftfeuchte;;7/1/16;Vorraum BWM Relative Luftfeuchte;;
+7/1/40;Technikraum Heizung Control value >0% send status;1.011;;;;
+7/1/41;Technikraum Heizung Control value Heating send status;5.001;;;;
+7/1/42;Technikraum Heizung DPT_HVAC Mode: Send controller status;20.102;;;;
+7/1/43;Technikraum Heizung Fault in case of main failure/ short circuit;1.005;;;;
+7/1/44;Technikraum Heizung Manual setpoint shift (1= +/ 0 =-);1.007;;;;
+7/1/45;Technikraum Heizung Manuel setpoint shift (2byte);9.002;;;;
+7/1/46;Technikraum Heizung Mode Selection;20.102;;;;
+7/1/47;Technikraum Heizung Present Setpoint;9.001;;;;
+7/1/48;Technikraum Heizung Temperatur Eingang;9.001;;;;
+7/1/49;Technikraum Heizung Send current setpoint;9.001;;;;
+7/1/50;Technikraum Heizung Switch Comfort Operating Mode;1.001;;;;
+7/1/51;Technikraum Heizung Switch Frost protection mode;1.001;;;;
+7/1/52;Technikraum Heizung Switch Night Operating Mode;1.001;;;;
+7/1/53;Technikraum Heizung Send Valve Status;1.011;;;;
+7/1/54;Technikraum Heizung Sollwert Komfort;9.001;;;;
+7/1/55;Technikraum Heizung Sollwert Standby;9.001;;;;
+7/1/56;Technikraum Heizung Sollwert Nacht;9.001;;;;
+7/1/57;Technikraum Heizung Sollwert Frostschutz;9.001;;;;
+7/1/58;Technikraum Heizung Kombi-Sollwerte Kühlen;275.100;;;;
+7/1/59;Technikraum Heizung RM Sollwertverschiebung;9.002;;;;
+7/1/60;Technikraum Heizung RM Stellwert Kühlen;5.001;;;;
+7/1/61;Technikraum Heizung Zusatzstufe Heizen;1.001;;;;
+7/1/62;Technikraum Heizung Komfortverlängerung;1.010;;;;
+7/1/63;Technikraum Heizung RM Regler kombiniert;22.103;;;;
+7/1/64;Technikraum Heizung Frostalarm;1.005;;;;
+7/1/65;Technikraum Heizung Hitzealarm;1.005;;;;
+7/1/66;Technikraum Heizung Vorlauftemperatur;9.001;;;;
+7/1/67;Technikraum Heizung Oberflächentemperatur Kühlen;9.001;;;;
+7/1/68;Technikraum Heizung Diagnosestatus;16.001;;;;
+7/1/69;Technikraum Heizung Fensterkontakt;1.019;;;;
+7/1/70;Technikraum Heizung Heizen sperren;1.003;;;;
+7/1/71;Technikraum Heizung Kühlen sperren;1.003;;;;
+7/1/72;Technikraum Heizung Zwangsstellung;1.005;;;;
+7/1/73;Technikraum Heizung Minimaler Stellwert;5.001;;;;
+7/1/74;Technikraum Heizung Maximaler Stellwert;5.001;;;;
+7/1/75;Technikraum Heizung Referenzwert;9.004;;;;
+7/1/76;Technikraum Heizung RM Referenzwert;1.011;;;;
+7/1/77;Technikraum Heizung Referenzwert sperren;1.003;;;;
+7/1/78;Technikraum Heizung Reserve;;;;;
+7/1/79;Technikraum Heizung Reserve;;;;;
+7/1/80;Kellerraum 1 Heizung Control value >0% send status;1.011;;;;
+7/1/81;Kellerraum 1 Heizung Control value Heating send status;5.001;;;;
+7/1/82;Kellerraum 1 Heizung DPT_HVAC Mode: Send controller status;20.102;;;;
+7/1/83;Kellerraum 1 Heizung Fault in case of main failure/ short circuit;1.005;;;;
+7/1/84;Kellerraum 1 Heizung Manual setpoint shift (1= +/ 0 =-);1.007;;;;
+7/1/85;Kellerraum 1 Heizung Manuel setpoint shift (2byte);9.002;;;;
+7/1/86;Kellerraum 1 Heizung Mode Selection;20.102;;;;
+7/1/87;Kellerraum 1 Heizung Present Setpoint;9.001;;;;
+7/1/88;Kellerraum 1 Heizung Temperatur Eingang;9.001;;;;
+7/1/89;Kellerraum 1 Heizung Send current setpoint;9.001;;;;
+7/1/90;Kellerraum 1 Heizung Switch Comfort Operating Mode;1.001;;;;
+7/1/91;Kellerraum 1 Heizung Switch Frost protection mode;1.001;;;;
+7/1/92;Kellerraum 1 Heizung Switch Night Operating Mode;1.001;;;;
+7/1/93;Kellerraum 1 Heizung Send Valve Status;1.011;;;;
+7/1/94;Kellerraum 1 Heizung Sollwert Komfort;9.001;;;;
+7/1/95;Kellerraum 1 Heizung Sollwert Standby;9.001;;;;
+7/1/96;Kellerraum 1 Heizung Sollwert Nacht;9.001;;;;
+7/1/97;Kellerraum 1 Heizung Sollwert Frostschutz;9.001;;;;
+7/1/98;Kellerraum 1 Heizung Kombi-Sollwerte Kühlen;275.100;;;;
+7/1/99;Kellerraum 1 Heizung RM Sollwertverschiebung;9.002;;;;
+7/1/100;Kellerraum 1 Heizung RM Stellwert Kühlen;5.001;;;;
+7/1/101;Kellerraum 1 Heizung Zusatzstufe Heizen;1.001;;;;
+7/1/102;Kellerraum 1 Heizung Komfortverlängerung;1.010;;;;
+7/1/103;Kellerraum 1 Heizung RM Regler kombiniert;22.103;;;;
+7/1/104;Kellerraum 1 Heizung Frostalarm;1.005;;;;
+7/1/105;Kellerraum 1 Heizung Hitzealarm;1.005;;;;
+7/1/106;Kellerraum 1 Heizung Vorlauftemperatur;9.001;;;;
+7/1/107;Kellerraum 1 Heizung Oberflächentemperatur Kühlen;9.001;;;;
+7/1/108;Kellerraum 1 Heizung Diagnosestatus;16.001;;;;
+7/1/109;Kellerraum 1 Heizung Fensterkontakt;1.019;;;;
+7/1/110;Kellerraum 1 Heizung Heizen sperren;1.003;;;;
+7/1/111;Kellerraum 1 Heizung Kühlen sperren;1.003;;;;
+7/1/112;Kellerraum 1 Heizung Zwangsstellung;1.005;;;;
+7/1/113;Kellerraum 1 Heizung Minimaler Stellwert;5.001;;;;
+7/1/114;Kellerraum 1 Heizung Maximaler Stellwert;5.001;;;;
+7/1/115;Kellerraum 1 Heizung Referenzwert;9.004;;;;
+7/1/116;Kellerraum 1 Heizung RM Referenzwert;1.011;;;;
+7/1/117;Kellerraum 1 Heizung Referenzwert sperren;1.003;;;;
+7/1/118;Kellerraum 1 Heizung Reserve;;;;;
+7/1/119;Kellerraum 1 Heizung Reserve;;;;;
+7/1/120;Kellerraum 2 Heizung Control value >0% send status;1.011;;;;
+7/1/121;Kellerraum 2 Heizung Control value Heating send status;5.001;;;;
+7/1/122;Kellerraum 2 Heizung DPT_HVAC Mode: Send controller status;20.102;;;;
+7/1/123;Kellerraum 2 Heizung Fault in case of main failure/ short circuit;1.005;;;;
+7/1/124;Kellerraum 2 Heizung Manual setpoint shift (1= +/ 0 =-);1.007;;;;
+7/1/125;Kellerraum 2 Heizung Manuel setpoint shift (2byte);9.002;;;;
+7/1/126;Kellerraum 2 Heizung Mode Selection;20.102;;;;
+7/1/127;Kellerraum 2 Heizung Present Setpoint;9.001;;;;
+7/1/128;Kellerraum 2 Heizung Temperatur Eingang;9.001;;;;
+7/1/129;Kellerraum 2 Heizung Send current setpoint;9.001;;;;
+7/1/130;Kellerraum 2 Heizung Switch Comfort Operating Mode;1.001;;;;
+7/1/131;Kellerraum 2 Heizung Switch Frost protection mode;1.001;;;;
+7/1/132;Kellerraum 2 Heizung Switch Night Operating Mode;1.001;;;;
+7/1/133;Kellerraum 2 Heizung Send Valve Status;1.011;;;;
+7/1/134;Kellerraum 2 Heizung Sollwert Komfort;9.001;;;;
+7/1/135;Kellerraum 2 Heizung Sollwert Standby;9.001;;;;
+7/1/136;Kellerraum 2 Heizung Sollwert Nacht;9.001;;;;
+7/1/137;Kellerraum 2 Heizung Sollwert Frostschutz;9.001;;;;
+7/1/138;Kellerraum 2 Heizung Kombi-Sollwerte Kühlen;275.100;;;;
+7/1/139;Kellerraum 2 Heizung RM Sollwertverschiebung;9.002;;;;
+7/1/140;Kellerraum 2 Heizung RM Stellwert Kühlen;5.001;;;;
+7/1/141;Kellerraum 2 Heizung Zusatzstufe Heizen;1.001;;;;
+7/1/142;Kellerraum 2 Heizung Komfortverlängerung;1.010;;;;
+7/1/143;Kellerraum 2 Heizung RM Regler kombiniert;22.103;;;;
+7/1/144;Kellerraum 2 Heizung Frostalarm;1.005;;;;
+7/1/145;Kellerraum 2 Heizung Hitzealarm;1.005;;;;
+7/1/146;Kellerraum 2 Heizung Vorlauftemperatur;9.001;;;;
+7/1/147;Kellerraum 2 Heizung Oberflächentemperatur Kühlen;9.001;;;;
+7/1/148;Kellerraum 2 Heizung Diagnosestatus;16.001;;;;
+7/1/149;Kellerraum 2 Heizung Fensterkontakt;1.019;;;;
+7/1/150;Kellerraum 2 Heizung Heizen sperren;1.003;;;;
+7/1/151;Kellerraum 2 Heizung Kühlen sperren;1.003;;;;
+7/1/152;Kellerraum 2 Heizung Zwangsstellung;1.005;;;;
+7/1/153;Kellerraum 2 Heizung Minimaler Stellwert;5.001;;;;
+7/1/154;Kellerraum 2 Heizung Maximaler Stellwert;5.001;;;;
+7/1/155;Kellerraum 2 Heizung Referenzwert;9.004;;;;
+7/1/156;Kellerraum 2 Heizung RM Referenzwert;1.011;;;;
+7/1/157;Kellerraum 2 Heizung Referenzwert sperren;1.003;;;;
+7/1/158;Kellerraum 2 Heizung Reserve;;;;;
+7/1/159;Kellerraum 2 Heizung Reserve;;;;;
+7/1/160;Vorraum Heizung Control value >0% send status;1.011;;;;
+7/1/161;Vorraum Heizung Control value Heating send status;5.001;;;;
+7/1/162;Vorraum Heizung DPT_HVAC Mode: Send controller status;20.102;;;;
+7/1/163;Vorraum Heizung Fault in case of main failure/ short circuit;1.005;;;;
+7/1/164;Vorraum Heizung Manual setpoint shift (1= +/ 0 =-);1.007;;;;
+7/1/165;Vorraum Heizung Manuel setpoint shift (2byte);9.002;;;;
+7/1/166;Vorraum Heizung Mode Selection;20.102;;;;
+7/1/167;Vorraum Heizung Present Setpoint;9.001;;;;
+7/1/168;Vorraum Heizung Temperatur Eingang;9.001;;;;
+7/1/169;Vorraum Heizung Send current setpoint;9.001;;;;
+7/1/170;Vorraum Heizung Switch Comfort Operating Mode;1.001;;;;
+7/1/171;Vorraum Heizung Switch Frost protection mode;1.001;;;;
+7/1/172;Vorraum Heizung Switch Night Operating Mode;1.001;;;;
+7/1/173;Vorraum Heizung Send Valve Status;1.011;;;;
+7/1/174;Vorraum Heizung Sollwert Komfort;9.001;;;;
+7/1/175;Vorraum Heizung Sollwert Standby;9.001;;;;
+7/1/176;Vorraum Heizung Sollwert Nacht;9.001;;;;
+7/1/177;Vorraum Heizung Sollwert Frostschutz;9.001;;;;
+7/1/178;Vorraum Heizung Kombi-Sollwerte Kühlen;275.100;;;;
+7/1/179;Vorraum Heizung RM Sollwertverschiebung;9.002;;;;
+7/1/180;Vorraum Heizung RM Stellwert Kühlen;5.001;;;;
+7/1/181;Vorraum Heizung Zusatzstufe Heizen;1.001;;;;
+7/1/182;Vorraum Heizung Komfortverlängerung;1.010;;;;
+7/1/183;Vorraum Heizung RM Regler kombiniert;22.103;;;;
+7/1/184;Vorraum Heizung Frostalarm;1.005;;;;
+7/1/185;Vorraum Heizung Hitzealarm;1.005;;;;
+7/1/186;Vorraum Heizung Vorlauftemperatur;9.001;;;;
+7/1/187;Vorraum Heizung Oberflächentemperatur Kühlen;9.001;;;;
+7/1/188;Vorraum Heizung Diagnosestatus;16.001;;;;
+7/1/189;Vorraum Heizung Fensterkontakt;1.019;;;;
+7/1/190;Vorraum Heizung Heizen sperren;1.003;;;;
+7/1/191;Vorraum Heizung Kühlen sperren;1.003;;;;
+7/1/192;Vorraum Heizung Zwangsstellung;1.005;;;;
+7/1/193;Vorraum Heizung Minimaler Stellwert;5.001;;;;
+7/1/194;Vorraum Heizung Maximaler Stellwert;5.001;;;;
+7/1/195;Vorraum Heizung Referenzwert;9.004;;;;
+7/1/196;Vorraum Heizung RM Referenzwert;1.011;;;;
+7/1/197;Vorraum Heizung Referenzwert sperren;1.003;;;;
+7/1/198;Vorraum Heizung Reserve;;;;;
+7/1/199;Vorraum Heizung Reserve;;;;;
+7/2/0;WC TS Temperatur;;7/2/0;WC TS Temperatur;;
+7/2/1;WC TS Relative Luftfeuchte;;7/2/1;WC TS Relative Luftfeuchte;;
+7/2/5;Abstellraum TS Temperatur;;7/2/5;Abstellraum TS Temperatur;;
+7/2/6;Abstellraum TS Relative Luftfeuchte;;7/2/6;Abstellraum TS Relative Luftfeuchte;;
+7/2/10;Garderobe BWM Temperatur;;7/2/10;Garderobe BWM Temperatur;;
+7/2/11;Garderobe BWM Relative Luftfeuchte;;7/2/11;Garderobe BWM Relative Luftfeuchte;;
+7/2/15;Küche GT Temperatur;;7/2/15;Küche GT Temperatur;;
+7/2/16;Küche GT Relative Luftfeuchte;;7/2/16;Küche GT Relative Luftfeuchte;;
+7/2/20;Treppenhaus Seite KG Temperatur;;7/2/20;Treppenhaus Seite KG Temperatur;;
+7/2/21;Treppenhaus Seite KG Relative Luftfeuchte;;7/2/21;Treppenhaus Seite KG Relative Luftfeuchte;;
+7/2/25;Treppenhaus Seite OG Temperatur;;7/2/25;Treppenhaus Seite OG Temperatur;;
+7/2/26;Treppenhaus Seite OG Relative Luftfeuchte;;7/2/26;Treppenhaus Seite OG Relative Luftfeuchte;;
+7/2/30;Küche EG Smart Temperatur;;7/2/30;Kueche EG Smart Temperatur;;
+7/2/31;Küche EG Smart Humidity;;7/2/31;Kueche EG Smart Humidity;;
+7/2/40;Garderobe Heizung Control value >0% send status;1.011;;;;
+7/2/41;Garderobe Heizung Control value Heating send status;5.001;;;;
+7/2/42;Garderobe Heizung DPT_HVAC Mode: Send controller status;20.102;;;;
+7/2/43;Garderobe Heizung Fault in case of main failure/ short circuit;1.005;;;;
+7/2/44;Garderobe Heizung Manual setpoint shift (1= +/ 0 =-);1.007;;;;
+7/2/45;Garderobe Heizung Manuel setpoint shift (2byte);9.002;;;;
+7/2/46;Garderobe Heizung Mode Selection;20.102;;;;
+7/2/47;Garderobe Heizung Present Setpoint;9.001;;;;
+7/2/48;Garderobe Heizung Temperatur Eingang;9.001;;;;
+7/2/49;Garderobe Heizung Send current setpoint;9.001;;;;
+7/2/50;Garderobe Heizung Switch Comfort Operating Mode;1.001;;;;
+7/2/51;Garderobe Heizung Switch Frost protection mode;1.001;;;;
+7/2/52;Garderobe Heizung Switch Night Operating Mode;1.001;;;;
+7/2/53;Garderobe Heizung Send Valve Status;1.011;;;;
+7/2/54;Garderobe Heizung Sollwert Komfort;9.001;;;;
+7/2/55;Garderobe Heizung Sollwert Standby;9.001;;;;
+7/2/56;Garderobe Heizung Sollwert Nacht;9.001;;;;
+7/2/57;Garderobe Heizung Sollwert Frostschutz;9.001;;;;
+7/2/58;Garderobe Heizung Kombi-Sollwerte Kühlen;275.100;;;;
+7/2/59;Garderobe Heizung RM Sollwertverschiebung;9.002;;;;
+7/2/60;Garderobe Heizung RM Stellwert Kühlen;5.001;;;;
+7/2/61;Garderobe Heizung Zusatzstufe Heizen;1.001;;;;
+7/2/62;Garderobe Heizung Komfortverlängerung;1.010;;;;
+7/2/63;Garderobe Heizung RM Regler kombiniert;22.103;;;;
+7/2/64;Garderobe Heizung Frostalarm;1.005;;;;
+7/2/65;Garderobe Heizung Hitzealarm;1.005;;;;
+7/2/66;Garderobe Heizung Vorlauftemperatur;9.001;;;;
+7/2/67;Garderobe Heizung Oberflächentemperatur Kühlen;9.001;;;;
+7/2/68;Garderobe Heizung Diagnosestatus;16.001;;;;
+7/2/69;Garderobe Heizung Fensterkontakt;1.019;;;;
+7/2/70;Garderobe Heizung Heizen sperren;1.003;;;;
+7/2/71;Garderobe Heizung Kühlen sperren;1.003;;;;
+7/2/72;Garderobe Heizung Zwangsstellung;1.005;;;;
+7/2/73;Garderobe Heizung Minimaler Stellwert;5.001;;;;
+7/2/74;Garderobe Heizung Maximaler Stellwert;5.001;;;;
+7/2/75;Garderobe Heizung Referenzwert;9.004;;;;
+7/2/76;Garderobe Heizung RM Referenzwert;1.011;;;;
+7/2/77;Garderobe Heizung Referenzwert sperren;1.003;;;;
+7/2/78;Garderobe Heizung Reserve;;;;;
+7/2/79;Garderobe Heizung Reserve;;;;;
+7/2/80;WC Heizung Control value >0% send status;1.011;;;;
+7/2/81;WC Heizung Control value Heating send status;5.001;;;;
+7/2/82;WC Heizung DPT_HVAC Mode: Send controller status;20.102;;;;
+7/2/83;WC Heizung Fault in case of main failure/ short circuit;1.005;;;;
+7/2/84;WC Heizung Manual setpoint shift (1= +/ 0 =-);1.007;;;;
+7/2/85;WC Heizung Manuel setpoint shift (2byte);9.002;;;;
+7/2/86;WC Heizung Mode Selection;20.102;;;;
+7/2/87;WC Heizung Present Setpoint;9.001;;;;
+7/2/88;WC Heizung Temperatur Eingang;9.001;;;;
+7/2/89;WC Heizung Send current setpoint;9.001;;;;
+7/2/90;WC Heizung Switch Comfort Operating Mode;1.001;;;;
+7/2/91;WC Heizung Switch Frost protection mode;1.001;;;;
+7/2/92;WC Heizung Switch Night Operating Mode;1.001;;;;
+7/2/93;WC Heizung Send Valve Status;1.011;;;;
+7/2/94;WC Heizung Sollwert Komfort;9.001;;;;
+7/2/95;WC Heizung Sollwert Standby;9.001;;;;
+7/2/96;WC Heizung Sollwert Nacht;9.001;;;;
+7/2/97;WC Heizung Sollwert Frostschutz;9.001;;;;
+7/2/98;WC Heizung Kombi-Sollwerte Kühlen;275.100;;;;
+7/2/99;WC Heizung RM Sollwertverschiebung;9.002;;;;
+7/2/100;WC Heizung RM Stellwert Kühlen;5.001;;;;
+7/2/101;WC Heizung Zusatzstufe Heizen;1.001;;;;
+7/2/102;WC Heizung Komfortverlängerung;1.010;;;;
+7/2/103;WC Heizung RM Regler kombiniert;22.103;;;;
+7/2/104;WC Heizung Frostalarm;1.005;;;;
+7/2/105;WC Heizung Hitzealarm;1.005;;;;
+7/2/106;WC Heizung Vorlauftemperatur;9.001;;;;
+7/2/107;WC Heizung Oberflächentemperatur Kühlen;9.001;;;;
+7/2/108;WC Heizung Diagnosestatus;16.001;;;;
+7/2/109;WC Heizung Fensterkontakt;1.019;;;;
+7/2/110;WC Heizung Heizen sperren;1.003;;;;
+7/2/111;WC Heizung Kühlen sperren;1.003;;;;
+7/2/112;WC Heizung Zwangsstellung;1.005;;;;
+7/2/113;WC Heizung Minimaler Stellwert;5.001;;;;
+7/2/114;WC Heizung Maximaler Stellwert;5.001;;;;
+7/2/115;WC Heizung Referenzwert;9.004;;;;
+7/2/116;WC Heizung RM Referenzwert;1.011;;;;
+7/2/117;WC Heizung Referenzwert sperren;1.003;;;;
+7/2/118;WC Heizung Reserve;;;;;
+7/2/119;WC Heizung Reserve;;;;;
+7/2/120;Abstellraum Heizung Control value >0% send status;1.011;;;;
+7/2/121;Abstellraum Heizung Control value Heating send status;5.001;;;;
+7/2/122;Abstellraum Heizung DPT_HVAC Mode: Send controller status;20.102;;;;
+7/2/123;Abstellraum Heizung Fault in case of main failure/ short circuit;1.005;;;;
+7/2/124;Abstellraum Heizung Manual setpoint shift (1= +/ 0 =-);1.007;;;;
+7/2/125;Abstellraum Heizung Manuel setpoint shift (2byte);9.002;;;;
+7/2/126;Abstellraum Heizung Mode Selection;20.102;;;;
+7/2/127;Abstellraum Heizung Present Setpoint;9.001;;;;
+7/2/128;Abstellraum Heizung Temperatur Eingang;9.001;;;;
+7/2/129;Abstellraum Heizung Send current setpoint;9.001;;;;
+7/2/130;Abstellraum Heizung Switch Comfort Operating Mode;1.001;;;;
+7/2/131;Abstellraum Heizung Switch Frost protection mode;1.001;;;;
+7/2/132;Abstellraum Heizung Switch Night Operating Mode;1.001;;;;
+7/2/133;Abstellraum Heizung Send Valve Status;1.011;;;;
+7/2/134;Abstellraum Heizung Sollwert Komfort;9.001;;;;
+7/2/135;Abstellraum Heizung Sollwert Standby;9.001;;;;
+7/2/136;Abstellraum Heizung Sollwert Nacht;9.001;;;;
+7/2/137;Abstellraum Heizung Sollwert Frostschutz;9.001;;;;
+7/2/138;Abstellraum Heizung Kombi-Sollwerte Kühlen;275.100;;;;
+7/2/139;Abstellraum Heizung RM Sollwertverschiebung;9.002;;;;
+7/2/140;Abstellraum Heizung RM Stellwert Kühlen;5.001;;;;
+7/2/141;Abstellraum Heizung Zusatzstufe Heizen;1.001;;;;
+7/2/142;Abstellraum Heizung Komfortverlängerung;1.010;;;;
+7/2/143;Abstellraum Heizung RM Regler kombiniert;22.103;;;;
+7/2/144;Abstellraum Heizung Frostalarm;1.005;;;;
+7/2/145;Abstellraum Heizung Hitzealarm;1.005;;;;
+7/2/146;Abstellraum Heizung Vorlauftemperatur;9.001;;;;
+7/2/147;Abstellraum Heizung Oberflächentemperatur Kühlen;9.001;;;;
+7/2/148;Abstellraum Heizung Diagnosestatus;16.001;;;;
+7/2/149;Abstellraum Heizung Fensterkontakt;1.019;;;;
+7/2/150;Abstellraum Heizung Heizen sperren;1.003;;;;
+7/2/151;Abstellraum Heizung Kühlen sperren;1.003;;;;
+7/2/152;Abstellraum Heizung Zwangsstellung;1.005;;;;
+7/2/153;Abstellraum Heizung Minimaler Stellwert;5.001;;;;
+7/2/154;Abstellraum Heizung Maximaler Stellwert;5.001;;;;
+7/2/155;Abstellraum Heizung Referenzwert;9.004;;;;
+7/2/156;Abstellraum Heizung RM Referenzwert;1.011;;;;
+7/2/157;Abstellraum Heizung Referenzwert sperren;1.003;;;;
+7/2/158;Abstellraum Heizung Reserve;;;;;
+7/2/159;Abstellraum Heizung Reserve;;;;;
+7/2/160;Küche Heizung Control value >0% send status;1.011;;;;
+7/2/161;Küche Heizung Control value Heating send status;5.001;;;;
+7/2/162;Küche Heizung DPT_HVAC Mode: Send controller status;20.102;;;;
+7/2/163;Küche Heizung Fault in case of main failure/ short circuit;1.005;;;;
+7/2/164;Küche Heizung Manual setpoint shift (1= +/ 0 =-);1.007;;;;
+7/2/165;Küche Heizung Manuel setpoint shift (2byte);9.002;;;;
+7/2/166;Küche Heizung Mode Selection;20.102;;;;
+7/2/167;Küche Heizung Present Setpoint;9.001;;;;
+7/2/168;Küche Heizung Temperatur Eingang;9.001;;;;
+7/2/169;Küche Heizung Send current setpoint;9.001;;;;
+7/2/170;Küche Heizung Switch Comfort Operating Mode;1.001;;;;
+7/2/171;Küche Heizung Switch Frost protection mode;1.001;;;;
+7/2/172;Küche Heizung Switch Night Operating Mode;1.001;;;;
+7/2/173;Küche Heizung Send Valve Status;1.011;;;;
+7/2/174;Küche Heizung Sollwert Komfort;9.001;;;;
+7/2/175;Küche Heizung Sollwert Standby;9.001;;;;
+7/2/176;Küche Heizung Sollwert Nacht;9.001;;;;
+7/2/177;Küche Heizung Sollwert Frostschutz;9.001;;;;
+7/2/178;Küche Heizung Kombi-Sollwerte Kühlen;275.100;;;;
+7/2/179;Küche Heizung RM Sollwertverschiebung;9.002;;;;
+7/2/180;Küche Heizung RM Stellwert Kühlen;5.001;;;;
+7/2/181;Küche Heizung Zusatzstufe Heizen;1.001;;;;
+7/2/182;Küche Heizung Komfortverlängerung;1.010;;;;
+7/2/183;Küche Heizung RM Regler kombiniert;22.103;;;;
+7/2/184;Küche Heizung Frostalarm;1.005;;;;
+7/2/185;Küche Heizung Hitzealarm;1.005;;;;
+7/2/186;Küche Heizung Vorlauftemperatur;9.001;;;;
+7/2/187;Küche Heizung Oberflächentemperatur Kühlen;9.001;;;;
+7/2/188;Küche Heizung Diagnosestatus;16.001;;;;
+7/2/189;Küche Heizung Fensterkontakt;1.019;;;;
+7/2/190;Küche Heizung Heizen sperren;1.003;;;;
+7/2/191;Küche Heizung Kühlen sperren;1.003;;;;
+7/2/192;Küche Heizung Zwangsstellung;1.005;;;;
+7/2/193;Küche Heizung Minimaler Stellwert;5.001;;;;
+7/2/194;Küche Heizung Maximaler Stellwert;5.001;;;;
+7/2/195;Küche Heizung Referenzwert;9.004;;;;
+7/2/196;Küche Heizung RM Referenzwert;1.011;;;;
+7/2/197;Küche Heizung Referenzwert sperren;1.003;;;;
+7/2/198;Küche Heizung Reserve;;;;;
+7/2/199;Küche Heizung Reserve;;;;;
+7/2/200;Esszimmer Heizung Control value >0% send status;1.011;;;;
+7/2/201;Esszimmer Heizung Control value Heating send status;5.001;;;;
+7/2/202;Esszimmer Heizung DPT_HVAC Mode: Send controller status;20.102;;;;
+7/2/203;Esszimmer Heizung Fault in case of main failure/ short circuit;1.005;;;;
+7/2/204;Esszimmer Heizung Manual setpoint shift (1= +/ 0 =-);1.007;;;;
+7/2/205;Esszimmer Heizung Manuel setpoint shift (2byte);9.002;;;;
+7/2/206;Esszimmer Heizung Mode Selection;20.102;;;;
+7/2/207;Esszimmer Heizung Present Setpoint;9.001;;;;
+7/2/208;Esszimmer Heizung Temperatur Eingang;9.001;;;;
+7/2/209;Esszimmer Heizung Send current setpoint;9.001;;;;
+7/2/210;Esszimmer Heizung Switch Comfort Operating Mode;1.001;;;;
+7/2/211;Esszimmer Heizung Switch Frost protection mode;1.001;;;;
+7/2/212;Esszimmer Heizung Switch Night Operating Mode;1.001;;;;
+7/2/213;Esszimmer Heizung Send Valve Status;1.011;;;;
+7/2/214;Esszimmer Heizung Sollwert Komfort;9.001;;;;
+7/2/215;Esszimmer Heizung Sollwert Standby;9.001;;;;
+7/2/216;Esszimmer Heizung Sollwert Nacht;9.001;;;;
+7/2/217;Esszimmer Heizung Sollwert Frostschutz;9.001;;;;
+7/2/218;Esszimmer Heizung Kombi-Sollwerte Kühlen;275.100;;;;
+7/2/219;Esszimmer Heizung RM Sollwertverschiebung;9.002;;;;
+7/2/220;Esszimmer Heizung RM Stellwert Kühlen;5.001;;;;
+7/2/221;Esszimmer Heizung Zusatzstufe Heizen;1.001;;;;
+7/2/222;Esszimmer Heizung Komfortverlängerung;1.010;;;;
+7/2/223;Esszimmer Heizung RM Regler kombiniert;22.103;;;;
+7/2/224;Esszimmer Heizung Frostalarm;1.005;;;;
+7/2/225;Esszimmer Heizung Hitzealarm;1.005;;;;
+7/2/226;Esszimmer Heizung Vorlauftemperatur;9.001;;;;
+7/2/227;Esszimmer Heizung Oberflächentemperatur Kühlen;9.001;;;;
+7/2/228;Esszimmer Heizung Diagnosestatus;16.001;;;;
+7/2/229;Esszimmer Heizung Fensterkontakt;1.019;;;;
+7/2/230;Esszimmer Heizung Heizen sperren;1.003;;;;
+7/2/231;Esszimmer Heizung Kühlen sperren;1.003;;;;
+7/2/232;Esszimmer Heizung Zwangsstellung;1.005;;;;
+7/2/233;Esszimmer Heizung Minimaler Stellwert;5.001;;;;
+7/2/234;Esszimmer Heizung Maximaler Stellwert;5.001;;;;
+7/2/235;Esszimmer Heizung Referenzwert;9.004;;;;
+7/2/236;Esszimmer Heizung RM Referenzwert;1.011;;;;
+7/2/237;Esszimmer Heizung Referenzwert sperren;1.003;;;;
+7/2/238;Esszimmer Heizung Reserve;;;;;
+7/2/239;Esszimmer Heizung Reserve;;;;;
+7/3/0;Treppe TS Temperatur;;7/3/0;Treppe TS Temperatur;;
+7/3/1;Treppe TS Relative Luftfeuchte;;7/3/1;Treppe TS Relative Luftfeuchte;;
+7/3/5;Kind 1 TS Temperatur;;7/3/5;Kind 1 TS Temperatur;;
+7/3/6;Kind 1 TS Relative Luftfeuchte;;7/3/6;Kind 1 TS Relative Luftfeuchte;;
+7/3/10;Kind 2 TS Temperatur;;7/3/10;Kind 2 TS Temperatur;;
+7/3/11;Kind 2 TS Relative Luftfeuchte;;7/3/11;Kind 2 TS Relative Luftfeuchte;;
+7/3/15;Schlafzimmer TS Temperatur;;7/3/15;Schlafzimmer TS Temperatur;;
+7/3/16;Schlafzimmer TS Relative Luftfeuchte;;7/3/16;Schlafzimmer TS Relative Luftfeuchte;;
+7/3/20;Bad TS Temperatur;;7/3/20;Bad TS Temperatur;;
+7/3/21;Bad TS Relative Luftfeuchte;;7/3/21;Bad TS Relative Luftfeuchte;;
+7/3/25;WC TS Temperatur;;7/3/25;WC TS Temperatur;;
+7/3/26;WC TS Relative Luftfeuchte;;7/3/26;WC TS Relative Luftfeuchte;;
+7/3/40;WC OG Control value >0% send status;1.011;7/3/30;WC OG Control value >0% send status;;
+7/3/41;WC OG Control value Heating send status;5.001;7/3/31;WC OG Control value Heating send status;;
+7/3/42;WC OG DPT_HVAC Mode: Send controller status;20.102;7/3/32;WC OG DPT_HVAC Mode: Send controller status;;
+7/3/43;WC OG Fault in case of main failure/ short circuit;1.005;7/3/33;WC OG Faul in case of main failure/ short circuit;;
+7/3/44;WC OG Manual setpoint shift (1= +/ 0 =-);1.007;7/3/34;WC OG Manual setpoint shift (1= +/ 0 =-);;
+7/3/45;WC OG Manuel setpoint shift (2byte);9.002;7/3/35;WC OG Manuel setpoint shift (2byte);;
+7/3/46;WC OG Mode Selection;20.102;7/3/36;WC OG Mode Selection;;
+7/3/47;WC OG Present Setpoint;9.001;7/3/37;WC OG Present Setpoint;;
+7/3/48;WC OG Temperatur Eingang;9.001;;;;
+7/3/49;WC OG Send current setpoint;9.001;7/3/39;WC OG Send current setpoint;;
+7/3/50;WC OG Switch Comfort Operating Mode;1.001;7/3/40;WC OG Swicht Compfort Operating Mode;;
+7/3/51;WC OG Switch Frost protection mode;1.001;7/3/41;WC OG Swich Frost potection mode;;
+7/3/52;WC OG Switch Night Operating Mode;1.001;7/3/42;WC OG Swtich Night Operating Mode;;
+7/3/53;WC OG Send Valve Status;1.011;;;;
+7/3/54;WC OG Sollwert Komfort;9.001;;;;
+7/3/55;WC OG Sollwert Standby;9.001;;;;
+7/3/56;WC OG Sollwert Nacht;9.001;;;;
+7/3/57;WC OG Sollwert Frostschutz;9.001;;;;
+7/3/58;WC OG Kombi-Sollwerte Kühlen;275.100;;;;
+7/3/59;WC OG RM Sollwertverschiebung;9.002;;;;
+7/3/60;WC OG RM Stellwert Kühlen;5.001;;;;
+7/3/61;WC OG Zusatzstufe Heizen;1.001;;;;
+7/3/62;WC OG Komfortverlängerung;1.010;;;;
+7/3/63;WC OG RM Regler kombiniert;22.103;;;;
+7/3/64;WC OG Frostalarm;1.005;;;;
+7/3/65;WC OG Hitzealarm;1.005;;;;
+7/3/66;WC OG Vorlauftemperatur;9.001;;;;
+7/3/67;WC OG Oberflächentemperatur Kühlen;9.001;;;;
+7/3/68;WC OG Diagnosestatus;16.001;;;;
+7/3/69;WC OG Fensterkontakt;1.019;;;;
+7/3/70;WC OG Heizen sperren;1.003;;;;
+7/3/71;WC OG Kühlen sperren;1.003;;;;
+7/3/72;WC OG Zwangsstellung;1.005;;;;
+7/3/73;WC OG Minimaler Stellwert;5.001;;;;
+7/3/74;WC OG Maximaler Stellwert;5.001;;;;
+7/3/75;WC OG Referenzwert;9.004;;;;
+7/3/76;WC OG RM Referenzwert;1.011;;;;
+7/3/77;WC OG Referenzwert sperren;1.003;;;;
+7/3/78;WC OG Reserve;;;;;
+7/3/79;WC OG Reserve;;;;;
+7/3/80;Guest Control value >0% send status;1.011;7/3/45;Guest Control value >0% send status;;
+7/3/81;Guest Control value Heating send status;5.001;7/3/46;Guest Control value Heating send status;;
+7/3/82;Guest DPT_HVAC Mode: Send controller status;20.102;7/3/47;Guest DPT_HVAC Mode: Send controller status;;
+7/3/83;Guest Fault in case of main failure/ short circuit;1.005;7/3/48;Guest Fault in case of main failure/ short circuit;;
+7/3/84;Guest Manual setpoint shift (1= +/ 0 =-);1.007;7/3/49;Guest Manual setpoint shift (1= +/ 0 =-);;
+7/3/85;Guest Manuel setpoint shift (2byte);9.002;7/3/50;Guest Manuel setpoint shift (2byte);;
+7/3/86;Guest Mode Selection;20.102;7/3/51;Guest Mode Selection;;
+7/3/87;Guest Present Setpoint;9.001;7/3/52;Guest Present Setpoint;;
+7/3/88;Guest Temperatur Eingang;9.001;;;;
+7/3/89;Guest Send current setpoint;9.001;7/3/54;Guest Send current setpoint;;
+7/3/90;Guest Switch Comfort Operating Mode;1.001;7/3/55;Guest Switch Comfort Operating Mode;;
+7/3/91;Guest Switch Frost protection mode;1.001;7/3/56;Guest Switch Frost protection mode;;
+7/3/92;Guest Switch Night Operating Mode;1.001;7/3/57;Guest Switch Night Operating Mode;;
+7/3/93;Guest Send Valve Status;1.011;;;;
+7/3/94;Guest Sollwert Komfort;9.001;;;;
+7/3/95;Guest Sollwert Standby;9.001;;;;
+7/3/96;Guest Sollwert Nacht;9.001;;;;
+7/3/97;Guest Sollwert Frostschutz;9.001;;;;
+7/3/98;Guest Kombi-Sollwerte Kühlen;275.100;;;;
+7/3/99;Guest RM Sollwertverschiebung;9.002;;;;
+7/3/100;Guest RM Stellwert Kühlen;5.001;;;;
+7/3/101;Guest Zusatzstufe Heizen;1.001;;;;
+7/3/102;Guest Komfortverlängerung;1.010;;;;
+7/3/103;Guest RM Regler kombiniert;22.103;;;;
+7/3/104;Guest Frostalarm;1.005;;;;
+7/3/105;Guest Hitzealarm;1.005;;;;
+7/3/106;Guest Vorlauftemperatur;9.001;;;;
+7/3/107;Guest Oberflächentemperatur Kühlen;9.001;;;;
+7/3/108;Guest Diagnosestatus;16.001;;;;
+7/3/109;Guest Fensterkontakt;1.019;;;;
+7/3/110;Guest Heizen sperren;1.003;;;;
+7/3/111;Guest Kühlen sperren;1.003;;;;
+7/3/112;Guest Zwangsstellung;1.005;;;;
+7/3/113;Guest Minimaler Stellwert;5.001;;;;
+7/3/114;Guest Maximaler Stellwert;5.001;;;;
+7/3/115;Guest Referenzwert;9.004;;;;
+7/3/116;Guest RM Referenzwert;1.011;;;;
+7/3/117;Guest Referenzwert sperren;1.003;;;;
+7/3/118;Guest Reserve;;;;;
+7/3/119;Guest Reserve;;;;;
+7/3/120;Office Control value >0% send status;1.011;7/3/60;Office Control value >0% send status;;
+7/3/121;Office Control value Heating send status;5.001;7/3/61;Office Control value Heating send status;;
+7/3/122;Office DPT_HVAC Mode: Send controller status;20.102;7/3/62;Office DPT_HVAC Mode: Send controller status;;
+7/3/123;Office Fault in case of main failure/ short circuit;1.005;7/3/63;Office Fault in case of main failure/ short circuit;;
+7/3/124;Office Manual setpoint shift (1= +/ 0 =-);1.007;7/3/64;Office Manual setpoint shift (1= +/ 0 =-);;
+7/3/125;Office Manuel setpoint shift (2byte);9.002;7/3/65;Office Manuel setpoint shift (2byte);;
+7/3/126;Office Mode Selection;20.102;7/3/66;Office Mode Selection;;
+7/3/127;Office Present Setpoint;9.001;7/3/67;Office Present Setpoint;;
+7/3/128;Office Temperatur Eingang;9.001;;;;
+7/3/129;Office Send current setpoint;9.001;7/3/69;Office Send current setpoint;;
+7/3/130;Office Switch Comfort Operating Mode;1.001;7/3/70;Office Switch Comfort Operating Mode;;
+7/3/131;Office Switch Frost protection mode;1.001;7/3/71;Office Switch Frost protection mode;;
+7/3/132;Office Switch Night Operating Mode;1.001;7/3/72;Office Switch Night Operating Mode;;
+7/3/133;Office Send Valve Status;1.011;;;;
+7/3/134;Office Sollwert Komfort;9.001;;;;
+7/3/135;Office Sollwert Standby;9.001;;;;
+7/3/136;Office Sollwert Nacht;9.001;;;;
+7/3/137;Office Sollwert Frostschutz;9.001;;;;
+7/3/138;Office Kombi-Sollwerte Kühlen;275.100;;;;
+7/3/139;Office RM Sollwertverschiebung;9.002;;;;
+7/3/140;Office RM Stellwert Kühlen;5.001;;;;
+7/3/141;Office Zusatzstufe Heizen;1.001;;;;
+7/3/142;Office Komfortverlängerung;1.010;;;;
+7/3/143;Office RM Regler kombiniert;22.103;;;;
+7/3/144;Office Frostalarm;1.005;;;;
+7/3/145;Office Hitzealarm;1.005;;;;
+7/3/146;Office Vorlauftemperatur;9.001;;;;
+7/3/147;Office Oberflächentemperatur Kühlen;9.001;;;;
+7/3/148;Office Diagnosestatus;16.001;;;;
+7/3/149;Office Fensterkontakt;1.019;;;;
+7/3/150;Office Heizen sperren;1.003;;;;
+7/3/151;Office Kühlen sperren;1.003;;;;
+7/3/152;Office Zwangsstellung;1.005;;;;
+7/3/153;Office Minimaler Stellwert;5.001;;;;
+7/3/154;Office Maximaler Stellwert;5.001;;;;
+7/3/155;Office Referenzwert;9.004;;;;
+7/3/156;Office RM Referenzwert;1.011;;;;
+7/3/157;Office Referenzwert sperren;1.003;;;;
+7/3/158;Office Reserve;;;;;
+7/3/159;Office Reserve;;;;;
+7/3/160;Schlafzimmer Control value >0% send status;1.011;7/3/75;Schlafzimmer Control value >0% send status;;
+7/3/161;Schlafzimmer Control value Heating send status;5.001;7/3/76;Schlafzimmer Control value Heating send status;;
+7/3/162;Schlafzimmer DPT_HVAC Mode: Send controller status;20.102;7/3/77;Schlafzimmer DPT_HVAC Mode: Send controller status;;
+7/3/163;Schlafzimmer Fault in case of main failure/ short circuit;1.005;7/3/78;Schlafzimmer Fault in case of main failure/ short circuit;;
+7/3/164;Schlafzimmer Manual setpoint shift (1= +/ 0 =-);1.007;7/3/79;Schlafzimmer Manual setpoint shift (1= +/ 0 =-);;
+7/3/165;Schlafzimmer Manuel setpoint shift (2byte);9.002;7/3/80;Schlafzimmer Manuel setpoint shift (2byte);;
+7/3/166;Schlafzimmer Mode Selection;20.102;7/3/81;Schlafzimmer Mode Selection;;
+7/3/167;Schlafzimmer Present Setpoint;9.001;7/3/82;Schlafzimmer Present Setpoint;;
+7/3/168;Schlafzimmer Temperatur Eingang;9.001;;;;
+7/3/169;Schlafzimmer Send current setpoint;9.001;7/3/84;Schlafzimmer Send current setpoint;;
+7/3/170;Schlafzimmer Switch Comfort Operating Mode;1.001;7/3/85;Schlafzimmer Switch Comfort Operating Mode;;
+7/3/171;Schlafzimmer Switch Frost protection mode;1.001;7/3/86;Schlafzimmer Switch Frost protection mode;;
+7/3/172;Schlafzimmer Switch Night Operating Mode;1.001;7/3/87;Schlafzimmer Switch Night Operating Mode;;
+7/3/173;Schlafzimmer Send Valve Status;1.011;;;;
+7/3/174;Schlafzimmer Sollwert Komfort;9.001;;;;
+7/3/175;Schlafzimmer Sollwert Standby;9.001;;;;
+7/3/176;Schlafzimmer Sollwert Nacht;9.001;;;;
+7/3/177;Schlafzimmer Sollwert Frostschutz;9.001;;;;
+7/3/178;Schlafzimmer Kombi-Sollwerte Kühlen;275.100;;;;
+7/3/179;Schlafzimmer RM Sollwertverschiebung;9.002;;;;
+7/3/180;Schlafzimmer RM Stellwert Kühlen;5.001;;;;
+7/3/181;Schlafzimmer Zusatzstufe Heizen;1.001;;;;
+7/3/182;Schlafzimmer Komfortverlängerung;1.010;;;;
+7/3/183;Schlafzimmer RM Regler kombiniert;22.103;;;;
+7/3/184;Schlafzimmer Frostalarm;1.005;;;;
+7/3/185;Schlafzimmer Hitzealarm;1.005;;;;
+7/3/186;Schlafzimmer Vorlauftemperatur;9.001;;;;
+7/3/187;Schlafzimmer Oberflächentemperatur Kühlen;9.001;;;;
+7/3/188;Schlafzimmer Diagnosestatus;16.001;;;;
+7/3/189;Schlafzimmer Fensterkontakt;1.019;;;;
+7/3/190;Schlafzimmer Heizen sperren;1.003;;;;
+7/3/191;Schlafzimmer Kühlen sperren;1.003;;;;
+7/3/192;Schlafzimmer Zwangsstellung;1.005;;;;
+7/3/193;Schlafzimmer Minimaler Stellwert;5.001;;;;
+7/3/194;Schlafzimmer Maximaler Stellwert;5.001;;;;
+7/3/195;Schlafzimmer Referenzwert;9.004;;;;
+7/3/196;Schlafzimmer RM Referenzwert;1.011;;;;
+7/3/197;Schlafzimmer Referenzwert sperren;1.003;;;;
+7/3/198;Schlafzimmer Reserve;;;;;
+7/3/199;Schlafzimmer Reserve;;;;;
+7/3/200;Badezimmer Control value >0% send status;1.011;7/3/90;Badezimmer Control value >0% send status;;
+7/3/201;Badezimmer Control value Heating send status;5.001;7/3/91;Badezimmer Control value Heating send status;;
+7/3/202;Badezimmer DPT_HVAC Mode: Send controller status;20.102;7/3/92;Badezimmer DPT_HVAC Mode: Send controller status;;
+7/3/203;Badezimmer Fault in case of main failure/ short circuit;1.005;7/3/93;Badezimmer Fault in case of main failure/ short circuit;;
+7/3/204;Badezimmer Manual setpoint shift (1= +/ 0 =-);1.007;7/3/94;Badezimmer Manual setpoint shift (1= +/ 0 =-);;
+7/3/205;Badezimmer Manuel setpoint shift (2byte);9.002;7/3/95;Badezimmer Manuel setpoint shift (2byte);;
+7/3/206;Badezimmer Mode Selection;20.102;7/3/96;Badezimmer Mode Selection;;
+7/3/207;Badezimmer Present Setpoint;9.001;7/3/97;Badezimmer Present Setpoint;;
+7/3/208;Badezimmer Temperatur Eingang;9.001;;;;
+7/3/209;Badezimmer Send current setpoint;9.001;7/3/99;Badezimmer Send current setpoint;;
+7/3/210;Badezimmer Switch Comfort Operating Mode;1.001;7/3/100;Badezimmer Switch Comfort Operating Mode;;
+7/3/211;Badezimmer Switch Frost protection mode;1.001;7/3/101;Badezimmer Switch Frost protection mode;;
+7/3/212;Badezimmer Switch Night Operating Mode;1.001;7/3/102;Badezimmer Switch Night Operating Mode;;
+7/3/213;Badezimmer Send Valve Status;1.011;;;;
+7/3/214;Badezimmer Sollwert Komfort;9.001;;;;
+7/3/215;Badezimmer Sollwert Standby;9.001;;;;
+7/3/216;Badezimmer Sollwert Nacht;9.001;;;;
+7/3/217;Badezimmer Sollwert Frostschutz;9.001;;;;
+7/3/218;Badezimmer Kombi-Sollwerte Kühlen;275.100;;;;
+7/3/219;Badezimmer RM Sollwertverschiebung;9.002;;;;
+7/3/220;Badezimmer RM Stellwert Kühlen;5.001;;;;
+7/3/221;Badezimmer Zusatzstufe Heizen;1.001;;;;
+7/3/222;Badezimmer Komfortverlängerung;1.010;;;;
+7/3/223;Badezimmer RM Regler kombiniert;22.103;;;;
+7/3/224;Badezimmer Frostalarm;1.005;;;;
+7/3/225;Badezimmer Hitzealarm;1.005;;;;
+7/3/226;Badezimmer Vorlauftemperatur;9.001;;;;
+7/3/227;Badezimmer Oberflächentemperatur Kühlen;9.001;;;;
+7/3/228;Badezimmer Diagnosestatus;16.001;;;;
+7/3/229;Badezimmer Fensterkontakt;1.019;;;;
+7/3/230;Badezimmer Heizen sperren;1.003;;;;
+7/3/231;Badezimmer Kühlen sperren;1.003;;;;
+7/3/232;Badezimmer Zwangsstellung;1.005;;;;
+7/3/233;Badezimmer Minimaler Stellwert;5.001;;;;
+7/3/234;Badezimmer Maximaler Stellwert;5.001;;;;
+7/3/235;Badezimmer Referenzwert;9.004;;;;
+7/3/236;Badezimmer RM Referenzwert;1.011;;;;
+7/3/237;Badezimmer Referenzwert sperren;1.003;;;;
+7/3/238;Badezimmer Reserve;;;;;
+7/3/239;Badezimmer Reserve;;;;;
+7/6/0;Schlafzimmer Kreis 2 Control value >0% send status;1.011;;;;
+7/6/1;Schlafzimmer Kreis 2 Control value Heating send status;5.001;;;;
+7/6/2;Schlafzimmer Kreis 2 DPT_HVAC Mode: Send controller status;20.102;;;;
+7/6/3;Schlafzimmer Kreis 2 Fault in case of main failure/ short circuit;1.005;;;;
+7/6/4;Schlafzimmer Kreis 2 Manual setpoint shift (1= +/ 0 =-);1.007;;;;
+7/6/5;Schlafzimmer Kreis 2 Manuel setpoint shift (2byte);9.002;;;;
+7/6/6;Schlafzimmer Kreis 2 Mode Selection;20.102;;;;
+7/6/7;Schlafzimmer Kreis 2 Present Setpoint;9.001;;;;
+7/6/8;Schlafzimmer Kreis 2 Temperatur Eingang;9.001;;;;
+7/6/9;Schlafzimmer Kreis 2 Send current setpoint;9.001;;;;
+7/6/10;Schlafzimmer Kreis 2 Switch Comfort Operating Mode;1.001;;;;
+7/6/11;Schlafzimmer Kreis 2 Switch Frost protection mode;1.001;;;;
+7/6/12;Schlafzimmer Kreis 2 Switch Night Operating Mode;1.001;;;;
+7/6/13;Schlafzimmer Kreis 2 Send Valve Status;1.011;7/3/88;Schlafzimmer Kreis 2: Send Valve Status;;
+7/6/14;Schlafzimmer Kreis 2 Sollwert Komfort;9.001;;;;
+7/6/15;Schlafzimmer Kreis 2 Sollwert Standby;9.001;;;;
+7/6/16;Schlafzimmer Kreis 2 Sollwert Nacht;9.001;;;;
+7/6/17;Schlafzimmer Kreis 2 Sollwert Frostschutz;9.001;;;;
+7/6/18;Schlafzimmer Kreis 2 Kombi-Sollwerte Kühlen;275.100;;;;
+7/6/19;Schlafzimmer Kreis 2 RM Sollwertverschiebung;9.002;;;;
+7/6/20;Schlafzimmer Kreis 2 RM Stellwert Kühlen;5.001;;;;
+7/6/21;Schlafzimmer Kreis 2 Zusatzstufe Heizen;1.001;;;;
+7/6/22;Schlafzimmer Kreis 2 Komfortverlängerung;1.010;;;;
+7/6/23;Schlafzimmer Kreis 2 RM Regler kombiniert;22.103;;;;
+7/6/24;Schlafzimmer Kreis 2 Frostalarm;1.005;;;;
+7/6/25;Schlafzimmer Kreis 2 Hitzealarm;1.005;;;;
+7/6/26;Schlafzimmer Kreis 2 Vorlauftemperatur;9.001;;;;
+7/6/27;Schlafzimmer Kreis 2 Oberflächentemperatur Kühlen;9.001;;;;
+7/6/28;Schlafzimmer Kreis 2 Diagnosestatus;16.001;;;;
+7/6/29;Schlafzimmer Kreis 2 Fensterkontakt;1.019;;;;
+7/6/30;Schlafzimmer Kreis 2 Heizen sperren;1.003;;;;
+7/6/31;Schlafzimmer Kreis 2 Kühlen sperren;1.003;;;;
+7/6/32;Schlafzimmer Kreis 2 Zwangsstellung;1.005;;;;
+7/6/33;Schlafzimmer Kreis 2 Minimaler Stellwert;5.001;;;;
+7/6/34;Schlafzimmer Kreis 2 Maximaler Stellwert;5.001;;;;
+7/6/35;Schlafzimmer Kreis 2 Referenzwert;9.004;;;;
+7/6/36;Schlafzimmer Kreis 2 RM Referenzwert;1.011;;;;
+7/6/37;Schlafzimmer Kreis 2 Referenzwert sperren;1.003;;;;
+7/6/38;Schlafzimmer Kreis 2 Reserve;;;;;
+7/6/39;Schlafzimmer Kreis 2 Reserve;;;;;
+7/7/0;Wohnzimmer Heizung Control value >0% send status;1.011;;;;
+7/7/1;Wohnzimmer Heizung Control value Heating send status;5.001;;;;
+7/7/2;Wohnzimmer Heizung DPT_HVAC Mode: Send controller status;20.102;;;;
+7/7/3;Wohnzimmer Heizung Fault in case of main failure/ short circuit;1.005;;;;
+7/7/4;Wohnzimmer Heizung Manual setpoint shift (1= +/ 0 =-);1.007;;;;
+7/7/5;Wohnzimmer Heizung Manuel setpoint shift (2byte);9.002;;;;
+7/7/6;Wohnzimmer Heizung Mode Selection;20.102;;;;
+7/7/7;Wohnzimmer Heizung Present Setpoint;9.001;;;;
+7/7/8;Wohnzimmer Heizung Temperatur Eingang;9.001;;;;
+7/7/9;Wohnzimmer Heizung Send current setpoint;9.001;;;;
+7/7/10;Wohnzimmer Heizung Switch Comfort Operating Mode;1.001;;;;
+7/7/11;Wohnzimmer Heizung Switch Frost protection mode;1.001;;;;
+7/7/12;Wohnzimmer Heizung Switch Night Operating Mode;1.001;;;;
+7/7/13;Wohnzimmer Heizung Send Valve Status;1.011;;;;
+7/7/14;Wohnzimmer Heizung Sollwert Komfort;9.001;;;;
+7/7/15;Wohnzimmer Heizung Sollwert Standby;9.001;;;;
+7/7/16;Wohnzimmer Heizung Sollwert Nacht;9.001;;;;
+7/7/17;Wohnzimmer Heizung Sollwert Frostschutz;9.001;;;;
+7/7/18;Wohnzimmer Heizung Kombi-Sollwerte Kühlen;275.100;;;;
+7/7/19;Wohnzimmer Heizung RM Sollwertverschiebung;9.002;;;;
+7/7/20;Wohnzimmer Heizung RM Stellwert Kühlen;5.001;;;;
+7/7/21;Wohnzimmer Heizung Zusatzstufe Heizen;1.001;;;;
+7/7/22;Wohnzimmer Heizung Komfortverlängerung;1.010;;;;
+7/7/23;Wohnzimmer Heizung RM Regler kombiniert;22.103;;;;
+7/7/24;Wohnzimmer Heizung Frostalarm;1.005;;;;
+7/7/25;Wohnzimmer Heizung Hitzealarm;1.005;;;;
+7/7/26;Wohnzimmer Heizung Vorlauftemperatur;9.001;;;;
+7/7/27;Wohnzimmer Heizung Oberflächentemperatur Kühlen;9.001;;;;
+7/7/28;Wohnzimmer Heizung Diagnosestatus;16.001;;;;
+7/7/29;Wohnzimmer Heizung Fensterkontakt;1.019;;;;
+7/7/30;Wohnzimmer Heizung Heizen sperren;1.003;;;;
+7/7/31;Wohnzimmer Heizung Kühlen sperren;1.003;;;;
+7/7/32;Wohnzimmer Heizung Zwangsstellung;1.005;;;;
+7/7/33;Wohnzimmer Heizung Minimaler Stellwert;5.001;;;;
+7/7/34;Wohnzimmer Heizung Maximaler Stellwert;5.001;;;;
+7/7/35;Wohnzimmer Heizung Referenzwert;9.004;;;;
+7/7/36;Wohnzimmer Heizung RM Referenzwert;1.011;;;;
+7/7/37;Wohnzimmer Heizung Referenzwert sperren;1.003;;;;
+7/7/38;Wohnzimmer Heizung Reserve;;;;;
+7/7/39;Wohnzimmer Heizung Reserve;;;;;
+7/7/40;Gang Heizung Control value >0% send status;1.011;;;;
+7/7/41;Gang Heizung Control value Heating send status;5.001;;;;
+7/7/42;Gang Heizung DPT_HVAC Mode: Send controller status;20.102;;;;
+7/7/43;Gang Heizung Fault in case of main failure/ short circuit;1.005;;;;
+7/7/44;Gang Heizung Manual setpoint shift (1= +/ 0 =-);1.007;;;;
+7/7/45;Gang Heizung Manuel setpoint shift (2byte);9.002;;;;
+7/7/46;Gang Heizung Mode Selection;20.102;;;;
+7/7/47;Gang Heizung Present Setpoint;9.001;;;;
+7/7/48;Gang Heizung Temperatur Eingang;9.001;;;;
+7/7/49;Gang Heizung Send current setpoint;9.001;;;;
+7/7/50;Gang Heizung Switch Comfort Operating Mode;1.001;;;;
+7/7/51;Gang Heizung Switch Frost protection mode;1.001;;;;
+7/7/52;Gang Heizung Switch Night Operating Mode;1.001;;;;
+7/7/53;Gang Heizung Send Valve Status;1.011;;;;
+7/7/54;Gang Heizung Sollwert Komfort;9.001;;;;
+7/7/55;Gang Heizung Sollwert Standby;9.001;;;;
+7/7/56;Gang Heizung Sollwert Nacht;9.001;;;;
+7/7/57;Gang Heizung Sollwert Frostschutz;9.001;;;;
+7/7/58;Gang Heizung Kombi-Sollwerte Kühlen;275.100;;;;
+7/7/59;Gang Heizung RM Sollwertverschiebung;9.002;;;;
+7/7/60;Gang Heizung RM Stellwert Kühlen;5.001;;;;
+7/7/61;Gang Heizung Zusatzstufe Heizen;1.001;;;;
+7/7/62;Gang Heizung Komfortverlängerung;1.010;;;;
+7/7/63;Gang Heizung RM Regler kombiniert;22.103;;;;
+7/7/64;Gang Heizung Frostalarm;1.005;;;;
+7/7/65;Gang Heizung Hitzealarm;1.005;;;;
+7/7/66;Gang Heizung Vorlauftemperatur;9.001;;;;
+7/7/67;Gang Heizung Oberflächentemperatur Kühlen;9.001;;;;
+7/7/68;Gang Heizung Diagnosestatus;16.001;;;;
+7/7/69;Gang Heizung Fensterkontakt;1.019;;;;
+7/7/70;Gang Heizung Heizen sperren;1.003;;;;
+7/7/71;Gang Heizung Kühlen sperren;1.003;;;;
+7/7/72;Gang Heizung Zwangsstellung;1.005;;;;
+7/7/73;Gang Heizung Minimaler Stellwert;5.001;;;;
+7/7/74;Gang Heizung Maximaler Stellwert;5.001;;;;
+7/7/75;Gang Heizung Referenzwert;9.004;;;;
+7/7/76;Gang Heizung RM Referenzwert;1.011;;;;
+7/7/77;Gang Heizung Referenzwert sperren;1.003;;;;
+7/7/78;Gang Heizung Reserve;;;;;
+7/7/79;Gang Heizung Reserve;;;;;
+8/0/0;Uhr Uhrzeit;;8/0/0;Uhr Uhrzeit;;
+8/0/1;Uhr Datum;;8/0/1;Uhr Datum;;
+8/0/2;Uhr Datum/Uhrzeit;;8/0/2;Uhr Datum/Uhrzeit;;
+8/0/3;Uhr Tag/Nacht;;8/0/3;Uhr Tag/Nacht;;
+8/4/0;Wetter Tag/Nacht;;8/4/0;Wetter Tag/Nacht;;
+8/4/1;Wetter Dämmerungswert;;8/4/1;Wetter Dämmerungswert;;
+8/4/2;Wetter Helligkeit Nord;;8/4/2;Wetter Helligkeit Nord;;
+8/4/3;Wetter Helligkeit Süd;;8/4/3;Wetter Helligkeit Süd;;
+8/4/4;Wetter Helligkeit West;;8/4/4;Wetter Helligkeit West;;
+8/4/5;Wetter Helligkeit Nord Lock;;8/4/5;Wetter Helligkeit Nord Lock;;
+8/4/6;Wetter Helligkeit Süd Lock;;8/4/6;Wetter Helligkeit Süd Lock;;
+8/4/7;Wetter Helligkeit West Lock;;8/4/7;Wetter Helligkeit West Lock;;
+8/4/9;Wetter Wind;;8/4/9;Wetter Wind;;
+8/4/10;Wetter Wind  Schwellwert 1;;8/4/10;Wetter Wind  Schwellwert 1;;
+8/4/11;Wetter Wind Schwellwert 2;;8/4/11;Wetter Wind Schwellwert 2;;
+8/4/12;Wetter Helligkeit Nord Schwellenwert 1;;8/4/12;Wetter Helligkeit Nord Schwellenwert 1;;
+8/4/13;Wetter Helligkeit West Schwellenwert 1;;8/4/13;Wetter Helligkeit West Schwellenwert 1;;
+8/4/14;Wetter Helligkeit Süd Schwellenwert 1;;8/4/14;Wetter Helligkeit Süd Schwellenwert 1;;
+8/4/15;Wetter Temperatur Schwellenwert 1;;8/4/15;Wetter Temperatur Schwellenwert 1;;
+8/4/16;Wetter Temperatur Schwellenwert 2;;8/4/16;Wetter Temperatur Schwellenwert 2;;
+8/4/19;Wetter Temperatur;;8/4/19;Wetter Temperatur;;
+8/4/30;Wetter Regen;;8/4/30;Wetter Regen;;
+8/4/31;Wetter In Betrieb;;8/4/31;Wetter In Betrieb;;
+8/4/32;Wetter Heizung;;8/4/32;Wetter Heizung;;
+8/4/40;Wetter Nord Schwellenwert 2;1.001;;;1.1.10;36
+8/4/41;Wetter Nord Schwelle 1 Obergrenze;9.004;;;1.1.10;37
+8/4/42;Wetter Nord Schwelle 1 Untergrenze;9.004;;;1.1.10;38
+8/4/43;Wetter Nord Fassade Automatik 1;;;;1.1.10;40
+8/4/44;Wetter Nord Fassade Automatik 2;;;;1.1.10;41
+8/4/45;Wetter Nord Fassade Sperren;1.003;;;1.1.10;42
+8/4/46;Wetter Nord Fassade Teach-in Position 1;1.001;;;1.1.10;43
+8/4/47;Wetter Nord Fassade Teach-in Position 2;1.001;;;1.1.10;44
+8/4/48;Wetter Nord Fassade RM Behang;5.001;;;1.1.10;45
+8/4/49;Wetter Nord Fassade RM Lamellen;5.001;;;1.1.10;46
+8/4/50;Wetter Nord Fassade externe Temperatur;9.001;;;1.1.10;47
+8/4/51;Wetter Reserve;;;;1.1.10;
+8/4/52;Wetter Reserve;;;;1.1.10;
+8/4/53;Wetter Reserve;;;;1.1.10;
+8/4/54;Wetter Reserve;;;;1.1.10;
+8/4/55;Wetter Reserve;;;;1.1.10;
+8/4/56;Wetter Reserve;;;;1.1.10;
+8/4/57;Wetter Reserve;;;;1.1.10;
+8/4/58;Wetter Reserve;;;;1.1.10;
+8/4/59;Wetter Reserve;;;;1.1.10;
+8/4/60;Wetter Süd Schwellenwert 2;1.001;;;1.1.10;2
+8/4/61;Wetter Süd Schwelle 1 Obergrenze;9.004;;;1.1.10;3
+8/4/62;Wetter Süd Schwelle 1 Untergrenze;9.004;;;1.1.10;4
+8/4/63;Wetter Süd Fassade Automatik 1;;;;1.1.10;6
+8/4/64;Wetter Süd Fassade Automatik 2;;;;1.1.10;7
+8/4/65;Wetter Süd Fassade Sperren;1.003;;;1.1.10;8
+8/4/66;Wetter Süd Fassade Teach-in Position 1;1.001;;;1.1.10;9
+8/4/67;Wetter Süd Fassade Teach-in Position 2;1.001;;;1.1.10;10
+8/4/68;Wetter Süd Fassade RM Behang;5.001;;;1.1.10;11
+8/4/69;Wetter Süd Fassade RM Lamellen;5.001;;;1.1.10;12
+8/4/70;Wetter Süd Fassade externe Temperatur;9.001;;;1.1.10;13
+8/4/71;Wetter Reserve;;;;1.1.10;
+8/4/72;Wetter Reserve;;;;1.1.10;
+8/4/73;Wetter Reserve;;;;1.1.10;
+8/4/74;Wetter Reserve;;;;1.1.10;
+8/4/75;Wetter Reserve;;;;1.1.10;
+8/4/76;Wetter Reserve;;;;1.1.10;
+8/4/77;Wetter Reserve;;;;1.1.10;
+8/4/78;Wetter Reserve;;;;1.1.10;
+8/4/79;Wetter Reserve;;;;1.1.10;
+8/4/80;Wetter West Schwellenwert 2;1.001;;;1.1.10;19
+8/4/81;Wetter West Schwelle 1 Obergrenze;9.004;;;1.1.10;20
+8/4/82;Wetter West Schwelle 1 Untergrenze;9.004;;;1.1.10;21
+8/4/83;Wetter West Fassade Automatik 1;;;;1.1.10;23
+8/4/84;Wetter West Fassade Automatik 2;;;;1.1.10;24
+8/4/85;Wetter West Fassade Sperren;1.003;;;1.1.10;25
+8/4/86;Wetter West Fassade Teach-in Position 1;1.001;;;1.1.10;26
+8/4/87;Wetter West Fassade Teach-in Position 2;1.001;;;1.1.10;27
+8/4/88;Wetter West Fassade RM Behang;5.001;;;1.1.10;28
+8/4/89;Wetter West Fassade RM Lamellen;5.001;;;1.1.10;29
+8/4/90;Wetter West Fassade externe Temperatur;9.001;;;1.1.10;30
+8/4/91;Wetter Reserve;;;;1.1.10;
+8/4/92;Wetter Reserve;;;;1.1.10;
+8/4/93;Wetter Reserve;;;;1.1.10;
+8/4/94;Wetter Reserve;;;;1.1.10;
+8/4/95;Wetter Reserve;;;;1.1.10;
+8/4/96;Wetter Reserve;;;;1.1.10;
+8/4/97;Wetter Reserve;;;;1.1.10;
+8/4/98;Wetter Reserve;;;;1.1.10;
+8/4/99;Wetter Reserve;;;;1.1.10;
+8/4/100;Wetter Dämmerung Jalousie Auf/Ab;1.008;;;1.1.10;59
+8/4/101;Wetter Dämmerung Jalousie Sperren;1.003;;;1.1.10;60
+8/4/102;Wetter Reserve;;;;1.1.10;
+8/4/103;Wetter Reserve;;;;1.1.10;
+8/4/104;Wetter Reserve;;;;1.1.10;
+8/4/105;Wetter Reserve;;;;1.1.10;
+8/4/106;Wetter Reserve;;;;1.1.10;
+8/4/107;Wetter Reserve;;;;1.1.10;
+8/4/108;Wetter Reserve;;;;1.1.10;
+8/4/109;Wetter Reserve;;;;1.1.10;
+8/4/110;Wetter Reserve;;;;1.1.10;
+8/4/111;Wetter Reserve;;;;1.1.10;
+8/4/112;Wetter Reserve;;;;1.1.10;
+8/4/113;Wetter Reserve;;;;1.1.10;
+8/4/114;Wetter Reserve;;;;1.1.10;
+8/4/115;Wetter Reserve;;;;1.1.10;
+8/4/116;Wetter Reserve;;;;1.1.10;
+8/4/117;Wetter Reserve;;;;1.1.10;
+8/4/118;Wetter Reserve;;;;1.1.10;
+8/4/119;Wetter Reserve;;;;1.1.10;
+8/5/0;Garage Auf/Zu;;8/5/0;Garage Auf/Zu;;
+8/5/1;Garage Offen/Geschlossen RM;;8/5/1;Garage Offen/Geschlossen RM;;
+9/1/0;Szene_Kochen;;9/1/0;Szene_Kochen;;
+9/1/1;Szene_TV;;9/1/1;Szene_TV;;
+9/1/2;Szene_Next;;9/1/2;Szene_Next;;
+9/1/3;Szene_Back;;9/1/3;Szene_Back;;
+9/1/4;Szene_Reset;;9/1/4;Szene_Reset;;
+9/1/5;Szene_Default;;9/1/5;Szene_Default;;
+9/1/6;Szene_Aktiv;;9/1/6;Szene_Aktiv;;
+10/2/0;Heizungsaktor;;10/2/0;Heizungsaktor;;

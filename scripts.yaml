@@ -589,11 +589,7 @@ messfahrt_alle:
     - delay: "00:00:03"
 
     - service: knx.send
-      data: { address: "4/1/38", payload: 1 }
-    - delay: "00:00:03"
-
-    - service: knx.send
-      data: { address: "4/1/58", payload: 1 }
+      data: { address: "4/1/48", payload: 1 }
     - delay: "00:00:03"
 
     - service: knx.send
@@ -601,11 +597,7 @@ messfahrt_alle:
     - delay: "00:00:03"
 
     - service: knx.send
-      data: { address: "4/1/98", payload: 1 }
-    - delay: "00:00:03"
-
-    - service: knx.send
-      data: { address: "4/1/118", payload: 1 }
+      data: { address: "4/1/108", payload: 1 }
     - delay: "00:00:03"
 
     - service: knx.send
@@ -613,15 +605,19 @@ messfahrt_alle:
     - delay: "00:00:03"
 
     - service: knx.send
+      data: { address: "4/1/168", payload: 1 }
+    - delay: "00:00:03"
+
+    - service: knx.send
+      data: { address: "4/1/198", payload: 1 }
+    - delay: "00:00:03"
+
+    - service: knx.send
       data: { address: "4/2/18", payload: 1 }
     - delay: "00:00:03"
 
     - service: knx.send
-      data: { address: "4/2/38", payload: 1 }
-    - delay: "00:00:03"
-
-    - service: knx.send
-      data: { address: "4/2/58", payload: 1 }
+      data: { address: "4/2/48", payload: 1 }
     - delay: "00:00:03"
 
     - service: knx.send
@@ -629,7 +625,11 @@ messfahrt_alle:
     - delay: "00:00:03"
 
     - service: knx.send
-      data: { address: "4/2/98", payload: 1 }
+      data: { address: "4/2/108", payload: 1 }
+    - delay: "00:00:03"
+
+    - service: knx.send
+      data: { address: "4/2/138", payload: 1 }
 
     # Fertig fahren lassen, dann die vorher gesicherten Positionen
     # zurückfahren — noch während das Flag an ist. Sonst ließe die
@@ -780,14 +780,14 @@ garagen_seitentur_toggle:
 # HEIZUNG – WC OG SOLLWERT-STATUS ABFRAGEN
 # Der Stellantrieb hat kein Display, deshalb bleibt nur der Bus
 # als Beobachtungspunkt. Diese Abfrage schickt ein GroupValueRead
-# auf 7/3/39 und zwingt den Antrieb, seinen tatsächlichen
+# auf 7/3/49 und zwingt den Antrieb, seinen tatsächlichen
 # Sollwert zurückzumelden.
 #
 # Warum das nötig ist: die Kachel im Dashboard zeigt den Wert, den
 # HASS zuletzt GESCHICKT hat. xknx übernimmt den Wert in den
 # Entity-State, sobald das eigene Telegram abgesetzt ist — die
 # Kachel springt also sofort, unabhängig davon, ob der Antrieb
-# den Wert übernommen hat. Erst die Antwort auf 7/3/39 macht die
+# den Wert übernommen hat. Erst die Antwort auf 7/3/49 macht die
 # Anzeige zur Wahrheit. Weicht der zurückgemeldete Wert ab, hat
 # der Antrieb den Sollwert nicht übernommen — Grenze im Gerät,
 # Klemmung oder eine andere Regelung hat Vorrang.
@@ -803,13 +803,13 @@ wc_og_sollwert_status_abfragen:
   sequence:
     - service: knx.read
       data:
-        address: "7/3/39"
+        address: "7/3/49"
 
 
 #########################################################
 # HEIZUNG – WC OG AUF STANDARDSOLLWERT STELLEN
 # Ein bewusst einfacher Einzweck-Befehl: schreibt den
-# Standardsollwert (20 °C) auf das KO "Sollwert setzen" 7/3/37
+# Standardsollwert (20 °C) auf das KO "Sollwert setzen" 7/3/47
 # des WC-Stellantriebs. Damit lässt sich der Antrieb jederzeit
 # auf den Ausgangswert zurückstellen, ohne den Regler zu
 # öffnen – praktisch, wenn nach dem Testen wieder Normalbetrieb
@@ -848,7 +848,7 @@ gaestezimmer_sollwert_status_abfragen:
   sequence:
     - service: knx.read
       data:
-        address: "7/3/54"
+        address: "7/3/89"
 
 gaestezimmer_sollwert_standard:
   alias: Heizung – Gästezimmer Sollwert auf Standard (20 °C)
@@ -868,7 +868,7 @@ buro_sollwert_status_abfragen:
   sequence:
     - service: knx.read
       data:
-        address: "7/3/69"
+        address: "7/3/129"
 
 buro_sollwert_standard:
   alias: Heizung – Büro Sollwert auf Standard (20 °C)
@@ -888,7 +888,7 @@ schlafzimmer_sollwert_status_abfragen:
   sequence:
     - service: knx.read
       data:
-        address: "7/3/84"
+        address: "7/3/169"
 
 schlafzimmer_sollwert_standard:
   alias: Heizung – Schlafzimmer Sollwert auf Standard (20 °C)
@@ -908,7 +908,7 @@ badezimmer_sollwert_status_abfragen:
   sequence:
     - service: knx.read
       data:
-        address: "7/3/99"
+        address: "7/3/209"
 
 badezimmer_sollwert_standard:
   alias: Heizung – Badezimmer Sollwert auf Standard (20 °C)
