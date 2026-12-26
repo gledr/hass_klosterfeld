@@ -23,7 +23,13 @@ data = json.load(open(path, encoding="utf-8"))
 if "--neu-seit" in sys.argv:
     since = sys.argv[sys.argv.index("--neu-seit") + 1]
     ents = data["data"]["entities"]
-    new = [e for e in ents if e["platform"] == "knx" and e.get("created_at", "") >= since]
+    # Wiederbelebte, frueher geloeschte Eintraege behalten ihr altes created_at.
+    # Erkennbar: seither geaendert und auf einer GA, die es frueher nicht gab.
+    def is_new(e):
+        gas = GA.findall(str(e["unique_id"]))
+        revived = e.get("modified_at", "") >= since and any(g not in mapping for g in gas)
+        return e["platform"] == "knx" and (e.get("created_at", "") >= since or revived)
+    new = [e for e in ents if is_new(e)]
     data["data"]["entities"] = [e for e in ents if e not in new]
     for e in new:
         print("  entfernt (neu angelegt):", e["entity_id"], e["unique_id"])
