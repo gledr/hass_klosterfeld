@@ -1801,17 +1801,18 @@ input_number:
     unit_of_measurement: "°C"
     icon: mdi:thermometer-snowflake
 
+# Quelle ist der Zählerstand ohne Nullen (template.yaml), nicht der KNX-Sensor
 utility_meter:
   energie_bezug_tag:
-    source: sensor.arbeit_bezug_gesamt
+    source: sensor.zaehlerstand_bezug
     cycle: daily
 
   energie_bezug_woche:
-    source: sensor.arbeit_bezug_gesamt
+    source: sensor.zaehlerstand_bezug
     cycle: weekly
 
   energie_bezug_monat:
-    source: sensor.arbeit_bezug_gesamt
+    source: sensor.zaehlerstand_bezug
     cycle: monthly
 
 #########################################################

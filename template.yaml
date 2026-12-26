@@ -640,6 +640,18 @@ sensor:
       {% set s3 = states('sensor.scheinleistung_bezug_l3') | float(0) %}
       {{ (s1 + s2 + s3) | round(1) }}
 
+  # Zählerstand Bezug ohne Nullen. Der KNX-Zähler meldet nach einem Neustart
+  # kurz 0; utility_meter hielt das für einen Zählerwechsel und buchte den
+  # ganzen Zählerstand als Tagesverbrauch (26.12.2026: 2686 kWh). Bei 0 ist
+  # dieser Sensor "unavailable", das überspringt utility_meter.
+  - name: "Zaehlerstand Bezug"
+    unique_id: zaehlerstand_bezug
+    unit_of_measurement: "kWh"
+    device_class: energy
+    state_class: total
+    availability: "{{ states('sensor.arbeit_bezug_gesamt') | float(0) > 0 }}"
+    state: "{{ states('sensor.arbeit_bezug_gesamt') }}"
+
   # Wirkleistung Total = Summe der Phasen (MDT 2/0/14 sendet nicht zuverlässig)
   - name: "Leistung Bezug Gesamt"
     unique_id: leistung_bezug_gesamt_template
