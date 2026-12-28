@@ -218,6 +218,17 @@
       at: '22:00:00'
     - platform: time
       at: '23:00:00'
+    # Automatik war weg (Raum leer, Gästemodus vorbei, HASS-Neustart) →
+    # zurück auf den Modus zur Uhrzeit. Sonst blieb eine am Taster gewählte
+    # Szene stehen: nach "Aus" schaltete der Melder beim nächsten Mal nichts.
+    - platform: state
+      entity_id: binary_sensor.praesenzmelder_wohnzimmer
+      to: 'off'
+    - platform: state
+      entity_id: input_boolean.gast_modus_wohnkueche
+      to: 'off'
+    - platform: homeassistant
+      event: start
     # Keine Override-Bedingung hier: der Modus muss auch während Kochen/TV/
     # Szene der Uhrzeit folgen. Sonst blieb er z. B. nach TV um 22:00 auf
     # "Relax" stehen und die nächste Präsenz um Mitternacht machte Relax-
@@ -231,8 +242,9 @@
           entity_id: binary_sensor.workday_sensor
           state: 'on'
         - condition: time
-          after: 06:00:00
-          before: 08:00:00
+          # Bis 18:00, sonst gäbe es werktags tagsüber keinen Standard.
+          after: '06:00:00'
+          before: '18:00:00'
         sequence:
         - service: input_select.select_option
           data:
@@ -263,6 +275,19 @@
             entity_id: input_select.wohnkueche_lichtmodus
             option: werktag_relax
       # --- WOCHENENDE ---
+      # 06:00–07:00: noch Nacht, Frühstück beginnt erst um 07:00.
+      - conditions:
+        - condition: state
+          entity_id: binary_sensor.workday_sensor
+          state: 'off'
+        - condition: time
+          after: '06:00:00'
+          before: '07:00:00'
+        sequence:
+        - service: input_select.select_option
+          data:
+            entity_id: input_select.wohnkueche_lichtmodus
+            option: nacht
       - conditions:
         - condition: state
           entity_id: binary_sensor.workday_sensor
