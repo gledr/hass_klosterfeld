@@ -36,17 +36,17 @@ sections:
       - type: entities
         state_color: true
         entities:
-          - entity: light.basement_main_light_2
-            name: Vorraum
-          - entity: light.basement_wall_light_2
-            name: Vorraum Wandlicht
-          - entity: light.hobby_light_2
-            name: Hobbyraum
           - entity: light.basement_main_light
+            name: Vorraum
+          - entity: light.basement_wall_light
+            name: Vorraum Wandlicht
+          - entity: light.hobby_light
+            name: Hobbyraum
+          - entity: light.storage_light
             name: Lager
           - entity: light.engineering_light
             name: Technikraum
-          - entity: light.stairs_kg_eg_light_eg_2
+          - entity: light.stairs_kg_eg_light_eg
             name: Stiege KG-EG
 
   ###########################################################################

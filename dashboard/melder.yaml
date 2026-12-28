@@ -46,7 +46,7 @@ sections:
           - raum: wc_eg
           - name: WC
           - icon: mdi:toilet
-          - aktiv: light.licht_spuele_kueche
+          - aktiv: light.wc_eg_light
           - hell: sensor.wc_eg_helligkeit
           - sperre: switch.melder_wc_eg_sperren
       - type: custom:decluttering-card
@@ -61,11 +61,11 @@ sections:
         show_header_toggle: false
         state_color: true
         entities:
-          - entity: binary_sensor.prasenzmelder_wohnzimmer
+          - entity: binary_sensor.praesenzmelder_wohnzimmer
             name: Lichtkanal
-          - entity: binary_sensor.prasenzmelder_wohnzimmer_hvac_2
+          - entity: binary_sensor.prasenzmelder_wohnzimmer_hvac
             name: Anwesenheit
-          - entity: sensor.wohnkuche_helligkeit_2
+          - entity: sensor.wohnkuche_helligkeit
             name: Helligkeit
           - entity: switch.melder_wohnzimmer_licht_sperren
             name: Lichtkanal sperren
@@ -120,7 +120,7 @@ sections:
           - raum: vorraum
           - name: Keller Vorraum
           - icon: mdi:door
-          - aktiv: light.basement_main_light_2
+          - aktiv: light.basement_main_light
           - hell: sensor.keller_vorraum_heligkeit
           - sperre: switch.melder_vorraum_sperren
       - type: custom:decluttering-card
@@ -134,7 +134,7 @@ sections:
           - raum: carport
           - name: Carport
           - icon: mdi:garage-open
-          - aktiv: light.carport_light_2
+          - aktiv: light.carport_light
           - hell: sensor.carport_helligkeit
           - sperre: switch.melder_carport_sperren
       # STEINEL hat andere Objekte als die MDT-Melder

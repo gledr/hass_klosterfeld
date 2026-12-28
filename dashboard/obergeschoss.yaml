@@ -28,21 +28,21 @@ sections:
             entity: sensor.bedroom_humidity
 
       - type: custom:mushroom-light-card
-        entity: light.bedroom_main_light_2
+        entity: light.bedroom_main_light
         name: Hauptlicht
         show_brightness_control: true
       - type: custom:mushroom-light-card
-        entity: light.stairway_eg_og_light
+        entity: light.bedroom_bed_light_left
         name: Bett links
         grid_options:
           columns: 6
       - type: custom:mushroom-light-card
-        entity: light.bedroom_bed_light_right_2
+        entity: light.bedroom_bed_light_right
         name: Bett rechts
         grid_options:
           columns: 6
       - type: custom:mushroom-cover-card
-        entity: cover.guest_shutter
+        entity: cover.bedroom_shutter
         name: Rollo
         show_position_control: true
         show_buttons_control: true
@@ -74,11 +74,11 @@ sections:
             entity: sensor.kind2_temperature
 
       - type: custom:mushroom-light-card
-        entity: light.bathroom_mirror_light
+        entity: light.office_light
         name: Licht
         show_brightness_control: true
       - type: custom:mushroom-cover-card
-        entity: cover.rollos_buero
+        entity: cover.office_shutter
         name: Rollo
         show_position_control: true
         show_buttons_control: true
@@ -102,11 +102,11 @@ sections:
             entity: sensor.guest_room_temperature
 
       - type: custom:mushroom-light-card
-        entity: light.bedroom_main_light
+        entity: light.guest_light
         name: Licht
         show_brightness_control: true
       - type: custom:mushroom-cover-card
-        entity: cover.rollos_gast
+        entity: cover.guest_shutter
         name: Rollo
         show_position_control: true
         show_buttons_control: true
@@ -132,11 +132,11 @@ sections:
             entity: sensor.bthome_sensor_5447_humidity
 
       - type: custom:mushroom-light-card
-        entity: light.bathroom_main_light_2
+        entity: light.bathroom_main_light
         name: Hauptlicht
         show_brightness_control: true
       - type: custom:mushroom-light-card
-        entity: light.bathroom_mirror_light_2
+        entity: light.bathroom_mirror_light
         name: Spiegel
       - type: custom:mushroom-entity-card
         entity: switch.handtuchheizkoerper
@@ -189,11 +189,11 @@ sections:
             entity: sensor.wc_og_humidity
 
       - type: custom:mushroom-light-card
-        entity: light.office_light
+        entity: light.wc_og_light
         name: Licht
         show_brightness_control: true
       - type: custom:mushroom-cover-card
-        entity: cover.wc_og_blinds_2
+        entity: cover.wc_og_blinds
         name: Raffstore (Lamellen)
         show_tilt_position_control: true
       # Heizung: schreiben 7/3/47, zurücklesen 7/3/49, Korrektur-KO 7/3/44
@@ -225,5 +225,5 @@ sections:
 
       # KNX 1/6/120
       - type: custom:mushroom-light-card
-        entity: light.stairway_eg_og_light_3
+        entity: light.stairway_eg_og_light_2
         name: Stiege EG-OG
