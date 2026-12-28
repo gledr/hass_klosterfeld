@@ -1,0 +1,34 @@
+# Stündliche Vorhersage für binary_sensor.heizsaison (template.yaml).
+# Wetter-Entities haben kein Attribut "forecast" mehr, die Vorhersage kommt
+# nur noch über die Aktion weather.get_forecasts.
+triggers:
+  - trigger: homeassistant
+    event: start
+  - trigger: event
+    event_type: event_template_reloaded
+  - trigger: time_pattern
+    minutes: "/15"
+actions:
+  - action: weather.get_forecasts
+    target:
+      entity_id: weather.forecast_home
+    data:
+      type: hourly
+    response_variable: vorhersage
+    continue_on_error: true
+  - variables:
+      temperaturen: >-
+        {% set v = vorhersage if vorhersage is defined and vorhersage is mapping else {} %}
+        {{ (v.get('weather.forecast_home', {}).get('forecast', [])[:2])
+           | selectattr('temperature', 'defined')
+           | map(attribute='temperature')
+           | select('number') | list }}
+sensor:
+  - name: "Heizsaison Vorschau"
+    unique_id: heizsaison_vorschau
+    unit_of_measurement: "°C"
+    device_class: temperature
+    availability: "{{ temperaturen | count > 0 }}"
+    state: "{{ temperaturen | max }}"
+    attributes:
+      temperaturen: "{{ temperaturen }}"

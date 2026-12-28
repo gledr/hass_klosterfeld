@@ -2636,7 +2636,7 @@
   # Zuordnung selbst lebt im Select, hier kommt nur die Option an.
   #
   # Quelle der Wahrheit ist binary_sensor.heizsaison (Außentemperatur mit
-  # Forecast-Fenster und Zeit-Hysterese), NICHT binary_sensor.waermepumpe_heizen:
+  # Forecast-Fenster und Zeit-Hysterese), NICHT binary_sensor.warmepumpe_heizen:
   # "die WP heizt gerade nicht" heißt auch "gerade kein Bedarf" und würde
   # die Heizung mitten im Winter abschalten.
   #

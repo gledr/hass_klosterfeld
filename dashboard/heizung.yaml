@@ -51,16 +51,16 @@ views:
 
           - type: custom:mushroom-template-card
             primary: >-
-              {% if is_state('binary_sensor.waermepumpe_heizen', 'on') %}Wärmepumpe heizt
-              {% elif is_state('binary_sensor.waermepumpe_heizen', 'off') %}Wärmepumpe in Pause
+              {% if is_state('binary_sensor.warmepumpe_heizen', 'on') %}Wärmepumpe heizt
+              {% elif is_state('binary_sensor.warmepumpe_heizen', 'off') %}Wärmepumpe in Pause
               {% else %}Wärmepumpe — Status unbekannt{% endif %}
             secondary: >-
               Vorlauf {{ states('sensor.altherma_climatecontrol_leaving_water_temperature') }} °C ·
               Außen {{ states('sensor.altherma_climatecontrol_outdoor_temperature') }} °C ·
               Modus {{ states('sensor.altherma_climatecontrol_control_mode') }} ·
               Fehler {{ states('sensor.altherma_climatecontrol_error_code') }}
-            icon: "{{ 'mdi:fire' if is_state('binary_sensor.waermepumpe_heizen', 'on') else 'mdi:heat-pump-outline' }}"
-            icon_color: "{{ 'deep-orange' if is_state('binary_sensor.waermepumpe_heizen', 'on') else 'grey' }}"
+            icon: "{{ 'mdi:fire' if is_state('binary_sensor.warmepumpe_heizen', 'on') else 'mdi:heat-pump-outline' }}"
+            icon_color: "{{ 'deep-orange' if is_state('binary_sensor.warmepumpe_heizen', 'on') else 'grey' }}"
             multiline_secondary: true
             tap_action:
               action: navigate
@@ -101,7 +101,7 @@ views:
           - type: conditional
             conditions:
               - condition: state
-                entity: binary_sensor.waermepumpe_heizen
+                entity: binary_sensor.warmepumpe_heizen
                 state:
                   - unknown
                   - unavailable
@@ -298,10 +298,10 @@ views:
               - type: markdown
                 content: >-
                   Die Onecta-Integration liefert Most-Werte als eigene Sensoren,
-                  das `climate.altherma_leaving_water_temperature` ist aber der
+                  das `climate.*_leaving_water_*` ist aber der
                   Schaltzustand der Heizkreis-Regelung. Solange es `unavailable`
                   ist, kann Home Assistant nicht zwischen „WP heizt" und
-                  „WP Pause" unterscheiden — `binary_sensor.waermepumpe_heizen`
+                  „WP Pause" unterscheiden — `binary_sensor.warmepumpe_heizen`
                   ist dann ebenfalls unbekannt. Die Temperaturwerte oben sind
                   davon unabhängig und bleiben nutzbar.
 

@@ -138,29 +138,28 @@ binary_sensor:
     # Integration nicht erreichbar -> "unbekannt" statt "heizt nicht",
     # sonst sieht eine Automation das als Sommerbetrieb.
     # Die entity_id kommt aus der UI-Integration (Daikin Onecta) und ist
-    # nicht stabil. Deshalb Discovery, aber gezielt: "leaving_water" allein
-    # trifft auch climate.altherma_leaving_water_offset — ein reines
-    # Einstell-Entity, das je nach Anlage dauerhaft "unavailable" ist. Stand
-    # das vorne in der Liste, zeigte der Chip dauerhaft "WP ?". Deshalb
-    # Offsets ausschließen und das Temperatur-Climate bevorzugen.
+    # nicht stabil. Deshalb Discovery. Je nach Regelung legt Onecta ein
+    # Temperatur- oder ein Offset-Climate an; bei "weather_dependent" gibt es
+    # nur climate.*_leaving_water_offset. Nicht verfügbare fallen heraus,
+    # Temperatur geht vor, das Offset-Climate ist der Ersatz.
     availability: >-
       {% set c = states.climate
                    | selectattr('entity_id', 'search', 'altherma')
-                   | rejectattr('entity_id', 'search', 'offset') | list %}
+                   | rejectattr('state', 'in', ['unknown', 'unavailable']) | list %}
       {% set lw = c | selectattr('entity_id', 'search', 'leaving_water_temperature') | list %}
       {% set e = (lw + c) | first | default(none) %}
-      {{ e is not none and e.state not in ['unknown', 'unavailable'] }}
+      {{ e is not none }}
     state: >-
       {% set c = states.climate
                    | selectattr('entity_id', 'search', 'altherma')
-                   | rejectattr('entity_id', 'search', 'offset') | list %}
+                   | rejectattr('state', 'in', ['unknown', 'unavailable']) | list %}
       {% set lw = c | selectattr('entity_id', 'search', 'leaving_water_temperature') | list %}
       {% set e = (lw + c) | first | default(none) %}
       {{ e is not none and e.state == 'heat' }}
 
   # Heizsaison = "es ist kalt genug, um zu heizen" (on = Winterbetrieb).
   # Das ist die Quelle für die automatische Sommer/Winter-Umschaltung —
-  # bewusst NICHT binary_sensor.waermepumpe_heizen: "heizt gerade nicht" heißt
+  # bewusst NICHT binary_sensor.warmepumpe_heizen: "heizt gerade nicht" heißt
   # auch "gerade kein Bedarf", das würde die Heizung im Winter abschalten.
   #
   # Logik über das Forecast-Fenster der nächsten 2 Stunden:
@@ -182,18 +181,13 @@ binary_sensor:
       hours: 12
     availability: >-
       {{ states('sensor.outdoor_temperature_avg') not in ['unknown', 'unavailable']
-         and state_attr('weather.forecast_home', 'forecast') is not none }}
+         and states('sensor.heizsaison_vorschau') not in ['unknown', 'unavailable'] }}
     state: >
       {% set schwelle = states('input_number.heizsaison_temp_schwelle') | float(12) %}
       {% set jetzt = states('sensor.outdoor_temperature_avg') | float(schwelle) %}
-      {% set fc = state_attr('weather.forecast_home', 'forecast') %}
-      {# Stunden-Fenster: die nächsten 2 Stunden. Achtung: kein {% for %} mit
-         set- darin — Jinja-Scoping wirft die Zuweisung danach weg. #}
-      {% set fenster = (fc[:2] | selectattr('temperature', 'defined')
-                        | rejectattr('temperature', 'none')
-                        | map(attribute='temperature') | map('float') | list)
-                       if fc is not none else [] %}
-      {% set werte = [jetzt] + fenster %}
+      {# Temperaturen der nächsten 2 Stunden, siehe template_vorschau.yaml #}
+      {% set fenster = state_attr('sensor.heizsaison_vorschau', 'temperaturen') or [] %}
+      {% set werte = [jetzt] + (fenster | map('float') | list) %}
       {% set w_warm = werte | max %}
       {% set w_kalt = werte | min %}
       {% if w_warm < schwelle %}
@@ -201,8 +195,12 @@ binary_sensor:
       {% elif w_kalt > schwelle %}
         false
       {% else %}
-        {# Totband: keinen Grund zum Umschalten, letzten Stand halten #}
-        {{ is_state('binary_sensor.heizsaison', 'on') }}
+        {# Totband: keinen Grund zum Umschalten, letzten Stand halten. Ohne
+           letzten Stand (Neustart) gilt die Betriebsart am KNX — sonst käme
+           hier "Sommer" heraus und die Heizung ginge im Winter aus. #}
+        {% set alt = states('binary_sensor.heizsaison') %}
+        {{ alt == 'on' if alt in ['on', 'off']
+           else not is_state('select.heizung_betriebsart', 'Sommer') }}
       {% endif %}
 
 sensor:

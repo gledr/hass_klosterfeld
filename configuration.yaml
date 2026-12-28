@@ -12,7 +12,9 @@ frontend:
 automation: !include automations.yaml
 script: !include scripts.yaml
 scene: !include scenes.yaml
-template: !include template.yaml
+template:
+  - !include template.yaml
+  - !include template_vorschau.yaml
 
 #########################################################
 # LOVELACE DASHBOARDS (yaml-defined, git-tracked)
