@@ -131,6 +131,61 @@ sections:
         name: Carport
 
   ###########################################################################
+  # BRIEFKASTEN                                                             #
+  # Klappe = Einwurf, Tür = Leerung (Automationen briefkasten_*).           #
+  # Nie benutzte input_datetime stehen auf 00:00:00 -> "–".                 #
+  ###########################################################################
+  - type: grid
+    column_span: 1
+    cards:
+      - type: heading
+        heading: Briefkasten
+        icon: mdi:mailbox
+        badges:
+          - type: entity
+            entity: sensor.aussen_briefkasten_klappe_batterie
+            name: Klappe
+          - type: entity
+            entity: sensor.aussen_briefkasten_tur_batterie
+            name: Tür
+
+      - type: custom:mushroom-template-card
+        entity: input_boolean.briefkasten_post
+        primary: "{{ 'Post da' if is_state('input_boolean.briefkasten_post', 'on') else 'Leer' }}"
+        secondary: "{% set n = states('input_number.briefkasten_einwuerfe') | int(0) %}{% if is_state('input_boolean.briefkasten_post', 'on') %}{{ n }} {{ 'Einwurf' if n == 1 else 'Einwürfe' }} seit der letzten Leerung{% else %}kein Einwurf seit der letzten Leerung{% endif %}"
+        icon: "{{ 'mdi:mailbox-up' if is_state('input_boolean.briefkasten_post', 'on') else 'mdi:mailbox-outline' }}"
+        icon_color: "{{ 'blue' if is_state('input_boolean.briefkasten_post', 'on') else 'grey' }}"
+        multiline_secondary: true
+        tap_action:
+          action: more-info
+
+      - type: custom:mushroom-template-card
+        entity: input_datetime.briefkasten_letzter_einwurf
+        primary: Letzter Einwurf
+        secondary: "{% set t = state_attr('input_datetime.briefkasten_letzter_einwurf', 'timestamp') %}{{ '–' if not t or t | timestamp_custom('%H:%M:%S') == '00:00:00' else t | timestamp_custom('%d.%m. %H:%M') }}"
+        icon: mdi:email-arrow-down
+        grid_options:
+          columns: 6
+      - type: custom:mushroom-template-card
+        entity: input_datetime.briefkasten_letzte_leerung
+        primary: Letzte Leerung
+        secondary: "{% set t = state_attr('input_datetime.briefkasten_letzte_leerung', 'timestamp') %}{{ '–' if not t or t | timestamp_custom('%H:%M:%S') == '00:00:00' else t | timestamp_custom('%d.%m. %H:%M') }}"
+        icon: mdi:email-open
+        grid_options:
+          columns: 6
+
+      - type: custom:mushroom-entity-card
+        entity: binary_sensor.aussen_briefkasten_klappe_fenster
+        name: Klappe
+        grid_options:
+          columns: 6
+      - type: custom:mushroom-entity-card
+        entity: binary_sensor.aussen_briefkasten_tur_fenster
+        name: Tür
+        grid_options:
+          columns: 6
+
+  ###########################################################################
   # WETTERSTATION                                                           #
   ###########################################################################
   - type: grid

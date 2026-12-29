@@ -506,6 +506,34 @@ notify_garage_offen:
         title: "🚗 Garagentor offen"
         message: "{{ message }}"
 
+#########################################################
+# BRIEFKASTEN – BENACHRICHTIGUNG
+# Bewusst nur ans iPhone, nicht über notify_alle: Post ist kein Alarm,
+# der auf jedem Mac aufpoppen muss.
+# Gleicher tag = neue Meldung ersetzt die alte.
+#########################################################
+
+notify_briefkasten:
+  alias: Briefkasten Benachrichtigung
+  description: Sendet Briefkasten-Meldungen ans iPhone
+  mode: queued
+  fields:
+    title:
+      description: Titel
+      example: "📬 Post ist da"
+    message:
+      description: Nachrichtentext
+      required: true
+      example: "Eingeworfen um 10:42"
+    data:
+      description: Zusatzdaten für die Companion App (tag, actions)
+  sequence:
+    - service: notify.mobile_app_iphone_von_sebastian
+      data:
+        title: "{{ title | default('') }}"
+        message: "{{ message }}"
+        data: "{{ data | default({}) }}"
+
 # Messfahrt für Dashboard-Knopf UND 2-Wochen-Automation
 # (beschattung_messfahrt_2_wochen rufen beide dieses Script auf):
 #   1. Push-Benachrichtigung

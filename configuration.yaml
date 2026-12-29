@@ -1380,6 +1380,12 @@ knx:
 # INPUT BOOLEANS
 # ========================
 input_boolean:
+  # Briefkasten: ON = seit der letzten Leerung wurde etwas eingeworfen.
+  # Klappe setzt, Tür löscht (Automationen briefkasten_*). Bewusst ohne
+  # initial:, damit der Status einen HA-Neustart überlebt.
+  briefkasten_post:
+    name: Briefkasten Post da
+    icon: mdi:mailbox
   # Sperre für die Heizungs-Sollwert-Schieber im Dashboard (global, alle Räume).
   # ON = Schieber und +/- ausgeblendet, damit nichts versehentlich verstellt wird.
   # Schaltet sich per Automation heizung_sollwert_sperre_auto 5 Min nach dem
@@ -1512,6 +1518,20 @@ input_boolean:
 # INPUT DATETIME
 # ========================
 input_datetime:
+  # Briefkasten (Automationen briefkasten_*). "seit" = erster Einwurf nach der
+  # letzten Leerung, "letzter Einwurf" = jüngste Klappenbewegung.
+  briefkasten_post_seit:
+    name: Briefkasten Post seit
+    has_date: true
+    has_time: true
+  briefkasten_letzter_einwurf:
+    name: Briefkasten letzter Einwurf
+    has_date: true
+    has_time: true
+  briefkasten_letzte_leerung:
+    name: Briefkasten letzte Leerung
+    has_date: true
+    has_time: true
   # Zeitstempel des letzten Auto-Befehls der Beschattungs-Konvergenz
   # (und der Privacy/Messfahrt-Automationen). Die Manuell-Erkennung
   # vergleicht damit: Bewegt sich eine Beschattung, ohne dass vor kurzem
@@ -1686,6 +1706,14 @@ input_select:
     options: ["Automatisch (Heizsaison)", "Sommer", "Winter"]
 
 input_number:
+  # Einwürfe seit der letzten Leerung. Ohne initial: (überlebt Neustart).
+  briefkasten_einwuerfe:
+    name: Briefkasten Einwürfe
+    icon: mdi:counter
+    min: 0
+    max: 999
+    step: 1
+    mode: box
   raffstore_badezimmer_vorher:
     name: Raffstore Badezimmer vorherige Position
     initial: 100

@@ -84,6 +84,33 @@ views:
                     entity: input_boolean.gast_modus_wohnkueche
                     state: "on"
 
+          # Post im Briefkasten. Kein Alarm, deshalb nicht in der Bedingung der
+          # Überschrift "Achtung". Antippen = geleert.
+          - type: conditional
+            conditions:
+              - condition: state
+                entity: input_boolean.briefkasten_post
+                state: "on"
+            card:
+              type: custom:mushroom-template-card
+              entity: input_boolean.briefkasten_post
+              primary: >-
+                📬 Post seit {{ state_attr('input_datetime.briefkasten_post_seit', 'timestamp') | timestamp_custom('%d.%m. %H:%M') }}
+              secondary: >-
+                {% set n = states('input_number.briefkasten_einwuerfe') | int(1) %}{{ n }} {{ 'Einwurf' if n == 1 else 'Einwürfe' }} · antippen, wenn schon geleert
+              icon: mdi:mailbox-up
+              icon_color: blue
+              multiline_secondary: true
+              tap_action:
+                action: call-service
+                service: input_boolean.turn_off
+                target:
+                  entity_id: input_boolean.briefkasten_post
+              hold_action:
+                action: none
+            grid_options:
+              columns: 6
+
           # Rauchmelder ausgelöst
           - type: custom:auto-entities
             card:

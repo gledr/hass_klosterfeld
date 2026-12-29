@@ -2748,3 +2748,201 @@
         target:
           entity_id: input_boolean.heizung_sollwert_sperre
     mode: single
+
+  # ----------------------------------------------------------
+  # BRIEFKASTEN
+  # Zwei Shelly BLU Kontakte: Klappe (nur Einwurf) und Tür (nur Leerung).
+  #   Klappe auf -> input_boolean.briefkasten_post ON
+  #   Tür auf    -> OFF
+  # Alles Weitere (Push, Zeitstempel) hängt am input_boolean, damit Tür,
+  # Push-Knopf und Dashboard denselben Weg gehen.
+  # Auslöser immer mit from "off": unavailable -> on nach einem Neustart ist
+  # kein Einwurf und keine Leerung.
+  # ----------------------------------------------------------
+  - id: briefkasten_einwurf
+    alias: "Briefkasten – Einwurf erkennen"
+    mode: queued
+    trigger:
+      - platform: state
+        entity_id: binary_sensor.aussen_briefkasten_klappe_fenster
+        from: "off"
+        to: "on"
+    condition:
+      # Klappe wackelt beim Leeren mit: ignorieren, solange die Tür offen ist
+      # und 30 s nach jeder Türbewegung. Die Grenze von 15 Min ist Absicht:
+      # geht das "zu" der Tür per Funk verloren, würde sonst kein Einwurf
+      # mehr gemeldet.
+      - condition: template
+        value_template: >
+          {% set tuer = states.binary_sensor.aussen_briefkasten_tur_fenster %}
+          {% if tuer is none or tuer.state not in ['on', 'off'] %}
+            true
+          {% else %}
+            {% set alter = (now() - tuer.last_changed).total_seconds() %}
+            {{ alter > (900 if tuer.state == 'on' else 30) }}
+          {% endif %}
+    action:
+      - choose:
+          # Erster Einwurf seit der Leerung
+          - conditions:
+              - condition: state
+                entity_id: input_boolean.briefkasten_post
+                state: "off"
+            sequence:
+              - service: input_datetime.set_datetime
+                target:
+                  entity_id:
+                    - input_datetime.briefkasten_post_seit
+                    - input_datetime.briefkasten_letzter_einwurf
+                data:
+                  timestamp: "{{ now().timestamp() }}"
+              - service: input_number.set_value
+                target:
+                  entity_id: input_number.briefkasten_einwuerfe
+                data:
+                  value: 1
+              - service: input_boolean.turn_on
+                target:
+                  entity_id: input_boolean.briefkasten_post
+          # Weiterer Einwurf. Mehrmaliges Klappern binnen 60 s zählt einmal.
+          - conditions:
+              - condition: template
+                value_template: >
+                  {{ now().timestamp()
+                     - state_attr('input_datetime.briefkasten_letzter_einwurf', 'timestamp') | float(0) > 60 }}
+            sequence:
+              - service: input_datetime.set_datetime
+                target:
+                  entity_id: input_datetime.briefkasten_letzter_einwurf
+                data:
+                  timestamp: "{{ now().timestamp() }}"
+              - service: input_number.increment
+                target:
+                  entity_id: input_number.briefkasten_einwuerfe
+
+  # 10 s warten: bewegt sich die Klappe beim Aufmachen der Tür kurz VOR dem
+  # Türkontakt, löscht die Tür den Status wieder und es kommt kein Push.
+  - id: briefkasten_push
+    alias: "Briefkasten – Postler-Alarm"
+    mode: single
+    trigger:
+      - platform: state
+        entity_id: input_boolean.briefkasten_post
+        from: "off"
+        to: "on"
+        for: "00:00:10"
+    action:
+      - service: script.notify_briefkasten
+        data:
+          title: "📬 Post ist da"
+          message: >-
+            Eingeworfen um {{ state_attr('input_datetime.briefkasten_post_seit', 'timestamp')
+            | timestamp_custom('%H:%M') }}.
+          data:
+            tag: briefkasten
+            actions:
+              - action: BRIEFKASTEN_GELEERT
+                title: Schon geleert
+
+  - id: briefkasten_leerung
+    alias: "Briefkasten – Geleert (Tür oder Push-Knopf)"
+    mode: queued
+    trigger:
+      - platform: state
+        entity_id: binary_sensor.aussen_briefkasten_tur_fenster
+        from: "off"
+        to: "on"
+      - platform: event
+        event_type: mobile_app_notification_action
+        event_data:
+          action: BRIEFKASTEN_GELEERT
+    action:
+      - service: input_boolean.turn_off
+        target:
+          entity_id: input_boolean.briefkasten_post
+
+  # Hängt am Status statt an der Tür, damit auch Push-Knopf und Dashboard
+  # den Zeitstempel setzen und die Meldung vom Handy räumen.
+  - id: briefkasten_geleert_aufraeumen
+    alias: "Briefkasten – Nach Leerung aufräumen"
+    mode: queued
+    trigger:
+      - platform: state
+        entity_id: input_boolean.briefkasten_post
+        from: "on"
+        to: "off"
+    action:
+      - service: input_datetime.set_datetime
+        target:
+          entity_id: input_datetime.briefkasten_letzte_leerung
+        data:
+          timestamp: "{{ now().timestamp() }}"
+      - service: input_number.set_value
+        target:
+          entity_id: input_number.briefkasten_einwuerfe
+        data:
+          value: 0
+      - service: script.notify_briefkasten
+        data:
+          message: clear_notification
+          data:
+            tag: briefkasten
+
+  # Beim Heimkommen, sonst um 19:00. Die 19-Uhr-Meldung entfällt, wenn heute
+  # für diese Post schon erinnert wurde oder niemand da ist (dann kommt sie
+  # beim Heimkommen).
+  - id: briefkasten_erinnerung
+    alias: "Briefkasten – Erinnerung (Heimkommen / 19:00)"
+    mode: single
+    trigger:
+      - platform: state
+        entity_id: device_tracker.iphone_von_sebastian
+        to: "home"
+        id: heim
+      - platform: time
+        at: "19:00:00"
+        id: abend
+    condition:
+      - condition: state
+        entity_id: input_boolean.briefkasten_post
+        state: "on"
+      - condition: template
+        value_template: >
+          {% if trigger.id == 'heim' %}
+            {{ trigger.from_state is not none
+               and trigger.from_state.state not in ['home', 'unknown', 'unavailable'] }}
+          {% else %}
+            {% set zuletzt = as_timestamp(this.attributes.last_triggered, 0) %}
+            {% set schon_erinnert = zuletzt > today_at('00:00').timestamp()
+               and zuletzt > state_attr('input_datetime.briefkasten_post_seit', 'timestamp') | float(0) %}
+            {{ is_state('device_tracker.iphone_von_sebastian', 'home') and not schon_erinnert }}
+          {% endif %}
+    action:
+      - service: script.notify_briefkasten
+        data:
+          title: "📬 Post noch im Briefkasten"
+          message: >-
+            Seit {{ state_attr('input_datetime.briefkasten_post_seit', 'timestamp')
+            | timestamp_custom('%d.%m. %H:%M') }}.
+          data:
+            tag: briefkasten
+            actions:
+              - action: BRIEFKASTEN_GELEERT
+                title: Schon geleert
+
+  - id: briefkasten_tuer_offen
+    alias: "Briefkasten – Tür 10 Min offen"
+    mode: single
+    trigger:
+      - platform: state
+        entity_id: binary_sensor.aussen_briefkasten_tur_fenster
+        from: "off"
+        to: "on"
+        for: "00:10:00"
+    action:
+      - service: script.notify_briefkasten
+        data:
+          title: "📭 Briefkasten offen"
+          message: Die Briefkastentür steht seit 10 Minuten offen.
+          data:
+            tag: briefkasten-tuer
