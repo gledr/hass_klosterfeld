@@ -5,7 +5,7 @@
 #   1. Hinweise — nur sichtbar, wenn etwas zu tun ist                          #
 #   2. Haus     — Status, immer sichtbar; Farbe = Abweichung vom Normalfall    #
 #   3. Bedienen — die Knöpfe, die man wirklich drückt                          #
-#   4. Heute    — Wetter, Müll, Haustürkamera                                  #
+#   4. Heute    — Müll, Wetter, Haustürkamera                                  #
 #   5. Räume    — Temperatur und Licht je Raum, Tippen öffnet das Stockwerk    #
 #   6. Bereiche — Sprung in die übrigen Dashboards (Seitenleiste am Handy zu)  #
 #                                                                              #
@@ -91,6 +91,26 @@ views:
                   entity_id: input_boolean.briefkasten_post
               hold_action:
                 action: none
+            grid_options:
+              columns: 6
+
+          # Vortag ab 15 Uhr bis 6 Uhr früh (template_muell.yaml).
+          - type: conditional
+            conditions:
+              - condition: state
+                entity: binary_sensor.muell_rausstellen
+                state: "on"
+            card:
+              type: custom:mushroom-template-card
+              entity: sensor.muell_naechste_abholung
+              primary: >-
+                🗑️ {{ state_attr('sensor.muell_naechste_abholung', 'arten') }} rausstellen
+              secondary: Abholung ab 6 Uhr früh
+              icon: mdi:trash-can
+              icon_color: red
+              multiline_secondary: true
+              tap_action:
+                action: more-info
             grid_options:
               columns: 6
 
@@ -263,6 +283,18 @@ views:
             heading: Haus
             icon: mdi:home-heart
 
+          # Nächste Müllabfuhr, volle Breite
+          - type: custom:mushroom-template-card
+            entity: sensor.muell_naechste_abholung
+            primary: >-
+              Müll: {{ state_attr('sensor.muell_naechste_abholung', 'arten') or 'kein Termin' }}
+            secondary: >-
+              {% if has_value('sensor.muell_naechste_abholung') %}{% set d = as_datetime(states('sensor.muell_naechste_abholung')) %}{% set tage = (d.date() - now().date()).days %}{% if tage <= 0 %}heute{% elif tage == 1 %}morgen{% else %}{{ ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'][d.weekday()] }} {{ d.strftime('%d.%m.') }} · in {{ tage }} Tagen{% endif %}{% else %}Kalender prüfen{% endif %}
+            icon: mdi:trash-can
+            icon_color: "{{ 'red' if is_state('binary_sensor.muell_rausstellen', 'on') else 'brown' }}"
+            multiline_secondary: true
+            tap_action:
+              action: more-info
           - type: custom:mushroom-template-card
             entity: sensor.lichter_an
             primary: Licht
@@ -545,24 +577,20 @@ views:
             heading: Heute
             icon: mdi:calendar-today
 
+          # Nächster Termin je Müllart (template_muell.yaml).
+          - type: markdown
+            title: Müllabfuhr
+            content: >-
+              {% for t in state_attr('sensor.muell_naechste_abholung', 'termine') or [] %}{% set d = as_datetime(t.datum) %}
+
+              - **{{ t.art }}** — {% set tage = (d.date() - now().date()).days %}{% if tage <= 0 %}heute{% elif tage == 1 %}morgen{% else %}{{ ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'][d.weekday()] }} {{ d.strftime('%d.%m.') }} · in {{ tage }} Tagen{% endif %}
+              {% else %}Keine Termine gefunden, Kalender prüfen.{% endfor %}
+
           - type: weather-forecast
             entity: weather.forecast_home
             show_current: true
             show_forecast: true
             forecast_type: daily
-
-          # Nächste Abholung. Der Kalender gilt nur für 2027 -> danach neuen
-          # Kalender anlegen und hier die Entität tauschen.
-          - type: custom:mushroom-template-card
-            entity: calendar.mull_2027
-            primary: >-
-              {{ (state_attr('calendar.mull_2027', 'message') or 'Kein Mülltermin').split(' (')[0] }}
-            secondary: >-
-              {% set s = state_attr('calendar.mull_2027', 'start_time') %}{% set d = (as_datetime(s).date() - now().date()).days if s else 99 %}{% if not s %}Kalender prüfen{% elif d <= 0 %}heute{% elif d == 1 %}morgen · heute Abend rausstellen{% else %}{{ ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'][as_datetime(s).weekday()] }} {{ as_datetime(s).strftime('%d.%m.') }} · in {{ d }} Tagen{% endif %}
-            icon: mdi:trash-can
-            icon_color: "{% set s = state_attr('calendar.mull_2027', 'start_time') %}{% set d = (as_datetime(s).date() - now().date()).days if s else 99 %}{{ 'red' if d <= 1 else 'brown' }}"
-            tap_action:
-              action: more-info
 
           - type: picture-entity
             entity: camera.haustur_entry_high_resolution_channel

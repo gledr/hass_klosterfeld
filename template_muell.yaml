@@ -1,0 +1,59 @@
+# Müllabfuhr: nächster Termin je Müllart aus calendar.mull_2027.
+# Der Kalender selbst zeigt als Entität immer nur EINEN Termin, auch wenn am
+# selben Tag zwei Tonnen drankommen. Deshalb calendar.get_events.
+# Neues Jahr: neuen Kalender anlegen und die Entität unten im target tauschen.
+triggers:
+  - trigger: homeassistant
+    event: start
+  - trigger: event
+    event_type: event_template_reloaded
+  - trigger: time_pattern
+    minutes: "/15"
+actions:
+  - action: calendar.get_events
+    target:
+      entity_id: calendar.mull_2027
+    data:
+      start_date_time: "{{ today_at('00:00').isoformat() }}"
+      duration:
+        days: 70
+    response_variable: antwort
+    continue_on_error: true
+  - variables:
+      # Ab Mittag zählt der heutige Termin als erledigt.
+      # "Bioabfall (verschoben von …)" -> Art "Bioabfall".
+      termine: >-
+        {% set a = antwort if antwort is defined and antwort is mapping else {} %}
+        {% set events = (a.values() | list | first | default({})).get('events', []) %}
+        {% set ab = (now() + timedelta(hours=12)).date().isoformat() %}
+        {% set ns = namespace(arten=[], liste=[]) %}
+        {% for e in events | sort(attribute='start') if e.start[:10] >= ab %}
+          {% set art = e.summary.split(' (')[0] %}
+          {% if art not in ns.arten %}
+            {% set ns.arten = ns.arten + [art] %}
+            {% set ns.liste = ns.liste + [{'art': art, 'datum': e.start[:10]}] %}
+          {% endif %}
+        {% endfor %}
+        {{ ns.liste }}
+sensor:
+  # Zustand = Datum der nächsten Abholung.
+  - name: "Muell naechste Abholung"
+    unique_id: muell_naechste_abholung
+    device_class: date
+    icon: mdi:trash-can
+    availability: "{{ termine | count > 0 }}"
+    state: "{{ termine[0].datum }}"
+    attributes:
+      # Alles, was an diesem Tag abgeholt wird, z. B. "Restmüll + Gelber Sack"
+      arten: "{{ termine | selectattr('datum', 'eq', termine[0].datum) | map(attribute='art') | join(' + ') }}"
+      termine: "{{ termine }}"
+binary_sensor:
+  # Ab 15 Uhr am Vortag bis 6 Uhr am Abholtag (Tonne muss bis 6:00 draußen sein).
+  - name: "Muell rausstellen"
+    unique_id: muell_rausstellen
+    icon: mdi:trash-can-outline
+    state: >-
+      {% set d = termine[0].datum if termine | count > 0 else '' %}
+      {% set heute = now().date().isoformat() %}
+      {% set morgen = (now() + timedelta(days=1)).date().isoformat() %}
+      {{ (d == morgen and now().hour >= 15) or (d == heute and now().hour < 6) }}

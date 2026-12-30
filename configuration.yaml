@@ -15,6 +15,7 @@ scene: !include scenes.yaml
 template:
   - !include template.yaml
   - !include template_vorschau.yaml
+  - !include template_muell.yaml
 
 #########################################################
 # LOVELACE DASHBOARDS (yaml-defined, git-tracked)
