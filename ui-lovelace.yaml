@@ -1,20 +1,25 @@
 ###############################################################################
-# ÜBERSICHT — Landing page                                                     #
+# KLOSTERFELD — Startseite                                                     #
 #                                                                              #
-# Reihenfolge ist bewusst: Alarme → Aktionen → Außen → Navigation. Am Handy     #
-# fällt alles auf eine Spalte zusammen; die Knöpfe, die man tatsächlich         #
-# drückt, sollen nicht hinter Wetter und Anwesenheit liegen.                    #
+# Aufbau (am Handy in dieser Reihenfolge untereinander):                       #
+#   1. Hinweise — nur sichtbar, wenn etwas zu tun ist                          #
+#   2. Haus     — Status, immer sichtbar; Farbe = Abweichung vom Normalfall    #
+#   3. Bedienen — die Knöpfe, die man wirklich drückt                          #
+#   4. Heute    — Wetter, Müll, Haustürkamera                                  #
+#   5. Räume    — Temperatur und Licht je Raum, Tippen öffnet das Stockwerk    #
+#   6. Bereiche — Sprung in die übrigen Dashboards (Seitenleiste am Handy zu)  #
 #                                                                              #
-# Badges: Außen/Wind/Sebastian immer, der Rest nur, wenn er etwas zu sagen      #
-# hat (visibility) — "0 offen" ist keine Information.                          #
+# Offene Fenster stehen im Haus-Status, nicht bei den Hinweisen: Lüften ist    #
+# kein Alarm.                                                                  #
 ###############################################################################
 title: Klosterfeld
+decluttering_templates: !include dashboard/templates.yaml
 views:
   - title: Übersicht
     path: home
     icon: mdi:home
     type: sections
-    max_columns: 4
+    max_columns: 3
 
     badges:
       - type: entity
@@ -24,68 +29,46 @@ views:
         entity: sensor.wind_speed
         name: Wind
       - type: entity
-        entity: device_tracker.iphone_von_sebastian
+        entity: person.sebastian
         name: Sebastian
-      - type: entity
-        entity: sensor.lichter_an
-        name: Lichter an
-        tap_action:
-          action: navigate
-          navigation_path: /lovelace-raeume/eg
-        visibility:
-          - condition: numeric_state
-            entity: sensor.lichter_an
-            above: 0
-      - type: entity
-        entity: sensor.offene_oeffnungen
-        name: Offen
-        visibility:
-          - condition: numeric_state
-            entity: sensor.offene_oeffnungen
-            above: 0
-      - type: entity
-        entity: sensor.beschattung_blocker
-        name: Beschattung blockiert
-        visibility:
-          - condition: numeric_state
-            entity: sensor.beschattung_blocker
-            above: 0
 
     sections:
 
       ###########################################################################
-      # ALERT BAR — alles conditional / auto-entities, rendert im Normalfall   #
-      # nichts. Die Überschrift ist ebenfalls nur sichtbar, wenn etwas ansteht #
-      # (sonst stand dort ein leeres "Achtung").                               #
+      # 1. HINWEISE — alles conditional / auto-entities                         #
       ###########################################################################
       - type: grid
-        column_span: 4
+        column_span: 3
         cards:
-          - type: heading
-            heading: Achtung
-            heading_style: title
-            icon: mdi:alert
-            visibility:
-              - condition: or
-                conditions:
-                  - condition: numeric_state
-                    entity: sensor.offene_oeffnungen
-                    above: 0
-                  - condition: numeric_state
-                    entity: sensor.beschattung_blocker
-                    above: 0
-                  - condition: state
-                    entity: binary_sensor.windalarm_schwelle_1
-                    state: "on"
-                  - condition: state
-                    entity: input_boolean.badezimmer_privacy_active
-                    state: "on"
-                  - condition: state
-                    entity: input_boolean.gast_modus_wohnkueche
-                    state: "on"
+          # Rauchmelder ausgelöst
+          - type: custom:auto-entities
+            card:
+              type: entities
+              title: 🚨 Rauchalarm aktiv
+              state_color: true
+            filter:
+              include:
+                - domain: binary_sensor
+                  attributes:
+                    device_class: smoke
+                  state: "on"
+            show_empty: false
 
-          # Post im Briefkasten. Kein Alarm, deshalb nicht in der Bedingung der
-          # Überschrift "Achtung". Antippen = geleert.
+          # Windalarm aktiv
+          - type: custom:auto-entities
+            card:
+              type: entities
+              title: 💨 Windalarm
+              state_color: true
+            filter:
+              include:
+                - entity_id: binary_sensor.*wind_alarm*
+                  state: "on"
+                - entity_id: binary_sensor.windalarm_schwelle_*
+                  state: "on"
+            show_empty: false
+
+          # Post im Briefkasten. Antippen = geleert.
           - type: conditional
             conditions:
               - condition: state
@@ -111,53 +94,104 @@ views:
             grid_options:
               columns: 6
 
-          # Rauchmelder ausgelöst
-          - type: custom:auto-entities
-            card:
-              type: entities
-              title: 🚨 Rauchalarm aktiv
-              state_color: true
-            filter:
-              include:
-                - domain: binary_sensor
-                  attributes:
-                    device_class: smoke
-                  state: "on"
-            show_empty: false
-
-          # Offene Fenster / Türen — aus der einen Quelle der Wahrheit
-          # (sensor.offene_oeffnungen, template.yaml).
+          # Über 10 % = wirklich offen. Die Lüftungsstellung (ca. 4 %) ist gewollt.
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: sensor.offene_oeffnungen
-                above: 0
+                entity: sensor.garage_door_garage_door_position
+                above: 10
             card:
               type: custom:mushroom-template-card
-              primary: >
-                🪟 {{ states('sensor.offene_oeffnungen') }} Fenster / Türen offen
-              secondary: "{{ state_attr('sensor.offene_oeffnungen', 'namen') }}"
-              icon: mdi:window-open-variant
+              entity: cover.garage_door_garage_door
+              primary: Garagentor offen
+              secondary: >-
+                {{ states('sensor.garage_door_garage_door_position') }} % · antippen zum Bedienen
+              icon: mdi:garage-open-variant
               icon_color: amber
               multiline_secondary: true
               tap_action:
-                action: navigate
-                navigation_path: /lovelace-sicherheit/home
+                action: more-info
             grid_options:
               columns: 6
 
-          # Windalarm aktiv
+          # Ist das Schloss offline, warnt auch die 21-Uhr-Automation nicht.
+          - type: conditional
+            conditions:
+              - condition: state
+                entity: lock.garagen_seitentur
+                state: unavailable
+            card:
+              type: custom:mushroom-template-card
+              entity: lock.garagen_seitentur
+              primary: Garagen-Seitentür nicht erreichbar
+              secondary: >-
+                Schloss offline · Status unbekannt, keine Abendwarnung
+              icon: mdi:lock-question
+              icon_color: red
+              multiline_secondary: true
+              tap_action:
+                action: more-info
+            grid_options:
+              columns: 6
+
+          - type: conditional
+            conditions:
+              - condition: state
+                entity: binary_sensor.heizungsaktor_og_fehler
+                state: "on"
+            card:
+              type: custom:mushroom-template-card
+              entity: binary_sensor.heizungsaktor_og_fehler
+              primary: Heizungsaktor OG — Störung
+              secondary: >-
+                Heizkreise im OG prüfen
+              icon: mdi:alert-circle
+              icon_color: red
+              multiline_secondary: true
+              tap_action:
+                action: navigate
+                navigation_path: /lovelace-heizung/waermepumpe
+            grid_options:
+              columns: 6
+
+          - type: conditional
+            conditions:
+              - condition: state
+                entity: binary_sensor.netzspannungsfehler
+                state: "on"
+            card:
+              type: custom:mushroom-template-card
+              entity: binary_sensor.netzspannungsfehler
+              primary: Netzspannungsfehler
+              secondary: >-
+                Phasen prüfen
+              icon: mdi:flash-alert
+              icon_color: red
+              multiline_secondary: true
+              tap_action:
+                action: navigate
+                navigation_path: /lovelace-energie/details
+            grid_options:
+              columns: 6
+
+          # Schwache Batterien (ohne Handy/Laptop/Roboter, die laden sich selbst).
           - type: custom:auto-entities
             card:
               type: entities
-              title: 💨 Windalarm
-              state_color: true
+              title: 🔋 Batterie schwach
             filter:
               include:
-                - entity_id: binary_sensor.*wind_alarm*
-                  state: "on"
-                - entity_id: binary_sensor.windalarm_schwelle_*
-                  state: "on"
+                - domain: sensor
+                  state: "<15"
+                  attributes:
+                    device_class: battery
+              exclude:
+                - entity_id: "*iphone*"
+                - entity_id: "*ipad*"
+                - entity_id: "*macbook*"
+                - entity_id: "*roborock*"
+                - state: unavailable
+                - state: unknown
             show_empty: false
 
           # Beschattungs-Sperren
@@ -220,15 +254,127 @@ views:
               columns: 6
 
       ###########################################################################
-      # SCHNELL-AKTIONEN                                                        #
-      # Fahren direkt → die Beschattung liest das als Hand-Bedienung und lässt  #
-      # die Räume danach für die GUI-Dauer in Ruhe (Terrasse 2 h).              #
+      # 2. HAUS                                                                 #
       ###########################################################################
       - type: grid
-        column_span: 2
+        column_span: 1
         cards:
           - type: heading
-            heading: Schnell-Aktionen
+            heading: Haus
+            icon: mdi:home-heart
+
+          - type: custom:mushroom-template-card
+            entity: sensor.lichter_an
+            primary: Licht
+            secondary: >-
+              {% set n = states('sensor.lichter_an') | int(0) %}{{ 'alles aus' if n == 0 else state_attr('sensor.lichter_an', 'namen') if n <= 2 else n ~ ' an' }}
+            icon: mdi:lightbulb-group
+            icon_color: "{{ 'amber' if states('sensor.lichter_an') | int(0) > 0 else 'grey' }}"
+            multiline_secondary: true
+            tap_action:
+              action: more-info
+            grid_options:
+              columns: 6
+          - type: custom:mushroom-template-card
+            entity: sensor.offene_oeffnungen
+            primary: Fenster & Türen
+            secondary: >-
+              {{ 'alles zu' if states('sensor.offene_oeffnungen') | int(0) == 0 else state_attr('sensor.offene_oeffnungen', 'namen') }}
+            icon: mdi:window-closed-variant
+            icon_color: "{{ 'amber' if states('sensor.offene_oeffnungen') | int(0) > 0 else 'green' }}"
+            multiline_secondary: true
+            tap_action:
+              action: navigate
+              navigation_path: /lovelace-sicherheit/home
+            grid_options:
+              columns: 6
+          - type: custom:mushroom-template-card
+            entity: lock.haustur
+            primary: Haustür
+            secondary: >-
+              {% set s = states('lock.haustur') %}{{ {'locked': 'versperrt', 'unlocked': 'nicht versperrt', 'unavailable': 'nicht erreichbar'}.get(s, s) }}
+            icon: mdi:door-closed-lock
+            icon_color: "{{ 'green' if is_state('lock.haustur', 'locked') else 'red' if is_state('lock.haustur', 'unavailable') else 'amber' }}"
+            multiline_secondary: true
+            tap_action:
+              action: more-info
+            grid_options:
+              columns: 6
+          - type: custom:mushroom-template-card
+            entity: cover.garage_door_garage_door
+            primary: Garage
+            secondary: >-
+              {% set p = states('sensor.garage_door_garage_door_position') | int(-1) %}{{ 'unbekannt' if p < 0 else 'zu' if p == 0 else 'Lüftung' if p <= 10 else 'offen ' ~ p ~ ' %' }}
+            icon: mdi:garage-variant
+            icon_color: "{% set p = states('sensor.garage_door_garage_door_position') | int(-1) %}{{ 'grey' if p < 0 else 'green' if p == 0 else 'blue' if p <= 10 else 'amber' }}"
+            multiline_secondary: true
+            tap_action:
+              action: more-info
+            grid_options:
+              columns: 6
+          - type: custom:mushroom-template-card
+            entity: binary_sensor.warmepumpe_heizen
+            primary: Heizung
+            secondary: >-
+              {{ states('select.heizung_betriebsart') }} · {{ 'heizt' if is_state('binary_sensor.warmepumpe_heizen', 'on') else 'Pause' if is_state('binary_sensor.warmepumpe_heizen', 'off') else 'Status ?' }}
+            icon: mdi:heat-pump
+            icon_color: "{{ 'deep-orange' if is_state('binary_sensor.warmepumpe_heizen', 'on') else 'grey' }}"
+            multiline_secondary: true
+            tap_action:
+              action: navigate
+              navigation_path: /lovelace-heizung/waermepumpe
+            grid_options:
+              columns: 6
+          - type: custom:mushroom-template-card
+            entity: sensor.leistung_bezug_gesamt_2
+            primary: Strom
+            secondary: >-
+              {{ states('sensor.leistung_bezug_gesamt_2') | int(0) }} W · heute {{ states('sensor.energie_bezug_tag') | int(0) }} kWh
+            icon: mdi:lightning-bolt
+            icon_color: "{{ 'red' if states('sensor.leistung_bezug_gesamt_2') | int(0) > 3000 else 'yellow' }}"
+            multiline_secondary: true
+            tap_action:
+              action: navigate
+              navigation_path: /lovelace-energie/home
+            grid_options:
+              columns: 6
+          - type: custom:mushroom-template-card
+            entity: input_boolean.briefkasten_post
+            primary: Briefkasten
+            secondary: >-
+              {% set da = is_state('input_boolean.briefkasten_post', 'on') %}{% set t = state_attr('input_datetime.' ~ ('briefkasten_post_seit' if da else 'briefkasten_letzte_leerung'), 'timestamp') %}{% set n = states('input_number.briefkasten_einwuerfe') | int(0) %}{% set heute = t and t >= today_at('00:00').timestamp() %}{{ 'Post' if da else 'leer' }}{% if t and t | timestamp_custom('%H:%M:%S') != '00:00:00' %} seit {{ t | timestamp_custom('%H:%M' if heute else '%d.%m.') }}{% endif %}{{ ' · ' ~ n ~ '×' if da and n > 1 else '' }}
+            icon: "{{ 'mdi:mailbox-up' if is_state('input_boolean.briefkasten_post', 'on') else 'mdi:mailbox-outline' }}"
+            icon_color: "{{ 'blue' if is_state('input_boolean.briefkasten_post', 'on') else 'grey' }}"
+            multiline_secondary: true
+            tap_action:
+              action: navigate
+              navigation_path: /lovelace-raeume/aussen
+            grid_options:
+              columns: 6
+          - type: custom:mushroom-template-card
+            entity: vacuum.roborock_qv_35a
+            primary: Saugroboter
+            secondary: >-
+              {{ state_translated('vacuum.roborock_qv_35a') }}
+            icon: mdi:robot-vacuum
+            icon_color: "{{ 'red' if is_state('vacuum.roborock_qv_35a', 'error') else 'teal' if is_state('vacuum.roborock_qv_35a', 'cleaning') else 'grey' }}"
+            multiline_secondary: true
+            tap_action:
+              action: navigate
+              navigation_path: /lovelace-reinigung/wischroboter-eg
+            grid_options:
+              columns: 6
+
+      ###########################################################################
+      # 3. BEDIENEN                                                             #
+      # Rollos/Lamellen fahren direkt: die Beschattung liest das als Hand-      #
+      # Bedienung und lässt die Räume danach für die GUI-Dauer in Ruhe.         #
+      ###########################################################################
+      - type: grid
+        column_span: 1
+        cards:
+          - type: heading
+            heading: Bedienen
             icon: mdi:gesture-tap-button
 
           # Rollos = Position (3 Stück). Raffstore = Lamellen: die stehen laut
@@ -335,131 +481,277 @@ views:
                 tap_action:
                   action: toggle
 
+          # Licht Wohnküche: die vier häufigen Szenen, alle unter Räume → EG.
+          - type: custom:mushroom-chips-card
+            alignment: center
+            chips:
+              - type: template
+                content: Frühstück
+                icon: mdi:coffee
+                icon_color: "{{ 'amber' if is_state('input_select.wohnkueche_lichtmodus', 'fruehstueck') else 'grey' }}"
+                tap_action:
+                  action: call-service
+                  service: script.wohnkueche_lichtszene_aktivieren
+                  data:
+                    scene: fruehstueck
+              - type: template
+                content: Abend
+                icon: mdi:silverware-fork-knife
+                icon_color: "{{ 'orange' if is_state('input_select.wohnkueche_lichtmodus', 'werktag_abend_aktiv') else 'grey' }}"
+                tap_action:
+                  action: call-service
+                  service: script.wohnkueche_lichtszene_aktivieren
+                  data:
+                    scene: werktag_abend_aktiv
+              - type: template
+                content: Relax
+                icon: mdi:sofa
+                icon_color: "{{ 'deep-orange' if is_state('input_select.wohnkueche_lichtmodus', 'werktag_relax') else 'grey' }}"
+                tap_action:
+                  action: call-service
+                  service: script.wohnkueche_lichtszene_aktivieren
+                  data:
+                    scene: werktag_relax
+              - type: template
+                content: Spät
+                icon: mdi:weather-night
+                icon_color: "{{ 'indigo' if is_state('input_select.wohnkueche_lichtmodus', 'spaetabend') else 'grey' }}"
+                tap_action:
+                  action: call-service
+                  service: script.wohnkueche_lichtszene_aktivieren
+                  data:
+                    scene: spaetabend
+
+          - type: custom:mushroom-template-card
+            primary: Alle Lichter aus
+            secondary: ganzes Haus, auch außen
+            icon: mdi:lightbulb-group-off
+            icon_color: grey
+            tap_action:
+              action: call-service
+              service: light.turn_off
+              target:
+                entity_id: all
+              confirmation:
+                text: Wirklich alle Lichter im Haus und außen ausschalten?
+
       ###########################################################################
-      # AUSSEN                                                                  #
+      # 4. HEUTE                                                                #
       ###########################################################################
       - type: grid
-        column_span: 2
+        column_span: 1
         cards:
           - type: heading
-            heading: Außen
-            icon: mdi:weather-partly-cloudy
+            heading: Heute
+            icon: mdi:calendar-today
 
           - type: weather-forecast
             entity: weather.forecast_home
             show_current: true
-            show_forecast: false
+            show_forecast: true
+            forecast_type: daily
 
-          - type: custom:mini-graph-card
-            name: Außentemperatur 24 h
-            entities:
-              - entity: sensor.outdoor_temperature
-                name: Temp
-            hours_to_show: 24
-            points_per_hour: 2
-            line_width: 2
-            show:
-              labels: true
-              extrema: true
+          # Nächste Abholung. Der Kalender gilt nur für 2027 -> danach neuen
+          # Kalender anlegen und hier die Entität tauschen.
+          - type: custom:mushroom-template-card
+            entity: calendar.mull_2027
+            primary: >-
+              {{ (state_attr('calendar.mull_2027', 'message') or 'Kein Mülltermin').split(' (')[0] }}
+            secondary: >-
+              {% set s = state_attr('calendar.mull_2027', 'start_time') %}{% set d = (as_datetime(s).date() - now().date()).days if s else 99 %}{% if not s %}Kalender prüfen{% elif d <= 0 %}heute{% elif d == 1 %}morgen · heute Abend rausstellen{% else %}{{ ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'][as_datetime(s).weekday()] }} {{ as_datetime(s).strftime('%d.%m.') }} · in {{ d }} Tagen{% endif %}
+            icon: mdi:trash-can
+            icon_color: "{% set s = state_attr('calendar.mull_2027', 'start_time') %}{% set d = (as_datetime(s).date() - now().date()).days if s else 99 %}{{ 'red' if d <= 1 else 'brown' }}"
+            tap_action:
+              action: more-info
+
+          - type: picture-entity
+            entity: camera.haustur_entry_high_resolution_channel
+            name: Haustür
+            show_state: false
+            camera_view: auto
 
       ###########################################################################
-      # NAVIGATION — dupliziert die Sidebar bewusst (am Handy eingeklappt).     #
-      # Stockwerke springen direkt in den passenden Tab von "Räume".            #
+      # 5. RÄUME — Vorlage raum_kachel (dashboard/templates.yaml)               #
       ###########################################################################
       - type: grid
-        column_span: 4
+        column_span: 3
+        cards:
+          - type: heading
+            heading: Räume
+            icon: mdi:floor-plan
+
+          - type: custom:decluttering-card
+            template: raum_kachel
+            variables:
+              - name: Wohnküche
+              - temp: sensor.kitchen_temperature
+              - icon: mdi:silverware-fork-knife
+              - ziel: /lovelace-raeume/eg
+              - lichter: light.esszimmer_licht light.licht_kueche_fenster light.licht_kueche_fenster_2 light.licht_spuele_kueche light.licht_vitrine_kueche light.livingroom_main_light light.livingroom_reading_light light.livingroom_led_stripes
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: raum_kachel
+            variables:
+              - name: Garderobe
+              - temp: sensor.wardrobe_temperature
+              - icon: mdi:hanger
+              - ziel: /lovelace-raeume/eg
+              - lichter: light.wardrobe_light light.entrance_light
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: raum_kachel
+            variables:
+              - name: WC EG
+              - temp: sensor.wc_gf_temperature
+              - icon: mdi:toilet
+              - ziel: /lovelace-raeume/eg
+              - lichter: light.wc_eg_light
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: raum_kachel
+            variables:
+              - name: Schlafzimmer
+              - temp: sensor.bedroom
+              - icon: mdi:bed
+              - ziel: /lovelace-raeume/og
+              - lichter: light.bedroom_main_light light.bedroom_bed_light_left light.bedroom_bed_light_right
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: raum_kachel
+            variables:
+              - name: Büro
+              - temp: sensor.kind2_temperature
+              - icon: mdi:desk
+              - ziel: /lovelace-raeume/og
+              - lichter: light.office_light
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: raum_kachel
+            variables:
+              - name: Gästezimmer
+              - temp: sensor.guest_room_temperature
+              - icon: mdi:bed-outline
+              - ziel: /lovelace-raeume/og
+              - lichter: light.guest_light
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: raum_kachel
+            variables:
+              - name: Bad
+              - temp: sensor.bathroom_temperature
+              - icon: mdi:shower
+              - ziel: /lovelace-raeume/og
+              - lichter: light.bathroom_main_light light.bathroom_mirror_light
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: raum_kachel
+            variables:
+              - name: WC OG
+              - temp: sensor.wc_og_temperature
+              - icon: mdi:toilet
+              - ziel: /lovelace-raeume/og
+              - lichter: light.wc_og_light
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: raum_kachel
+            variables:
+              - name: Galerie
+              - temp: sensor.gallery_og_temperature
+              - icon: mdi:stairs
+              - ziel: /lovelace-raeume/og
+              - lichter: light.gallery_og_light light.stairway_eg_og_light_2
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: raum_kachel
+            variables:
+              - name: Hobbyraum
+              - temp: sensor.hobby_temperature
+              - icon: mdi:dumbbell
+              - ziel: /lovelace-raeume/keller
+              - lichter: light.hobby_light
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: raum_kachel
+            variables:
+              - name: Technik & Lager
+              - temp: sensor.engineering_temperature
+              - icon: mdi:cog
+              - ziel: /lovelace-raeume/keller
+              - lichter: light.engineering_light light.storage_light
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: raum_kachel
+            variables:
+              - name: Vorraum KG
+              - temp: sensor.basement_hallway_temperture
+              - icon: mdi:door
+              - ziel: /lovelace-raeume/keller
+              - lichter: light.basement_main_light light.basement_wall_light light.stairs_kg_eg_light_eg
+            grid_options:
+              columns: 6
+
+      ###########################################################################
+      # 6. BEREICHE                                                             #
+      ###########################################################################
+      - type: grid
+        column_span: 3
         cards:
           - type: heading
             heading: Bereiche
             icon: mdi:view-dashboard
-
-          - type: grid
-            columns: 4
-            square: false
-            cards:
-              - type: custom:mushroom-template-card
-                primary: Beschattung
-                secondary: >
-                  {% set b = states('sensor.beschattung_blocker') | int(0) %}
-                  {% if b > 0 %}{{ b }} blockiert
-                  {% elif is_state('binary_sensor.sonne_trifft_sued', 'on')
-                       or is_state('binary_sensor.sonne_trifft_west', 'on')
-                       or is_state('binary_sensor.sonne_trifft_nord', 'on') %}Sonne auf Fassade
-                  {% else %}Automatik läuft{% endif %}
-                icon: mdi:blinds-horizontal
-                icon_color: "{% if states('sensor.beschattung_blocker') | int(0) > 0 %}amber{% elif is_state('binary_sensor.sonne_trifft_sued', 'on') or is_state('binary_sensor.sonne_trifft_west', 'on') %}orange{% else %}grey{% endif %}"
-                tap_action:
-                  action: navigate
-                  navigation_path: /lovelace-beschattung/home
-
-              - type: custom:mushroom-template-card
-                primary: Sicherheit
-                secondary: >
-                  {% set smoke = states.binary_sensor | selectattr('attributes.device_class', 'eq', 'smoke') | selectattr('state', 'eq', 'on') | list | count %}
-                  {% set offen = states('sensor.offene_oeffnungen') | int(0) %}
-                  {% if smoke > 0 %}🚨 {{ smoke }} Rauchalarm
-                  {% elif offen > 0 %}🪟 {{ offen }} offen
-                  {% else %}Alles ruhig{% endif %}
-                icon: mdi:shield-home
-                icon_color: "{% set smoke = states.binary_sensor | selectattr('attributes.device_class', 'eq', 'smoke') | selectattr('state', 'eq', 'on') | list | count %}{% if smoke > 0 %}red{% elif states('sensor.offene_oeffnungen') | int(0) > 0 %}amber{% else %}green{% endif %}"
-                tap_action:
-                  action: navigate
-                  navigation_path: /lovelace-sicherheit/home
-
-              - type: custom:mushroom-template-card
-                primary: Klima
-                secondary: "Räume · Lüften"
-                icon: mdi:home-thermometer
-                icon_color: blue
-                tap_action:
-                  action: navigate
-                  navigation_path: /lovelace-klima/home
-
-              - type: custom:mushroom-template-card
-                primary: Heizung
-                secondary: "{{ states('select.heizung_betriebsart') }}"
-                icon: mdi:heat-pump
-                icon_color: deep-orange
-                tap_action:
-                  action: navigate
-                  navigation_path: /lovelace-heizung/waermepumpe
-
-              - type: custom:mushroom-template-card
-                primary: Energie
-                secondary: "{{ states('sensor.leistung_bezug_gesamt') | int(0) }} W"
-                icon: mdi:lightning-bolt
-                icon_color: yellow
-                tap_action:
-                  action: navigate
-                  navigation_path: /lovelace-energie/home
-
-              - type: custom:mushroom-template-card
-                primary: Erdgeschoss
-                icon: mdi:home-floor-g
-                icon_color: teal
-                tap_action:
-                  action: navigate
-                  navigation_path: /lovelace-raeume/eg
-              - type: custom:mushroom-template-card
-                primary: Obergeschoss
-                icon: mdi:home-roof
-                icon_color: teal
-                tap_action:
-                  action: navigate
-                  navigation_path: /lovelace-raeume/og
-              - type: custom:mushroom-template-card
-                primary: Keller
-                secondary: Licht · Lüften
-                icon: mdi:home-floor-b
-                icon_color: teal
-                tap_action:
-                  action: navigate
-                  navigation_path: /lovelace-raeume/keller
-              - type: custom:mushroom-template-card
-                primary: Außen
-                secondary: Garage · Terrasse
+          - type: custom:mushroom-chips-card
+            alignment: center
+            chips:
+              - type: template
+                content: Außen
                 icon: mdi:tree
-                icon_color: green
                 tap_action:
                   action: navigate
                   navigation_path: /lovelace-raeume/aussen
+              - type: template
+                content: Beschattung
+                icon: mdi:blinds-horizontal
+                tap_action:
+                  action: navigate
+                  navigation_path: /lovelace-beschattung/home
+              - type: template
+                content: Klima
+                icon: mdi:home-thermometer
+                tap_action:
+                  action: navigate
+                  navigation_path: /lovelace-klima/home
+              - type: template
+                content: Heizung
+                icon: mdi:heat-pump
+                tap_action:
+                  action: navigate
+                  navigation_path: /lovelace-heizung/waermepumpe
+              - type: template
+                content: Energie
+                icon: mdi:lightning-bolt
+                tap_action:
+                  action: navigate
+                  navigation_path: /lovelace-energie/home
+              - type: template
+                content: Sicherheit
+                icon: mdi:shield-home
+                tap_action:
+                  action: navigate
+                  navigation_path: /lovelace-sicherheit/home
+              - type: template
+                content: Reinigung
+                icon: mdi:robot-vacuum
+                tap_action:
+                  action: navigate
+                  navigation_path: /lovelace-reinigung/wischroboter-eg

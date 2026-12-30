@@ -336,6 +336,25 @@ klima_raum:
       entity: "[[feuchte]]"
 
 # -----------------------------------------------------------------------------
+# RAUM-KACHEL (Startseite) — Temperatur + wie viele Lichter an sind.
+# Variablen: name, temp, icon, ziel (Pfad), lichter (mit Leerzeichen getrennt)
+# Tippen öffnet das Stockwerk, Halten den Temperatur-Verlauf.
+# -----------------------------------------------------------------------------
+raum_kachel:
+  card:
+    type: custom:mushroom-template-card
+    entity: "[[temp]]"
+    primary: "[[name]]"
+    secondary: "{% set n = '[[lichter]]'.split() | select('is_state', 'on') | list | count %}{{ states('[[temp]]') | float(0) | round(1) if has_value('[[temp]]') else '–' }} °C{{ ' · ' ~ n ~ ' Licht' if n == 1 else ' · ' ~ n ~ ' Lichter' if n > 1 else '' }}"
+    icon: "[[icon]]"
+    icon_color: "{{ 'amber' if '[[lichter]]'.split() | select('is_state', 'on') | list | count > 0 else 'grey' }}"
+    tap_action:
+      action: navigate
+      navigation_path: "[[ziel]]"
+    hold_action:
+      action: more-info
+
+# -----------------------------------------------------------------------------
 # BEWEGUNGSMELDER — Status in Klartext + alle Einstellungen
 #   [ Name · was der Melder gerade tut und warum ]  [🔒]
 #   Nachlaufzeit / Schaltschwelle als Regler, darunter Schnellwahl und

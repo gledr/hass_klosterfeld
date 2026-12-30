@@ -6,7 +6,7 @@ YAML-Dashboards, git-getrackt. Registriert in `configuration.yaml` unter `lovela
 
 | Sidebar | Datei | Tabs |
 |---|---|---|
-| Klosterfeld | `../ui-lovelace.yaml` | — (Alarme, Schnell-Aktionen, Außen, Navigation) |
+| Klosterfeld | `../ui-lovelace.yaml` | — (Hinweise, Haus, Bedienen, Heute, Räume, Bereiche) |
 | Räume | `raeume.yaml` | EG (`erdgeschoss.yaml`) · OG (`obergeschoss.yaml`) · Keller (`keller.yaml`) · Außen (`aussen.yaml`) |
 | Beschattung | `beschattung.yaml` | Räume · Einstellungen |
 | Klima | `klima.yaml` | Übersicht · Lüften |
@@ -39,6 +39,7 @@ Wiederkehrende Karten sind decluttering-Templates, eingebunden per
 | `sollwert` | Heizungs-Sollwert eines OG-Stellantriebs (Slider + −/+ / 20 °C / Status) | Räume → OG, Heizung |
 | `lueften` | Lüften-Kachel (Taupunkt + Empfehlung) | Räume |
 | `lueften_raum` | Lüften-Detail (Werte + Empfehlung) | Klima → Lüften, Räume → Keller |
+| `raum_kachel` | Temp + Lichter an, Tippen öffnet das Stockwerk | Klosterfeld |
 | `klima_raum` | Temp · Feuchte, Icon = Lüften-Logo | Klima → Übersicht |
 
 Variablen werden **textuell** ersetzt (`[[name]]`), bevor HA das Jinja rendert.
