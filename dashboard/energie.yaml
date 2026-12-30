@@ -196,8 +196,12 @@ views:
         column_span: 1
         cards:
           - type: heading
-            heading: Summe
-            icon: mdi:sigma
+            heading: Energiefluss
+            icon: mdi:transit-connection-variant
+          # Die animierte Karte des eingebauten Dashboards (Netz -> Haus).
+          - type: energy-distribution
+            grid_options:
+              columns: full
           - type: energy-sources-table
             grid_options:
               columns: full
