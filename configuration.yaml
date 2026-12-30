@@ -1755,6 +1755,26 @@ input_number:
     step: 500
     initial: 5000
     unit_of_measurement: "lx"
+  # Blendschutz Wohnzimmer (Lamellen nach Sonnenstand). Wie die übrigen
+  # Schwellen mit initial: — ein Neustart setzt auf diese Werte zurück, also
+  # gefundene Werte hier eintragen.
+  blendung_wohnzimmer_lux:
+    name: Blendschutz Wohnzimmer ab
+    icon: mdi:brightness-5
+    min: 500
+    max: 20000
+    step: 500
+    initial: 3000
+    unit_of_measurement: "lx"
+  # Wird zur berechneten Lamellenstellung addiert: minus = weiter zu.
+  blendung_wohnzimmer_korrektur:
+    name: Blendschutz Wohnzimmer Feinabstimmung
+    icon: mdi:tune-vertical
+    min: -30
+    max: 20
+    step: 5
+    initial: 0
+    unit_of_measurement: "%"
   beschattung_lux_sud:
     name: Beschattung Lux Schwelle Süd
     min: 5000

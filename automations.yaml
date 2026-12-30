@@ -1530,6 +1530,10 @@
         entity_id:
           - binary_sensor.blendung_buero
           - binary_sensor.blendung_wohnzimmer
+      # Feinabstimmung verstellt → sofort nachfahren, sonst sieht man die
+      # Wirkung erst beim nächsten /15-Lauf
+      - platform: state
+        entity_id: input_number.blendung_wohnzimmer_korrektur
       # Präsenz im Wohnzimmer → Blendungs-Präsenz-Gate neu bewerten. Der
       # Präsenz-Hold hält einen von Hand geöffneten Raffstore offen, solange
       # jemand in der Wohnküche ist, plus praesenz_nachlauf (1800 s). Der
@@ -1731,11 +1735,16 @@
               # unabhängig von Temperatur/Saison und Wochentag. Nur wenn
               # jemand im Raum ist (mit 30 Min Nachlauf) — ohne Person darf
               # die Sonne rein. Default tagsueber: Behang unten, Lamellen 50 %.
-              # Bei Blendung + Anwesenheit Lamellen fast zu (5 %). Ist die
-              # Sonne weg oder niemand mehr da, geht es zurueck auf 50 %.
+              # Bei Blendung + Anwesenheit folgen die Lamellen der Sonne: gerade
+              # so weit zu, dass kein direkter Strahl durchfällt (siehe
+              # target_tilt), nie weiter offen als blend_max. Ist die Sonne weg
+              # oder niemand mehr da, geht es zurück auf 50 %.
               blend_sensor: binary_sensor.blendung_wohnzimmer
               blend_praesenz: true
-              blend_tilt: 5
+              blend_nachfuehren: true
+              blend_min: 5
+              blend_max: 50
+              blend_korrektur: input_number.blendung_wohnzimmer_korrektur
               # Präsenz-Hold: Die Automation fährt hier NICHTS mehr von selbst
               # hoch. Wer den Raffstore von Hand aufmacht, während jemand in
               # der Wohnküche ist, behält ihn offen — der Tag-Modus fasst ihn
@@ -2075,6 +2084,27 @@
                   {% if mode == 'skip' %}-1
                   {% elif rtype == 'raffstore' %}
                     {% if mode == 'nacht' %}{{ 50 if sichtschutz_nacht | string | lower == 'true' else 0 }}
+                    {% elif mode == 'blend' and repeat.item.get('blend_nachfuehren', false) %}
+                      {# Kleinster Lamellenwinkel w (0° = waagerecht), der den
+                         direkten Strahl abfängt: w = asin(q * cos(p)) - p, mit
+                         Profilwinkel p und q = Lamellenabstand / -breite (ca.
+                         0,9). TIEFE Sonne braucht also STEILERE Lamellen. Dazu
+                         10° Reserve. 0 % = zu (~90°), 100 % = waagerecht, auf
+                         5 % gerastet. Ohne Sonnenstand: weit zu (blend_min).
+                         Umrechnung mit pi — die Filter radians/degrees kennt
+                         HA nicht, der Lauf bricht damit ab. #}
+                      {% set elev = state_attr('sun.sun', 'elevation') | float(0) %}
+                      {% set az = state_attr('sun.sun', 'azimuth') | float(180) %}
+                      {% set c = cos((az - repeat.item.get('fassade_az', 180)) * pi / 180) %}
+                      {% set lo = repeat.item.get('blend_min', 5) %}
+                      {% if c <= 0.05 or elev <= 0 %}{{ lo }}
+                      {% else %}
+                        {% set p = atan(tan(elev * pi / 180) / c) %}
+                        {% set w = (asin(0.9 * cos(p)) - p) * 180 / pi + 10 %}
+                        {% set k = states(repeat.item.get('blend_korrektur', '')) | float(0) %}
+                        {% set t = ((100 * (1 - w / 90) + k) / 5) | round(0) * 5 %}
+                        {{ [lo, [t, repeat.item.get('blend_max', 50)] | min] | max | int }}
+                      {% endif %}
                     {% elif mode == 'blend' and repeat.item.get('blend_tilt') is not none %}
                       {{ repeat.item.blend_tilt }}
                     {% elif mode in ['hitze', 'blend'] and repeat.item.get('sonnenstand', false)
@@ -2087,10 +2117,10 @@
                          Lauf um 1 % zuckt. #}
                       {% set elev = state_attr('sun.sun', 'elevation') | float(0) %}
                       {% set az = state_attr('sun.sun', 'azimuth') | float(180) %}
-                      {% set c = cos((az - repeat.item.get('fassade_az', 180)) | radians) %}
+                      {% set c = cos((az - repeat.item.get('fassade_az', 180)) * pi / 180) %}
                       {% if c <= 0.05 or elev <= 0 %}{{ repeat.item.hitze_tilt }}
                       {% else %}
-                        {% set p = atan(tan(elev | radians) / c) | degrees %}
+                        {% set p = atan(tan(elev * pi / 180) / c) * 180 / pi %}
                         {% set w = p + repeat.item.get('sonnenstand_reserve', 10) %}
                         {% set t = ((100 * (1 - w / 90)) / 5) | round(0) * 5 %}
                         {{ [repeat.item.get('sonnenstand_min', 10), [t, repeat.item.get('sonnenstand_max', 70)] | min] | max | int }}
@@ -2115,7 +2145,8 @@
                       {{ (cur_pos | int(-1) - target_pos | int) | abs > 2
                          or (target_tilt | int(-1) >= 0
                              and (cur_tilt | int(-1) - target_tilt | int) | abs
-                                 > (5 if repeat.item.get('sonnenstand', false) and mode in ['hitze', 'blend'] else 0)) }}
+                                 > (3 if mode == 'blend' and repeat.item.get('blend_nachfuehren', false)
+                                    else 5 if repeat.item.get('sonnenstand', false) and mode in ['hitze', 'blend'] else 0)) }}
                     {% else %}
                       {{ cur_pos | int(-1) != target_pos | int }}
                     {% endif %}
