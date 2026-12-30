@@ -171,7 +171,7 @@ views:
             grid_options:
               columns: full
           # Nur sichtbar, solange in der Datumsauswahl "Vergleichen" an ist.
-          - type: energy-compare-card
+          - type: energy-compare
             grid_options:
               columns: full
 
