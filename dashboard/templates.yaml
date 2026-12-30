@@ -16,6 +16,11 @@
 # icon/icon_color bleiben einzeilig: mushroom prüft Icons mit                  #
 # startsWith("mdi:") und Farben per exaktem Vergleich, ein führendes           #
 # Leerzeichen aus einem gefalteten Template lässt beides still verschwinden.   #
+#                                                                              #
+# Äußerste Karte einer Vorlage: nur grid oder custom:…, NICHT vertical-stack / #
+# horizontal-stack / conditional. Lädt die decluttering-card vor HAs           #
+# Karten-Helfern, kennt sie nur bereits geladene Kartentypen und zeigt sonst   #
+# "Custom element doesn't exist: vertical-stack". Innen ist alles erlaubt.     #
 ###############################################################################
 
 # -----------------------------------------------------------------------------
@@ -43,7 +48,9 @@ beschattung_raum:
     - hand: Hand
     - info: "''"
   card:
-    type: horizontal-stack
+    type: grid   # nicht horizontal-stack, siehe Dateikopf
+    columns: 2
+    square: false
     cards:
       - type: custom:mushroom-template-card
         entity: "[[cover]]"
@@ -102,7 +109,9 @@ sollwert:
     - name: Heizung
     - titel: ""
   card:
-    type: vertical-stack
+    type: grid   # nicht vertical-stack, siehe Dateikopf
+    columns: 1
+    square: false
     cards:
       - type: conditional
         conditions:
@@ -372,7 +381,9 @@ melder:
     - icon: mdi:motion-sensor
     - hell: sensor.keiner
   card:
-    type: vertical-stack
+    type: grid   # nicht vertical-stack, siehe Dateikopf
+    columns: 1
+    square: false
     cards:
       - type: horizontal-stack
         cards:
