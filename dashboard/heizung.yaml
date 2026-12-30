@@ -1,12 +1,14 @@
 ###############################################################################
-# HEIZUNG — Dedicated Dashboard für die Daikin Altherma Wärmepumpe              #
+# HEIZUNG — alles rund ums Heizen an einer Stelle                              #
 #                                                                              #
-# Ergänzt Klima → Heizung (Betriebsart + Raum-Sollwerte) um die Live-Werte der  #
-# Onecta-Integration: Systemtemperaturen, Warmwasser, Modi, Verbrauch, Verlauf. #
+# Betriebsart, Raum-Sollwerte OG und die Live-Werte der Daikin Altherma        #
+# (Onecta): Systemtemperaturen, Warmwasser, Modi, Temperatur-Verlauf.          #
+# Stromverbrauch der Wärmepumpe: Dashboard "Energie".                          #
 # Die Altherma-IDs stammen aus der UI-Integration; bei Neuaufnahme können sie   #
 # sich ändern — deshalb im Gerätebereich zusätzlich auto-entities.             #
 ###############################################################################
 title: Heizung
+decluttering_templates: !include templates.yaml
 views:
   #############################################################################
   # TAB 1 — WÄRMEPUMPE                                                        #
@@ -204,7 +206,7 @@ views:
                 name: Fehler
 
       ###########################################################################
-      # BETRIEBSART — Winter/Sommer + Handbetrieb (wie Klima → Heizung)           #
+      # BETRIEBSART — Winter/Sommer + Handbetrieb                                 #
       ###########################################################################
       - type: grid
         column_span: 1
@@ -264,6 +266,52 @@ views:
             entities:
               - entity: input_number.heizsaison_temp_schwelle
                 name: Heizsaison ab (Ø-Außen)
+
+      ###########################################################################
+      # RAUM-SOLLWERTE OG — dieselben Bausteine wie in Räume → OG               #
+      ###########################################################################
+      - type: grid
+        column_span: 2
+        cards:
+          - type: heading
+            heading: Raum-Sollwerte
+            icon: mdi:radiator
+
+          - type: custom:decluttering-card
+            template: sollwert
+            variables:
+              - raum: schlafzimmer
+              - titel: Schlafzimmer
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: sollwert
+            variables:
+              - raum: buro
+              - titel: Büro
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: sollwert
+            variables:
+              - raum: gastezimmer
+              - titel: Gästezimmer
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: sollwert
+            variables:
+              - raum: badezimmer
+              - titel: Badezimmer
+            grid_options:
+              columns: 6
+          - type: custom:decluttering-card
+            template: sollwert
+            variables:
+              - raum: wc_og
+              - titel: WC OG
+            grid_options:
+              columns: 6
 
       ###########################################################################
       # GERÄTE — discovery statt fester IDs (UI-Integration)                     #
@@ -363,81 +411,15 @@ views:
               fill: true
 
       - type: grid
-        column_span: 1
-        cards:
-          - type: heading
-            heading: Stromverbrauch Heizen
-            icon: mdi:lightning-bolt
-
-          - type: glance
-            columns: 4
-            entities:
-              - entity: sensor.altherma_climatecontrol_heating_daily_electrical_consumption
-                name: Heute
-              - entity: sensor.altherma_climatecontrol_heating_weekly_electrical_consumption
-                name: Woche
-              - entity: sensor.altherma_climatecontrol_monatlicher_stromverbrauch_heizung
-                name: Monat
-              - entity: sensor.altherma_climatecontrol_heating_yearly_electrical_consumption
-                name: Jahr
-
-          - type: custom:mini-graph-card
-            name: Tagesverbrauch 7 Tage
-            entities:
-              - entity: sensor.altherma_climatecontrol_heating_daily_electrical_consumption
-                name: Heizen
-                color: '#d97706'
-            hours_to_show: 168
-            points_per_hour: 1
-            line_width: 2
-            show:
-              labels: true
-              extrema: true
-
-      - type: grid
-        column_span: 1
-        cards:
-          - type: heading
-            heading: Stromverbrauch Warmwasser
-            icon: mdi:water-boiler
-
-          - type: glance
-            columns: 4
-            entities:
-              - entity: sensor.altherma_domestichotwatertank_heating_daily_electrical_consumption
-                name: Heute
-              - entity: sensor.altherma_domestichotwatertank_heating_weekly_electrical_consumption
-                name: Woche
-              - entity: sensor.altherma_domestichotwatertank_monatlicher_stromverbrauch_heizung
-                name: Monat
-              - entity: sensor.altherma_domestichotwatertank_heating_yearly_electrical_consumption
-                name: Jahr
-
-          - type: custom:mini-graph-card
-            name: Tagesverbrauch 7 Tage
-            entities:
-              - entity: sensor.altherma_domestichotwatertank_heating_daily_electrical_consumption
-                name: Warmwasser
-                color: '#0284c7'
-            hours_to_show: 168
-            points_per_hour: 1
-            line_width: 2
-            show:
-              labels: true
-              extrema: true
-
-      - type: grid
         column_span: 2
         cards:
-          - type: custom:expander-card
-            title: Woher kommen die Verbrauchswerte?
-            expanded: false
-            cards:
-              - type: markdown
-                content: >-
-                  Alle Verbrauchszähler kommen direkt aus der Daikin-Onecta-
-                  Integration (nicht aus dem Hausstromzähler). „Heute/Woche/Jahr"
-                  sind die Original-Zähler der Anlage, „Monat" ist ein
-                  abgeleiteter Helper. Die Werte sind kWh und können bei
-                  Neustart der Integration kurzzeitig zurückspringen.
-                  Der Gesamtstrombezug des Hauses steht unter **Energie**.
+          - type: custom:mushroom-template-card
+            primary: Stromverbrauch
+            secondary: >-
+              Heute: Heizen {{ states('sensor.altherma_climatecontrol_heating_daily_electrical_consumption') }} kWh ·
+              Warmwasser {{ states('sensor.altherma_domestichotwatertank_heating_daily_electrical_consumption') }} kWh
+            icon: mdi:lightning-bolt
+            icon_color: amber
+            tap_action:
+              action: navigate
+              navigation_path: /lovelace-energie/verlauf

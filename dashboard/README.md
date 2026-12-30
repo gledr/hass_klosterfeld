@@ -6,22 +6,24 @@ YAML-Dashboards, git-getrackt. Registriert in `configuration.yaml` unter `lovela
 
 | Sidebar | Datei | Tabs |
 |---|---|---|
-| Übersicht | `../ui-lovelace.yaml` | — (Alarme, Schnell-Aktionen, Außen, Navigation) |
+| Klosterfeld | `../ui-lovelace.yaml` | — (Alarme, Schnell-Aktionen, Außen, Navigation) |
 | Räume | `raeume.yaml` | EG (`erdgeschoss.yaml`) · OG (`obergeschoss.yaml`) · Keller (`keller.yaml`) · Außen (`aussen.yaml`) |
 | Beschattung | `beschattung.yaml` | Räume · Einstellungen |
-| Klima | `klima.yaml` | Übersicht · Heizung · Lüften |
-| Heizung | `heizung.yaml` | Wärmepumpe · Verlauf (Altherma-Livewerte, Warmwasser, Verbrauch) |
+| Klima | `klima.yaml` | Übersicht · Lüften |
+| Heizung | `heizung.yaml` | Wärmepumpe (Betriebsart, Raum-Sollwerte, Altherma-Livewerte, Warmwasser) · Verlauf |
 | Sicherheit | `sicherheit.yaml` | — |
-| Energie | `energie.yaml` | Übersicht · Details |
+| Energie | `energie.yaml` | Übersicht · Verlauf (Karten des eingebauten HA-Energie-Dashboards + Wärmepumpe) · Details |
 | Reinigung | `reinigung.yaml` | Wischroboter Erdgeschoss |
 
 Die Stockwerks-Dateien sind **einzelne Views** (kein `title:`/`views:`-Kopf), `raeume.yaml`
 bindet sie per `!include` ein. URLs: `/lovelace-raeume/eg`, `/og`, `/keller`, `/aussen`.
 
-`heizung.yaml` ist das Detail-Dashboard für die Daikin Altherma (Systemwerte,
-Warmwasser-Sollwert, Verbrauch, Verläufe). `Klima → Heizung` bleibt die kompakte
-Steuerung mit allen Raum-Sollwerten; die Betriebsart-Schalter sind im neuen
-Dashboard für den direkten Zugriff noch einmal vorhanden.
+Alles zum Heizen steht in `heizung.yaml` (früher zusätzlich `Klima → Heizung`), der
+Stromverbrauch der Wärmepumpe nur in `energie.yaml`.
+
+`Energie → Verlauf` nutzt die Karten des eingebauten HA-Energie-Dashboards. Deren
+Quellen (Hauszähler, Wärmepumpe) liegen in HA unter Einstellungen → Dashboards →
+Energie, nicht im Repo — dort nichts löschen, nur den Seitenleisten-Eintrag ausblenden.
 
 Früher waren das 10 Sidebar-Einträge (Erdgeschoss, Obergeschoss, Keller, Aussen, Lüften
 einzeln). Alte Lesezeichen / Handy-Shortcuts auf `/lovelace-erdgeschoss` usw. zeigen ins Leere.
@@ -34,7 +36,7 @@ Wiederkehrende Karten sind decluttering-Templates, eingebunden per
 | Template | Wofür | Benutzt in |
 |---|---|---|
 | `beschattung_raum` | Raum-Zeile mit Stand, Blockier-Grund, 🔒/✋ | Beschattung |
-| `sollwert` | Heizungs-Sollwert eines OG-Stellantriebs (Slider + −/+ / 20 °C / Status) | Räume → OG, Klima → Heizung |
+| `sollwert` | Heizungs-Sollwert eines OG-Stellantriebs (Slider + −/+ / 20 °C / Status) | Räume → OG, Heizung |
 | `lueften` | Lüften-Kachel (Taupunkt + Empfehlung) | Räume |
 | `lueften_raum` | Lüften-Detail (Werte + Empfehlung) | Klima → Lüften, Räume → Keller |
 | `klima_raum` | Temp · Feuchte, Icon = Lüften-Logo | Klima → Übersicht |

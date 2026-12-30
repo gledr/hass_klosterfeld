@@ -1,11 +1,11 @@
 ###############################################################################
 # KLIMA                                                                        #
 #                                                                              #
-# Drei Tabs:                                                                   #
+# Zwei Tabs:                                                                   #
 #   Übersicht — Außen, Auffälligkeiten, eine Kachel pro Raum (Temp · Feuchte,  #
 #               Icon = Lüften-Logo, wo es eine Empfehlung gibt), Trends        #
-#   Heizung   — Betriebsart Sommer/Winter, Wärmepumpe, alle Raum-Sollwerte     #
 #   Lüften    — Empfehlung + Taupunkt pro Raum (vorher eigenes Dashboard)      #
+# Betriebsart, Wärmepumpe und Raum-Sollwerte: Dashboard "Heizung".             #
 #                                                                              #
 # Kacheln = decluttering-Templates aus templates.yaml.                         #
 ###############################################################################
@@ -174,7 +174,7 @@ views:
               multiline_secondary: true
               tap_action:
                 action: navigate
-                navigation_path: /lovelace-klima/heizung
+                navigation_path: /lovelace-heizung/waermepumpe
 
       ###########################################################################
       # ERDGESCHOSS                                                             #
@@ -383,221 +383,7 @@ views:
                 name: Bad
 
   #############################################################################
-  # TAB 2 — HEIZUNG                                                           #
-  #############################################################################
-  # Betriebsart Sommer/Winter kommt aus dem KNX-Select in configuration.yaml
-  # (GA 7/0/0, 1 = Sommer / 0 = Winter). Ohne Status-GA kennt HASS nur den
-  # zuletzt gesendeten Wert — der bleibt über Neustarts erhalten, ändert sich
-  # aber nicht, wenn am Taster umgestellt wird.
-  - title: Heizung
-    path: heizung
-    icon: mdi:heat-pump
-    type: sections
-    max_columns: 3
-    sections:
-
-      - type: grid
-        column_span: 1
-        cards:
-          - type: heading
-            heading: Wärmepumpe
-            icon: mdi:heat-pump
-            badges:
-              - type: entity
-                entity: sensor.altherma_climatecontrol_outdoor_temperature
-                name: Außen (Nord)
-              - type: entity
-                entity: sensor.altherma_climatecontrol_heating_daily_electrical_consumption
-                name: Heute
-
-          - type: custom:mushroom-template-card
-            primary: Betriebsart Heizung
-            secondary: >-
-              {% set mode = states('select.heizung_betriebsart') %}
-              {% if mode == 'Winter' %}Winterbetrieb – Heizung aktiv
-              {% elif mode == 'Sommer' %}Sommerbetrieb – Heizung abgeschaltet
-              {% else %}Betriebsart unbekannt{% endif %}
-              · Ø-Außen {{ states('sensor.outdoor_temperature_avg') }} °C
-            icon: mdi:heat-pump
-            icon_color: "{% if is_state('select.heizung_betriebsart','Winter') %}deep-orange{% elif is_state('select.heizung_betriebsart','Sommer') %}light-blue{% else %}grey{% endif %}"
-            tap_action:
-              action: call-service
-              service: script.heizung_betriebsart_umschalten
-
-          # Nur "template"-Chips rendern Jinja in icon/icon_color/content.
-          - type: custom:mushroom-chips-card
-            alignment: center
-            chips:
-              - type: template
-                icon: mdi:snowflake
-                content: Winter
-                icon_color: "{% if is_state('select.heizung_betriebsart','Winter') %}blue{% else %}grey{% endif %}"
-                tap_action:
-                  action: call-service
-                  service: select.select_option
-                  data:
-                    entity_id: select.heizung_betriebsart
-                    option: Winter
-              - type: template
-                icon: mdi:white-balance-sunny
-                content: Sommer
-                icon_color: "{% if is_state('select.heizung_betriebsart','Sommer') %}amber{% else %}grey{% endif %}"
-                tap_action:
-                  action: call-service
-                  service: select.select_option
-                  data:
-                    entity_id: select.heizung_betriebsart
-                    option: Sommer
-              # Handbetrieb-Chip schaltet die Sperre der Automatik — nur ohne
-              # Handbetrieb darf die Automation GA 7/0/0 anfassen.
-              - type: template
-                icon: "{% if is_state('input_boolean.heizung_betriebsart_manuell','on') %}mdi:hand-back-right{% else %}mdi:robot-outline{% endif %}"
-                content: "{% if is_state('input_boolean.heizung_betriebsart_manuell', 'on') %}Handbetrieb{% else %}Automatik{% endif %}"
-                icon_color: "{% if is_state('input_boolean.heizung_betriebsart_manuell','on') %}amber{% else %}green{% endif %}"
-                tap_action:
-                  action: call-service
-                  service: input_boolean.toggle
-                  data:
-                    entity_id: input_boolean.heizung_betriebsart_manuell
-
-          # Status: Heizsaison, WP, Heizung aktiv. heizung_aktiv ist
-          # "unavailable", solange die Betriebsart unbekannt ist.
-          - type: custom:mushroom-chips-card
-            alignment: center
-            chips:
-              - type: template
-                icon: "{% if is_state('binary_sensor.heizsaison','on') %}mdi:snowflake{% else %}mdi:weather-sunny{% endif %}"
-                content: >-
-                  {% if is_state('binary_sensor.heizsaison', 'on') %}Heizsaison
-                  {% elif is_state('binary_sensor.heizsaison', 'off') %}Sommerzeit
-                  {% else %}Heizsaison ?{% endif %}
-                icon_color: "{% if is_state('binary_sensor.heizsaison','on') %}blue{% elif is_state('binary_sensor.heizsaison','off') %}amber{% else %}grey{% endif %}"
-              - type: template
-                icon: "{% if is_state('binary_sensor.warmepumpe_heizen','on') %}mdi:fire{% else %}mdi:heat-pump-outline{% endif %}"
-                content: >-
-                  {% if is_state('binary_sensor.warmepumpe_heizen', 'on') %}WP heizt
-                  {% elif is_state('binary_sensor.warmepumpe_heizen', 'off') %}WP Pause
-                  {% else %}WP unbekannt{% endif %}
-                icon_color: "{% if is_state('binary_sensor.warmepumpe_heizen','on') %}deep-orange{% else %}grey{% endif %}"
-              - type: template
-                icon: mdi:fire
-                content: >-
-                  {% if is_state('binary_sensor.heizung_aktiv', 'on') %}Heizung an
-                  {% elif is_state('binary_sensor.heizung_aktiv', 'off') %}Heizung aus
-                  {% else %}unbekannt{% endif %}
-                icon_color: "{% if is_state('binary_sensor.heizung_aktiv','on') %}deep-orange{% else %}grey{% endif %}"
-
-          # Erklärt den Chip "WP unbekannt": WP = Wärmepumpe, und "unbekannt"
-          # heißt, dass HA gerade keinen Status von der Daikin-Anlage bekommt.
-          - type: conditional
-            conditions:
-              - condition: state
-                entity: binary_sensor.warmepumpe_heizen
-                state:
-                  - unknown
-                  - unavailable
-            card:
-              type: custom:mushroom-template-card
-              primary: Status der Wärmepumpe unbekannt
-              secondary: >-
-                Home Assistant bekommt gerade keinen Status von der Wärmepumpe
-                — deshalb steht oben „WP unbekannt“ statt „WP heizt“ oder
-                „WP Pause“. Meist ist die Daikin-Onecta-Integration oder das
-                Gateway offline; die Werte unter „Wärmepumpe & Warmwasser“
-                zeigen dann dasselbe.
-              icon: mdi:heat-pump-outline
-              icon_color: grey
-              multiline_secondary: true
-
-          - type: conditional
-            conditions:
-              - condition: state
-                entity: binary_sensor.warmepumpe_heizen
-                state: "on"
-              - condition: state
-                entity: select.heizung_betriebsart
-                state: Sommer
-            card:
-              type: custom:mushroom-template-card
-              primary: Heizt trotz Sommerbetrieb
-              secondary: >-
-                Die Wärmepumpe fordert Heizen an, GA 7/0/0 steht aber auf
-                Sommer. Kurz prüfen, ob am Taster umgestellt wurde.
-              icon: mdi:alert-outline
-              icon_color: red
-              multiline_secondary: true
-
-          - type: entities
-            show_header_toggle: false
-            entities:
-              - entity: input_number.heizsaison_temp_schwelle
-                name: Heizsaison ab (Ø-Außen)
-              - entity: input_boolean.heizung_betriebsart_manuell
-                name: Betriebsart manuell
-
-          # Altherma-Entities stammen aus der UI-Integration → Discovery
-          # über die Domains statt geratener entity_ids.
-          - type: custom:auto-entities
-            card:
-              type: entities
-              title: Wärmepumpe & Warmwasser
-              state_color: true
-            filter:
-              include:
-                - domain: climate
-                - domain: water_heater
-            sort:
-              method: friendly_name
-            show_empty: false
-
-      ###########################################################################
-      # RAUM-SOLLWERTE OG — dieselben Bausteine wie in Räume → OG               #
-      ###########################################################################
-      - type: grid
-        column_span: 2
-        cards:
-          - type: heading
-            heading: Raum-Sollwerte
-            icon: mdi:radiator
-
-          - type: custom:decluttering-card
-            template: sollwert
-            variables:
-              - raum: schlafzimmer
-              - titel: Schlafzimmer
-            grid_options:
-              columns: 6
-          - type: custom:decluttering-card
-            template: sollwert
-            variables:
-              - raum: buro
-              - titel: Büro
-            grid_options:
-              columns: 6
-          - type: custom:decluttering-card
-            template: sollwert
-            variables:
-              - raum: gastezimmer
-              - titel: Gästezimmer
-            grid_options:
-              columns: 6
-          - type: custom:decluttering-card
-            template: sollwert
-            variables:
-              - raum: badezimmer
-              - titel: Badezimmer
-            grid_options:
-              columns: 6
-          - type: custom:decluttering-card
-            template: sollwert
-            variables:
-              - raum: wc_og
-              - titel: WC OG
-            grid_options:
-              columns: 6
-
-  #############################################################################
-  # TAB 3 — LÜFTEN                                                            #
+  # TAB 2 — LÜFTEN                                                            #
   # Pro Raum: Empfehlung in der Titelzeile, Werte darunter. Icon = Empfehlung #
   # (stark = rot, wenig = amber, nicht lüften = grau, okay = grün).           #
   #############################################################################

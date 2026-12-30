@@ -2667,7 +2667,7 @@
   #
   # Sperre: input_boolean.heizung_betriebsart_manuell. Solange die ON ist,
   # rührt diese Automation die GA nicht an — dann wird über das
-  # Klima-Dashboard geschaltet. Das ist der Weg für "ich will heute
+  # Heizung-Dashboard geschaltet. Das ist der Weg für "ich will heute
   # Sommerbetrieb, aber die Heizsaison ist noch nicht vorbei".
   # ----------------------------------------------------------
   - id: heizung_betriebsart_automatik

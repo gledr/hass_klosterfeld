@@ -408,12 +408,21 @@ views:
 
               - type: custom:mushroom-template-card
                 primary: Klima
-                secondary: "Heizung · Lüften"
+                secondary: "Räume · Lüften"
                 icon: mdi:home-thermometer
                 icon_color: blue
                 tap_action:
                   action: navigate
                   navigation_path: /lovelace-klima/home
+
+              - type: custom:mushroom-template-card
+                primary: Heizung
+                secondary: "{{ states('select.heizung_betriebsart') }}"
+                icon: mdi:heat-pump
+                icon_color: deep-orange
+                tap_action:
+                  action: navigate
+                  navigation_path: /lovelace-heizung/waermepumpe
 
               - type: custom:mushroom-template-card
                 primary: Energie

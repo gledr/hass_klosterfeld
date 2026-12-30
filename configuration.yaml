@@ -19,7 +19,7 @@ template:
 #########################################################
 # LOVELACE DASHBOARDS (yaml-defined, git-tracked)
 #########################################################
-# Main dashboard ("Übersicht") is registered as the `lovelace` key below,
+# Main dashboard ("Klosterfeld") is registered as the `lovelace` key below,
 # pointing to ui-lovelace.yaml at repo root.
 # Additional dashboards live in dashboard/*.yaml.
 # HACS frontend cards must be installed before first load — see dashboard/README.md.
@@ -45,15 +45,15 @@ lovelace:
       type: module
   # Sidebar: 7 statt 10 Einträge. Erdgeschoss/Obergeschoss/Keller/Aussen sind
   # jetzt Tabs von "Räume", Lüften ist ein Tab von "Klima". "Heizung" ist ein
-  # eigenes Dashboard für die Altherma-Livewerte (Klima → Heizung bleibt für
-  # Betriebsart und Raum-Sollwerte).
+  # eigenes Dashboard: Betriebsart, Raum-Sollwerte und Altherma-Livewerte.
   # button-card und layout-card wurden von keinem Dashboard benutzt und sind
   # aus den Ressourcen raus (in HACS können sie bleiben).
   dashboards:
     lovelace:
       mode: yaml
       filename: ui-lovelace.yaml
-      title: Übersicht
+      # Nicht "Übersicht": so heißt schon das eingebaute HA-Dashboard.
+      title: Klosterfeld
       icon: mdi:home
       show_in_sidebar: true
       require_admin: false
@@ -1508,7 +1508,7 @@ input_boolean:
     icon: mdi:gesture-tap
   # Sperre der automatischen Sommer/Winter-Umschaltung: ON = die Automation
   # fasst GA 7/0/0 nicht an, die Betriebsart wird nur noch über das
-  # Klima-Dashboard gesetzt. Aus = Heizsaison entscheidet.
+  # Heizung-Dashboard gesetzt. Aus = Heizsaison entscheidet.
   heizung_betriebsart_manuell:
     name: Heizung – Betriebsart manuell
     icon: mdi:hand-back-right-outline

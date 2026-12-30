@@ -1,9 +1,14 @@
 ###############################################################################
 # ENERGIE — MDT-Energiemesser (ohne PV)                                        #
 #                                                                              #
-# Zwei Tabs:                                                                   #
+# Drei Tabs:                                                                   #
 #   Übersicht — was man wissen will: Leistung jetzt, Verbrauch heute/Woche/    #
 #               Monat, Wärmepumpe                                              #
+#   Verlauf   — die Karten des eingebauten HA-Energie-Dashboards (Zeitraum     #
+#               wählen, vergleichen), dazu Wärmepumpe und Phasen für denselben #
+#               Zeitraum. Quelle bleibt Einstellungen → Dashboards → Energie:  #
+#               die Konfiguration dort NICHT löschen, nur den Eintrag in der   #
+#               Seitenleiste ausblenden.                                       #
 #   Details   — pro Phase (Spannung, P, S, cos φ, Strom), Phasen-Vergleich,    #
 #               Lichtleistung OG                                               #
 # Vorher hatte jede Phase eine eigene Strom-Kurve UND es gab dieselben Kurven   #
@@ -103,18 +108,6 @@ views:
                     name: Bezug L2
                   - entity: sensor.arbeit_bezug_l3
                     name: Bezug L3
-              - type: custom:mini-graph-card
-                name: Zählerstand 7 Tage
-                entities:
-                  - entity: sensor.arbeit_bezug_gesamt
-                    name: Bezug
-                    color: '#d97706'
-                hours_to_show: 168
-                points_per_hour: 1
-                line_width: 2
-                show:
-                  labels: true
-                  extrema: true
 
       ###########################################################################
       # WÄRMEPUMPE (LWP)                                                        #
@@ -123,38 +116,125 @@ views:
         column_span: 3
         cards:
           - type: heading
-            heading: Wärmepumpe — Heizen
+            heading: Wärmepumpe
             icon: mdi:heat-pump
+            tap_action:
+              action: navigate
+              navigation_path: /lovelace-heizung/waermepumpe
 
           - type: glance
-            columns: 3
+            title: Heizen
+            columns: 4
             entities:
               - entity: sensor.altherma_climatecontrol_heating_daily_electrical_consumption
                 name: Heute
               - entity: sensor.altherma_climatecontrol_heating_weekly_electrical_consumption
                 name: Woche
+              - entity: sensor.altherma_climatecontrol_monatlicher_stromverbrauch_heizung
+                name: Monat
               - entity: sensor.altherma_climatecontrol_heating_yearly_electrical_consumption
                 name: Jahr
             grid_options:
               columns: 6
 
-          - type: custom:mini-graph-card
-            name: Tagesverbrauch 7 Tage
+          - type: glance
+            title: Warmwasser
+            columns: 4
             entities:
-              - entity: sensor.altherma_climatecontrol_heating_daily_electrical_consumption
-                name: Heizen
-                color: '#d97706'
-            hours_to_show: 168
-            points_per_hour: 1
-            line_width: 2
-            show:
-              labels: true
-              extrema: true
+              - entity: sensor.altherma_domestichotwatertank_heating_daily_electrical_consumption
+                name: Heute
+              - entity: sensor.altherma_domestichotwatertank_heating_weekly_electrical_consumption
+                name: Woche
+              - entity: sensor.altherma_domestichotwatertank_monatlicher_stromverbrauch_heizung
+                name: Monat
+              - entity: sensor.altherma_domestichotwatertank_heating_yearly_electrical_consumption
+                name: Jahr
             grid_options:
               columns: 6
 
   #############################################################################
-  # TAB 2 — DETAILS                                                           #
+  # TAB 2 — VERLAUF                                                           #
+  # Alle Karten hier folgen der Datumsauswahl oben. Sie muss in derselben     #
+  # View stehen wie die Karten, die ihr folgen.                               #
+  #############################################################################
+  - title: Verlauf
+    path: verlauf
+    icon: mdi:chart-bar
+    type: sections
+    max_columns: 3
+    sections:
+
+      - type: grid
+        column_span: 3
+        cards:
+          - type: energy-date-selection
+            grid_options:
+              columns: full
+          # Nur sichtbar, solange in der Datumsauswahl "Vergleichen" an ist.
+          - type: energy-compare-card
+            grid_options:
+              columns: full
+
+      - type: grid
+        column_span: 2
+        cards:
+          - type: heading
+            heading: Hausverbrauch
+            icon: mdi:transmission-tower-import
+          - type: energy-usage-graph
+            title: Verbrauch
+            show_legend: false
+            grid_options:
+              columns: full
+          - type: power-sources-graph
+            title: Leistung
+            show_legend: false
+            grid_options:
+              columns: full
+
+      - type: grid
+        column_span: 1
+        cards:
+          - type: heading
+            heading: Summe
+            icon: mdi:sigma
+          - type: energy-sources-table
+            grid_options:
+              columns: full
+
+      # Wärmepumpe hängt am Hauszähler und ist Teil des Gesamtverbrauchs. Ihren
+      # Anteil zählt sie intern; die Jahreszähler (Heizen + Warmwasser) sind in
+      # der Energie-Konfiguration als Einzelgeräte eingetragen. Der Rest des
+      # Hauses erscheint als "nicht erfasst".
+      - type: grid
+        column_span: 3
+        cards:
+          - type: heading
+            heading: Aufteilung
+            icon: mdi:chart-bar-stacked
+          - type: energy-devices-detail-graph
+            title: Wärmepumpe und Rest
+            expand_legend: true
+            grid_options:
+              columns: 6
+          - type: statistics-graph
+            title: Bezug je Phase
+            chart_type: bar-stack
+            stat_types:
+              - change
+            energy_date_selection: true
+            entities:
+              - entity: sensor.arbeit_bezug_l1
+                name: L1
+              - entity: sensor.arbeit_bezug_l2
+                name: L2
+              - entity: sensor.arbeit_bezug_l3
+                name: L3
+            grid_options:
+              columns: 6
+
+  #############################################################################
+  # TAB 3 — DETAILS                                                           #
   #############################################################################
   - title: Details
     path: details
