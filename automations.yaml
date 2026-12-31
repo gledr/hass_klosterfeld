@@ -2327,6 +2327,62 @@
           entity_id: "{{ manual_entity }}"
 
   # ----------------------------------------------------------
+  # ROLLOS: FAHRBEFEHL VON HAND KURZ NACH EINER AUTO-FAHRT
+  # beschattung_manual_erkennung ignoriert 3 Min nach jeder Auto-Fahrt alle
+  # Bewegungen. Genau dann greift man aber ein: am 31.12.2026 fuhr das
+  # Schlafzimmer um 07:55:38 auf, wurde um 07:55:53 von Hand geschlossen und
+  # um 08:00 wieder geöffnet, weil keine Sperre gesetzt war.
+  # Hier zählt deshalb der Befehl statt der Bewegung: die Konvergenz fährt ein
+  # Rollo unmittelbar nach dem Stempel. Kommt ein cover-Befehl mehr als 3 s
+  # danach, ist er von Hand (App, Dashboard, HomeKit).
+  # Nur Rollos: bei Raffstores folgt der Lamellen-Befehl der Konvergenz erst
+  # bis zu 90 s nach dem Stempel. KNX-Taster erzeugen keinen cover-Befehl,
+  # für sie gilt weiter nur beschattung_manual_erkennung.
+  # ----------------------------------------------------------
+  - id: beschattung_manual_erkennung_befehl
+    alias: "Beschattung – Rollo-Befehl von Hand erkennen"
+    description: >
+      Setzt input_boolean.beschattung_manual_<raum>, wenn ein Rollo per App,
+      Dashboard oder HomeKit gefahren wird — auch direkt nach einer
+      automatischen Fahrt.
+    mode: queued
+    trigger:
+      - platform: event
+        event_type: call_service
+        event_data:
+          domain: cover
+    variables:
+      manual_entities: >-
+        {% set raeume = {
+          'cover.guest_shutter':   'gaestezimmer',
+          'cover.office_shutter':  'buero',
+          'cover.bedroom_shutter': 'schlafzimmer' } %}
+        {% set e = trigger.event.data.get('service_data', {}).get('entity_id', []) %}
+        {% set ziele = [e] if e is string else e | list %}
+        {% set ns = namespace(l=[]) %}
+        {% for c, raum in raeume.items() if c in ziele %}
+          {% set last = state_attr('input_datetime.beschattung_auto_' ~ raum, 'timestamp') %}
+          {% if last is none or now().timestamp() - last > 3 %}
+            {% set ns.l = ns.l + ['input_boolean.beschattung_manual_' ~ raum] %}
+          {% endif %}
+        {% endfor %}
+        {{ ns.l }}
+    condition:
+      - condition: state
+        entity_id: input_boolean.beschattung_messfahrt_running
+        state: "off"
+      - condition: template
+        value_template: "{{ manual_entities | length > 0 }}"
+    action:
+      # Aus und wieder an, damit die Sperr-Dauer ab dem letzten Eingriff läuft.
+      - service: input_boolean.turn_off
+        target:
+          entity_id: "{{ manual_entities }}"
+      - service: input_boolean.turn_on
+        target:
+          entity_id: "{{ manual_entities }}"
+
+  # ----------------------------------------------------------
   # DÄMMERUNGS-ENDE STEMPELN
   # Basis für die Nacht-Verzögerung (input_number.beschattung_nacht_
   # verzoegerung). Eigene, kurze Automation, damit der Stempel auch dann
