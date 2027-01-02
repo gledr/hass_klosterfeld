@@ -1882,7 +1882,7 @@ utility_meter:
 # 'neu' an und vergisst Raum-Zuordnungen.
 #
 #   Bridge 1 (Hass Bridge):    Steuerung (Lichter, Rollläden,
-#                              Schalter, Klima, Schlösser, Medien)
+#                              Klima, Schlösser, 2 Schalter)
 #   Bridge 2 (Hass Bridge 2):  Sensoren (Temp/Feuchte/Helligkeit/
 #                              Wind) + Binär-Sensoren (Fenster etc.)
 #
@@ -1897,11 +1897,16 @@ homekit:
       include_domains:
         - light
         - cover
-        - switch
         - climate
         - lock
         - fan
-        - media_player
+      # Schalter nur einzeln: die meisten sind Technik (Melder-Sperren,
+      # Messfahrten, UniFi) oder heikel (Türen-Evakuierung, switch.twilight,
+      # Garagentor halb/Schritt ohne Entsperr-Abfrage). Mediaplayer bleiben
+      # draußen, Apple TVs/HomePods sind in Home schon selbst drin.
+      include_entities:
+        - switch.handtuchheizkoerper
+        - switch.garage_door_garage_door_light
   - name: "Hass Bridge 2"
     port: 21064
     filter:
