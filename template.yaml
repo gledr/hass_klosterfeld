@@ -104,6 +104,9 @@ binary_sensor:
   # aber nur schräg (30.12. um 9:00: 2500 lx). Dort gilt die halbe Schwelle.
   # Sie darf niedrig sein: die Lamellen werden nach dem Sonnenstand geführt und
   # schließen nur so weit wie nötig, ein Fehlalarm kostet kaum Licht.
+  # AB 165° sieht der Sensor die Sonne direkt (30.12.: 80000-93000 lx). Ist sie
+  # weg, bleibt noch lange Streulicht über 3000 lx (13:20 weg, erst 14:17
+  # darunter). Dort gelten deshalb mindestens 20000 lx.
   # delay_off 15 Min, damit einzelne Wolken nicht jedes Mal eine Fahrt auslösen.
   - name: "Blendung Wohnzimmer"
     unique_id: blendung_wohnzimmer
@@ -117,7 +120,7 @@ binary_sensor:
       {{ 100 < az < 225
          and state_attr('sun.sun', 'elevation') | float(0) > 3
          and states('sensor.helligkeit_sud') | float(0)
-             > (schwelle / 2 if az < 165 else schwelle) }}
+             > (schwelle / 2 if az < 165 else [schwelle, 20000] | max) }}
 
   # Betriebsart der Heizung (KNX 7/0/0): on = Winter = Heizung aktiv,
   # off = Sommer = Heizung abgeschaltet. Bewusst als binary_sensor, damit

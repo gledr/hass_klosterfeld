@@ -586,7 +586,7 @@ views:
               - type: section
                 label: Blendschutz Wohnzimmer (Lamellen folgen der Sonne)
               - entity: input_number.blendung_wohnzimmer_lux
-                name: Aktiv ab (Südost halber Wert)
+                name: Aktiv ab (Südost halber Wert, ab Süd mind. 20000)
               - entity: input_number.blendung_wohnzimmer_korrektur
                 name: Feinabstimmung (minus = weiter zu)
               - type: section
